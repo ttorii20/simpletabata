@@ -587,6 +587,7 @@ def page(code, t):
 <link rel="icon" href="/icon.png">
 <meta name="apple-itunes-app" content="app-id=1166542235">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Tabata &amp; HIIT Interval Timer">
 <meta property="og:title" content="{e(t['name'])}">
 <meta property="og:description" content="{e(t['ogdesc'])}">
 <meta property="og:url" content="{url}">
