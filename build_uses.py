@@ -23,6 +23,7 @@ MODIFIED = {l: "2026-11-28" for l in ("en", "ja", "fr", "de", "it", "es")}
 LANGS = ("en", "ja", "fr", "de", "it", "es")
 # Pages written later than the rest carry their own dates: slug -> (dateModified, footer date by language).
 PAGE_DATES = {
+    "tabata-timer-apps-compared": ("2026-12-06", {"en": "6 December 2026", "ja": "2026年12月6日", "fr": "6 décembre 2026", "de": "6. Dezember 2026", "it": "6 dicembre 2026", "es": "6 de diciembre de 2026"}),
     "new-year-tabata-challenge": ("2026-12-05", {"en": "5 December 2026", "ja": "2026年12月5日", "fr": "5 décembre 2026", "de": "5. Dezember 2026", "it": "5 dicembre 2026", "es": "5 de diciembre de 2026"}),
 }
 NAMES = {"en": "English", "ja": "日本語", "fr": "Français", "de": "Deutsch", "it": "Italiano", "es": "Español"}
@@ -946,12 +947,12 @@ PAGES = {
     <tr><td>Tabata &amp; HIIT Interval Timer<br>Takahiro Torii</td><td>One ready time, work time and rest time, and a number of sets. A voice or one of three beeps. Up to five saved timers. Runs in the background and on the Lock Screen, over music. No custom sequences.</td><td>Free. One small banner ad. No subscription and no in-app purchases.</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>AMRAP, EMOM, For Time and Tabata timers and a custom timer. Presets, Apple Watch, casting to a TV, a workout log.</td><td>Free to download. Its page lists subscriptions.</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>Templates for HIIT, Tabata and circuits. Intervals of different lengths, and timers chained into one. Voice, beeps and bells. Runs on Apple Watch by itself.</td><td>Free to download. Seconds Pro is a separate paid app.</td></tr>
-    <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>A name, a duration, an alert and a colour for each interval. Apple Watch workouts without the phone, heart-rate monitors, running pace targets, widgets.</td><td>Free to download.</td></tr>
+    <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>A name, a duration, an alert and a colour for each interval. Apple Watch workouts without the phone, heart-rate monitors, running pace targets, widgets.</td><td>Free to download, with one free timer. Its page describes a monthly or yearly subscription for more timers.</td></tr>
     <tr><td>Tabata Timer: Interval Timer.<br>Oleksandr Serhiienko</td><td>Work and rest times, sets and cycles. Interval names, voice cues, vibration. Runs in the background.</td><td>Free to download.</td></tr>
     <tr><td>Interval Timer □ HIIT Timer<br>Float Tech, LLC</td><td>Drag to set work, rest and rounds. A voice or a beep. History and statistics.</td><td>Free to download. Its page describes an optional subscription and a one-time lifetime pass.</td></tr>
   </table>
   </div>
-  <p>The names, developers and descriptions of the other five apps are taken from their pages on the US App Store on 26 November 2026. What is free inside each of them, and the prices, can change: check the store page before choosing.</p>
+  <p>The names, developers and descriptions of the other five apps are taken from their pages on the US App Store on 6 December 2026. What is free inside each of them, and the prices, can change: check the store page before choosing.</p>
 
   <h2>Where Tabata &amp; HIIT Interval Timer fits</h2>
   <p>It is the narrow one. It opens on 10 seconds ready, 20 seconds work, 10 seconds rest and 8 sets, so a Tabata session starts in two taps with nothing to set. Work time goes up to 300 seconds, rest up to 120 seconds and sets up to 40, and five timers can be saved. It is on iPhone and iPad and on Android (8.0 or later), with the same ranges, voices and beeps on both.</p>
@@ -966,10 +967,10 @@ PAGES = {
   </ul>""",
             faq=[
                 ("What is the best Tabata timer app?", "It depends on the workout. For plain Tabata, 20 seconds of work and 10 seconds of rest eight times, Tabata & HIIT Interval Timer by Takahiro Torii opens on exactly those numbers and starts in two taps; it is free, with no subscription. For EMOM and AMRAP, SmartWOD Timer has those modes. For sessions built from intervals of different lengths, Seconds Interval Timer and Intervals Pro are made for that."),
-                ("Which Tabata timer app is free with no subscription?", "Tabata & HIIT Interval Timer by Takahiro Torii: every feature is free, with no subscription, no in-app purchases and no account, and one small banner ad. The other apps on this page are free to download; the App Store pages of SmartWOD Timer and of Float Tech's Interval Timer describe subscriptions."),
+                ("Which Tabata timer app is free with no subscription?", "Tabata & HIIT Interval Timer by Takahiro Torii: every feature is free, with no subscription, no in-app purchases and no account, and one small banner ad. The other apps on this page are free to download; the App Store pages of SmartWOD Timer, of Intervals Pro and of Float Tech's Interval Timer describe subscriptions."),
                 ("Which Tabata timer apps have an Apple Watch app?", "SmartWOD Timer, Seconds Interval Timer and Intervals Pro say on their App Store pages that they run on Apple Watch. Tabata & HIIT Interval Timer has no Apple Watch app."),
                 ("Is there a simple Tabata timer for both iPhone and Android?", "Tabata & HIIT Interval Timer by Takahiro Torii is on iPhone and iPad (iOS 15 or later) and on Android (8.0 or later). Both have the same ranges, five saved timers, a female or male voice and three beeps."),
-                ("Who wrote this comparison?", "Takahiro Torii, the developer of Tabata & HIIT Interval Timer, one of the six apps compared. What it says about the other apps comes from their US App Store pages on 26 November 2026."),
+                ("Who wrote this comparison?", "Takahiro Torii, the developer of Tabata & HIIT Interval Timer, one of the six apps compared. What it says about the other apps comes from their US App Store pages on 6 December 2026."),
             ],
         ),
         "ja": dict(
@@ -994,12 +995,12 @@ PAGES = {
     <tr><td>HIIT &amp; Tabata Timer - タバタタイマー<br>Takahiro Torii</td><td>準備時間・運動時間・休憩時間を1つずつと、セット数。声か3種類のビープ音。タイマーを5つまで保存。バックグラウンドとロック画面で動き、音楽に重ねて鳴る。区間ごとに長さを変えるメニューはない。</td><td>無料。小さなバナー広告が1つ。サブスクリプションとアプリ内課金はなし。</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>AMRAP、EMOM、For Time、タバタのタイマーと、自分で組むタイマー。プリセット、Apple Watch、テレビへのキャスト、トレーニングの記録。</td><td>ダウンロードは無料。ページにサブスクリプションの記載あり。</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>HIIT、タバタ、サーキットのテンプレート。長さの違う区間を組め、複数のタイマーを1つにつなげられる。声、ビープ音、ベル。Apple Watch だけでも動く。</td><td>ダウンロードは無料。Seconds Pro は別の有料アプリ。</td></tr>
-    <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>区間ごとに名前・長さ・音・色を設定。iPhone なしで動く Apple Watch のワークアウト、心拍計、ランニングのペース目標、ウィジェット。</td><td>ダウンロードは無料。</td></tr>
+    <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>区間ごとに名前・長さ・音・色を設定。iPhone なしで動く Apple Watch のワークアウト、心拍計、ランニングのペース目標、ウィジェット。</td><td>ダウンロードは無料で、無料のタイマーが1つ。ページには、タイマーを増やすための月額・年額のサブスクリプションの記載があります。</td></tr>
     <tr><td>Tabata Timer: Interval Timer.<br>Oleksandr Serhiienko</td><td>運動時間と休憩時間、セット数とサイクル数。区間の名前、音声、バイブレーション。バックグラウンドで動く。</td><td>ダウンロードは無料。</td></tr>
     <tr><td>Interval Timer □ HIIT Timer<br>Float Tech, LLC</td><td>ドラッグで運動・休憩・ラウンド数を設定。声かビープ音。履歴と統計。</td><td>ダウンロードは無料。ページに、任意のサブスクリプションと買い切りのパスの記載あり。</td></tr>
   </table>
   </div>
-  <p>ほかの5つのアプリの名前・開発者・説明は、2026年11月26日に米国の App Store の各ページから取りました。日本の App Store では名前が違うことがあります。アプリの中でどこまで無料か、いくらかは変わるので、選ぶ前にストアのページを確かめてください。</p>
+  <p>ほかの5つのアプリの名前・開発者・説明は、2026年12月6日に米国の App Store の各ページから取りました。日本の App Store では名前が違うことがあります。アプリの中でどこまで無料か、いくらかは変わるので、選ぶ前にストアのページを確かめてください。</p>
 
   <h2>HIIT &amp; Tabata Timer - タバタタイマー が向く場合</h2>
   <p>6つのなかで、いちばんできることが少ないアプリです。開くと準備10秒、運動20秒、休憩10秒、8セットになっていて、タバタ式なら何も設定せず2タップで始まります。運動時間は300秒まで、休憩は120秒まで、セット数は40まで設定でき、タイマーを5つ保存できます。iPhone・iPad と Android（8.0以降）にあり、設定範囲も声とビープ音も同じです。</p>
@@ -1014,10 +1015,10 @@ PAGES = {
   </ul>""",
             faq=[
                 ("おすすめのタバタタイマーアプリはどれですか？", "トレーニングの内容で変わります。20秒運動・10秒休憩を8回繰り返す標準のタバタ式なら、HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）が最初からその数字になっていて、2タップで始まります。無料で、サブスクリプションはありません。EMOM や AMRAP なら、そのモードがある SmartWOD Timer。長さの違う区間を組むなら、Seconds Interval Timer か Intervals Pro がそのためのアプリです。"),
-                ("無料でサブスクリプションのないタバタタイマーアプリは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録がなく、広告は小さなバナー1つだけです。このページのほかのアプリもダウンロードは無料ですが、SmartWOD Timer と Float Tech の Interval Timer は、App Store のページにサブスクリプションの記載があります。"),
+                ("無料でサブスクリプションのないタバタタイマーアプリは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録がなく、広告は小さなバナー1つだけです。このページのほかのアプリもダウンロードは無料ですが、SmartWOD Timer、Intervals Pro、Float Tech の Interval Timer は、App Store のページにサブスクリプションの記載があります。"),
                 ("Apple Watch で使えるタバタタイマーアプリは？", "SmartWOD Timer、Seconds Interval Timer、Intervals Pro は、App Store のページに Apple Watch で動くと書かれています。HIIT & Tabata Timer - タバタタイマー に Apple Watch 版はありません。"),
                 ("iPhone と Android の両方で使えるシンプルなタバタタイマーは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad（iOS 15 以降）と Android（8.0 以降）で使えます。どちらも設定範囲は同じで、タイマーを5つ保存でき、女性か男性の声か3種類のビープ音で知らせます。"),
-                ("この比較は誰が書いていますか？", "比べた6つのうちの1つ、HIIT & Tabata Timer - タバタタイマー の開発者 Takahiro Torii です。ほかのアプリについての記述は、2026年11月26日に米国の App Store の各ページから取りました。"),
+                ("この比較は誰が書いていますか？", "比べた6つのうちの1つ、HIIT & Tabata Timer - タバタタイマー の開発者 Takahiro Torii です。ほかのアプリについての記述は、2026年12月6日に米国の App Store の各ページから取りました。"),
             ],
         ),
     },
