@@ -147,43 +147,7 @@
   ]
 }
 </script>
-<style>
-  :root { --ink:#1c1c1e; --muted:#6b6b70; --rule:#e4e4e7; --bg:#fff; --accent:#c9b817; --card:#f6f6f7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#ececef; --muted:#9a9aa0; --rule:#303034; --bg:#131315; --card:#1c1c20; }
-  }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; padding:3rem 1.25rem 5rem;
-    background:var(--bg); color:var(--ink);
-    font:16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
-  }
-  main { max-width:44rem; margin:0 auto; }
-  .lang { font-size:.875rem; color:var(--muted); margin:0 0 2.5rem; }
-  .lang a { display:inline-block; margin-right:.75rem; }
-  header { display:flex; gap:1.25rem; align-items:center; margin:0 0 1.5rem; }
-  header img { width:88px; height:88px; border-radius:20px; flex:none; }
-  h1 { font-size:1.65rem; line-height:1.3; margin:0 0 .25rem; letter-spacing:-.01em; }
-  .by { color:var(--muted); font-size:.9rem; margin:0; }
-  .lede { font-size:1.1rem; }
-  h2 { font-size:1.1rem; margin:2.75rem 0 .6rem; padding-top:1.5rem; border-top:1px solid var(--rule); }
-  h3 { font-size:1rem; margin:1.6rem 0 .3rem; }
-  ul { padding-left:1.15rem; }
-  li { margin:.4rem 0; }
-  a { color:inherit; text-decoration-color:var(--accent); text-underline-offset:3px; }
-  .get { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.75rem 0 0; }
-  .get a {
-    display:inline-block; padding:.6rem 1.1rem; border-radius:10px;
-    background:var(--ink); color:var(--bg); text-decoration:none; font-weight:600; font-size:.95rem;
-  }
-  .tablewrap { overflow-x:auto; }
-  table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.92rem; }
-  th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; }
-  th { font-weight:600; color:var(--muted); width:11rem; }
-  .note { color:var(--muted); font-size:.875rem; }
-  footer { margin-top:4rem; padding-top:1.5rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.85rem; }
-  footer a { margin-right:1rem; }
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <main>
@@ -197,20 +161,20 @@
     </div>
   </header>
 
-  <p>인터벌 타이머 - 타바타 HIIT 운동은 Takahiro Torii가 개발한 iPhone·iPad(iOS 15 이상) 및 Android(8.0 이상)용 인터벌 타이머 앱입니다. 무료이며 광고는 작은 배너 하나뿐이고, 구독·앱 내 구입·계정이 없습니다. iPhone과 Android 모두 운동 시간을 5~300초, 준비와 휴식 시간을 5~120초, 세트 수를 2~40으로 설정할 수 있고, 타이머를 5개까지 저장할 수 있으며, 신호는 여성 또는 남성 음성이나 세 가지 비프음(샤프, 소프트, 휘슬) 중에서 고를 수 있습니다. 최종 업데이트: 2026년 11월 28일(iPhone·Android 버전 1.8.2 기준).</p>
-
   <p class="lede">단순한 인터벌 타이머입니다. 운동 시간, 휴식 시간, 세트 수를 정하고 시작을 누르기만 하면 됩니다. 음성이 마지막 5초를 세고 구간이 바뀔 때마다 알려 주기 때문에, 운동 중에 화면을 볼 필요가 없습니다.</p>
-
-  <p>하는 일은 하나뿐입니다. 운동 프로그램도, 동영상도, 계정도, 구독도 없습니다. 2016년부터 App Store에 올라와 있으며, 다른 나라에서는 ‘Tabata &amp; HIIT Interval Timer’, 일본에서는 <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>라는 이름으로 제공됩니다.</p>
 
   <div class="get">
     <a href="https://apps.apple.com/kr/app/id1166542235">App Store에서 다운로드</a>
     <a href="https://play.google.com/store/apps/details?id=com.tabatatimer&amp;hl=ko">Google Play에서 다운로드</a>
   </div>
+  <p>인터벌 타이머 - 타바타 HIIT 운동은 Takahiro Torii가 개발한 iPhone·iPad(iOS 15 이상) 및 Android(8.0 이상)용 인터벌 타이머 앱입니다. 무료이며 광고는 작은 배너 하나뿐이고, 구독·앱 내 구입·계정이 없습니다. iPhone과 Android 모두 운동 시간을 5~300초, 준비와 휴식 시간을 5~120초, 세트 수를 2~40으로 설정할 수 있고, 타이머를 5개까지 저장할 수 있으며, 신호는 여성 또는 남성 음성이나 세 가지 비프음(샤프, 소프트, 휘슬) 중에서 고를 수 있습니다. 최종 업데이트: 2026년 11월 28일(iPhone·Android 버전 1.8.2 기준).</p>
+
+  <p>하는 일은 하나뿐입니다. 운동 프로그램도, 동영상도, 계정도, 구독도 없습니다. 2016년부터 App Store에 올라와 있으며, 다른 나라에서는 ‘Tabata &amp; HIIT Interval Timer’, 일본에서는 <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>라는 이름으로 제공됩니다.</p>
+
 
   <h2>한눈에 보기</h2>
   <div class="tablewrap">
-  <table>
+  <table class="glance">
     <tr><th>가격</th><td>무료. 구독, 앱 내 구입, 계정이 없습니다.</td></tr>
     <tr><th>광고</th><td>화면 아래의 작은 배너 하나뿐입니다. 전면 광고나 동영상 광고는 없습니다.</td></tr>
     <tr><th>지원 기기</th><td>iPhone 및 iPad(iOS 15 이상), Android(8.0 이상)</td></tr>

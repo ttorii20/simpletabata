@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <circle cx="92" cy="86" r="58" stroke="#5cc069" stroke-width="3"/>
+  <circle cx="352" cy="70" r="52" stroke="#e5393b" stroke-width="3"/>
+  <circle cx="250" cy="190" r="104" stroke="#3a3d42" stroke-width="5"/>
+  <path d="M250 86 A104 104 0 1 1 160.6 243.2" stroke="#f0c440" stroke-width="5" stroke-linecap="round"/>
+  <text x="250" y="190" fill="#f2f2f2" font-family="-apple-system, Helvetica Neue, sans-serif" font-weight="200" font-size="78" text-anchor="middle" dominant-baseline="central">14</text>
+  <text x="92" y="86" fill="#f2f2f2" font-family="-apple-system, Helvetica Neue, sans-serif" font-weight="300" font-size="30" text-anchor="middle" dominant-baseline="central">10</text>
+  <text x="352" y="70" fill="#f2f2f2" font-family="-apple-system, Helvetica Neue, sans-serif" font-weight="300" font-size="28" text-anchor="middle" dominant-baseline="central">20</text>
+</svg>
