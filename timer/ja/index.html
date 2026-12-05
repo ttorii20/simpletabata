@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://simpletabata.com/timer/ja/">
 <link rel="alternate" hreflang="en" href="https://simpletabata.com/timer/">
 <link rel="alternate" hreflang="ja" href="https://simpletabata.com/timer/ja/">
+<link rel="alternate" hreflang="fr" href="https://simpletabata.com/timer/fr/">
+<link rel="alternate" hreflang="de" href="https://simpletabata.com/timer/de/">
+<link rel="alternate" hreflang="it" href="https://simpletabata.com/timer/it/">
+<link rel="alternate" hreflang="es" href="https://simpletabata.com/timer/es/">
 <link rel="alternate" hreflang="x-default" href="https://simpletabata.com/timer/">
 <link rel="icon" href="/icon.png">
 <meta property="og:type" content="website">
@@ -127,7 +131,7 @@
 </head>
 <body>
 <main>
-  <p class="lang"><a href="/timer/" lang="en">English</a><a href="/timer/ja/" lang="ja">日本語</a></p>
+  <p class="lang"><a href="/timer/" lang="en">English</a><a href="/timer/ja/" lang="ja">日本語</a><a href="/timer/fr/" lang="fr">Français</a><a href="/timer/de/" lang="de">Deutsch</a><a href="/timer/it/" lang="it">Italiano</a><a href="/timer/es/" lang="es">Español</a></p>
 
   <h1>タバタタイマー（ブラウザ版）</h1>
   <p class="by">開発: Takahiro Torii ・ ブラウザで動作 ・ 無料</p>
@@ -195,8 +199,8 @@
   <p>このページは、同じ開発者による iPhone・Android 用アプリ「<a href="/ja/">HIIT &amp; Tabata Timer - タバタタイマー</a>」の簡易版です。アプリなら、ブラウザでは確実にできないことができます。</p>
   <ul>
     <li>スマートフォンをロックしても、ほかのアプリを開いても動き続けます。</li>
-    <li>女性または男性の音声によるカウントダウンが、再生中の音楽に重ねて鳴ります。iPhone ではビープ音も選べます。</li>
-    <li>iPhone ではタイマーを5つまで保存できます。</li>
+    <li>女性または男性の音声によるカウントダウン、または3種類のビープ音が、再生中の音楽に重ねて鳴ります。音声は英語です。</li>
+    <li>タイマーを5つまで保存できます。</li>
     <li>ワークアウトの履歴が残ります。</li>
   </ul>
   <p>無料で、広告は小さなバナー1つだけ、アカウント登録もありません。</p>
@@ -213,12 +217,13 @@
     <a href="/privacy.html">プライバシーポリシー</a>
     <a href="mailto:support@simpletabata.com">お問い合わせ: support@simpletabata.com</a>
     <a href="https://ttorii20.github.io/">Takahiro Torii</a>
-    <span>最終更新 2026年11月23日</span>
+    <span>最終更新 2026年12月5日</span>
   </footer>
 </main>
 <script>
-/* This script is the same, byte for byte, in /timer/ and /timer/ja/.
-   timer/test/timer.test.js reads it out of both pages and checks that. */
+/* This script is the same, byte for byte, in every page under /timer/
+   (en, ja, fr, de, it, es). timer/test/timer.test.js reads it out of all of
+   them and checks that. */
 (function () {
   'use strict';
 

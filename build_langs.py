@@ -80,6 +80,7 @@ L["fr"] = dict(
     h_get="Obtenir l'app",
     note="Plusieurs apps portent un nom proche. Celle-ci est publiée par Takahiro Torii ; son identifiant App Store est 1166542235 et son paquet Android <code>com.tabatatimer</code>.",
     privacy="Politique de confidentialité", contact="Contact", updated="Dernière mise à jour : 28 novembre 2026",
+    timer="Minuteur dans le navigateur",
     rating=("4,8", "71"), store="fr",
 )
 
@@ -142,6 +143,7 @@ L["de"] = dict(
     h_get="App laden",
     note="Mehrere Apps heißen ähnlich. Diese hier stammt von Takahiro Torii; die App-Store-ID lautet 1166542235, das Android-Paket <code>com.tabatatimer</code>.",
     privacy="Datenschutzerklärung", contact="Kontakt", updated="Zuletzt aktualisiert: 28. November 2026",
+    timer="Timer im Browser",
     rating=("4,7", "104"), store="de",
 )
 
@@ -204,6 +206,7 @@ L["it"] = dict(
     h_get="Scarica l'app",
     note="Diverse app hanno un nome simile. Questa è pubblicata da Takahiro Torii; l'ID App Store è 1166542235 e il pacchetto Android è <code>com.tabatatimer</code>.",
     privacy="Informativa sulla privacy", contact="Contatto", updated="Ultimo aggiornamento: 28 novembre 2026",
+    timer="Timer nel browser",
     rating=("4,7", "19"), store="it",
 )
 
@@ -266,6 +269,7 @@ L["es"] = dict(
     h_get="Consigue la app",
     note="Hay varias apps con un nombre parecido. Esta la publica Takahiro Torii; su ID del App Store es 1166542235 y su paquete de Android es <code>com.tabatatimer</code>.",
     privacy="Política de privacidad", contact="Contacto", updated="Última actualización: 28 de noviembre de 2026",
+    timer="Temporizador en el navegador",
     rating=("4,6", "17"), store="es",
 )
 
@@ -547,6 +551,8 @@ def page(code, t):
         mod = __import__("uses_" + code)
         links = "\n".join(f'    <li><a href="{PATHS[code]}{slug}/">{e(p["short"])}</a></li>' for slug, p in mod.PAGES.items())
         more = f"  <p>{e(t['uses_more'])}</p>\n  <ul>\n{links}\n  </ul>\n"
+    # Languages with a browser timer of their own (timer/<code>/) link it, as en and ja do.
+    timer_link = f'    <a href="/timer/{code}/">{e(t["timer"])}</a>\n' if "timer" in t else ""
     faq_html = ""
     for i, (q, a) in enumerate(t["faq"]):
         extra = " " + t["privacy_link"] if i == len(t["faq"]) - 1 else ""
@@ -647,7 +653,7 @@ def page(code, t):
   <p class="note">{t['note']}</p>
 
   <footer>
-    <a href="/privacy.html">{e(t['privacy'])}</a>
+{timer_link}    <a href="/privacy.html">{e(t['privacy'])}</a>
     <a href="mailto:support@simpletabata.com">{e(t['contact'])}: support@simpletabata.com</a>
     <a href="https://ttorii20.github.io/">Takahiro Torii</a>
     <span>{e(t['updated'])}</span>
@@ -672,7 +678,7 @@ for rel in ("index.html", "ja/index.html"):
     f.write_text(s, encoding="utf-8")
 
 USE_SLUGS = ("boxing-round-timer", "team-practice-timer", "offline-interval-timer", "interval-timer-with-beeps", "free-interval-timer-no-subscription", "interval-timer-with-music", "tabata-timer-for-android", "simple-interval-timer", "tabata-timer-apps-compared")
-urls = [(p, "2026-11-28") for _, _, p in ALL] + [("/timer/", "2026-11-24"), ("/timer/ja/", "2026-11-24")] + [(pre + slug + "/", "2026-11-28") for slug in USE_SLUGS for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [("/privacy.html", "2026-11-23")]
+urls = [(p, "2026-11-28") for _, _, p in ALL] + [("/timer/", "2026-12-05"), ("/timer/ja/", "2026-12-05")] + [(f"/timer/{c}/", "2026-12-05") for c in ("fr", "de", "it", "es")] + [(pre + slug + "/", "2026-11-28") for slug in USE_SLUGS for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [(pre + "new-year-tabata-challenge/", "2026-12-05") for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [("/privacy.html", "2026-11-23")]
 (SITE / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

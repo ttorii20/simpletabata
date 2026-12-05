@@ -185,7 +185,7 @@ PAGES = {
   <ul>
     <li>El pitido suena al volumen multimedia del teléfono. En un gimnasio o en un campo, conecta un altavoz Bluetooth.</li>
   </ul>
-  <p>El <a href="/timer/">temporizador en el navegador</a> de este sitio también usa pitidos, sin nada que instalar.</p>""",
+  <p>El <a href="/timer/es/">temporizador en el navegador</a> de este sitio también usa pitidos, sin nada que instalar.</p>""",
         faq=[
             ("¿Puedo usar un pitido en lugar de la voz?", "Sí, en iPhone, iPad y Android. En «Sound», en los ajustes, puedes elegir una voz femenina, una voz masculina o uno de los tres pitidos (agudo, suave, silbato); toca uno para oírlo."),
             ("¿Hay algún temporizador de intervalos con sonido de silbato?", "Sí. HIIT Tabata Temporizador, para iPhone, iPad y Android, tiene un silbato entre sus tres pitidos."),
@@ -214,7 +214,7 @@ PAGES = {
 
   <h2>Sobre la publicidad</h2>
   <p>La app no está libre de anuncios. Muestra un pequeño banner en la parte inferior de la pantalla, y ese banner es lo que la financia. Nunca tapa el temporizador, nunca reproduce un vídeo y no aparece nada entre que pulsas empezar y el comienzo del entrenamiento. No existe una versión de pago sin el banner.</p>
-  <p>Si quieres un temporizador sin ningún anuncio y sin nada que instalar, el <a href="/timer/">temporizador en el navegador</a> de este sitio no tiene ninguno.</p>
+  <p>Si quieres un temporizador sin ningún anuncio y sin nada que instalar, el <a href="/timer/es/">temporizador en el navegador</a> de este sitio no tiene ninguno.</p>
 
   <h2>Lo que tienes sin pagar</h2>
   <ul>
@@ -439,6 +439,52 @@ PAGES = {
             ("¿Qué temporizadores Tabata tienen app para Apple Watch?", "SmartWOD Timer, Seconds Interval Timer e Intervals Pro indican en sus páginas del App Store que funcionan en el Apple Watch. HIIT Tabata Temporizador no tiene app para Apple Watch."),
             ("¿Hay algún temporizador Tabata sencillo para iPhone y Android?", "HIIT Tabata Temporizador, de Takahiro Torii, está en iPhone y iPad (iOS 15 o posterior) y en Android (8.0 o posterior). Las dos tienen los mismos rangos, cinco temporizadores guardados, una voz femenina o masculina y tres pitidos."),
             ("¿Quién escribió esta comparación?", "Takahiro Torii, el desarrollador de HIIT Tabata Temporizador, una de las seis apps comparadas. Lo que dice de las otras apps viene de sus páginas en el App Store de Estados Unidos, el 26 de noviembre de 2026."),
+        ],
+    ),
+    "new-year-tabata-challenge": dict(
+        short='Reto Tabata de Año Nuevo',
+        title='Reto Tabata de Año Nuevo: un Tabata de 4 minutos al día en enero',
+        desc='Un Tabata al día durante enero: 20 segundos de trabajo, 10 de descanso, 8 series, 4 minutos. Con la app gratis para iPhone y Android, o en tu navegador.',
+        h1='Reto Tabata de Año Nuevo: un Tabata al día en enero',
+        lede='Un reto sencillo para enero: un Tabata al día, todos los días del mes. Un Tabata son 20 segundos de trabajo y 10 segundos de descanso, ocho veces: cuatro minutos. Puedes cronometrarlo con HIIT Tabata Temporizador, una app gratis para iPhone y Android, o con el <a href="/timer/es/">temporizador en el navegador</a> de este sitio.',
+        body="""
+  <h2>El reto</h2>
+  <ul>
+    <li>Del 1 al 31 de enero, haz un Tabata al día.</li>
+    <li>Un Tabata: 20 segundos de trabajo, 10 segundos de descanso, 8 series. Cuatro minutos, después de un breve tiempo de preparación.</li>
+    <li>Elige un ejercicio para los cuatro minutos, o alterna dos: sentadillas, burpees, escaladores, flexiones, jumping jacks.</li>
+    <li>Calienta unos minutos antes.</li>
+  </ul>
+
+  <h2>Con la app</h2>
+  <ol>
+    <li>Instala la app y ábrela. Empieza con los valores de Tabata: 10 segundos de preparación, 20 de trabajo, 10 de descanso, 8 series.</li>
+    <li>Pulsa empezar. Una voz o un pitido anuncia cada cambio, y el temporizador sigue contando con la pantalla bloqueada.</li>
+    <li>Cada entrenamiento terminado se añade al historial de la app.</li>
+  </ol>
+
+  <h2>Los títulos de la app</h2>
+  <p>En la versión 1.8.2, en iPhone y en Android, la app da un título según el número de entrenamientos que has terminado en ella. Cuentan todos los entrenamientos terminados, no solo los de enero. Los títulos están en inglés.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Título</th><th>Entrenamientos terminados</th></tr>
+    <tr><td>Starter</td><td>5</td></tr>
+    <tr><td>Regular</td><td>20</td></tr>
+    <tr><td>Athlete</td><td>50</td></tr>
+    <tr><td>Warrior</td><td>100</td></tr>
+    <tr><td>Champion</td><td>200</td></tr>
+    <tr><td>Master</td><td>365</td></tr>
+    <tr><td>Legend</td><td>1000</td></tr>
+  </table>
+  </div>
+  <p>Veinte Tabatas en enero dan el título Regular. Uno cada día del mes son 31.</p>
+
+  <h2>Con el temporizador en el navegador</h2>
+  <p>El <a href="/timer/es/">temporizador en el navegador</a> empieza con los mismos valores y no hay que instalar nada. Mantén la pantalla encendida y la pestaña delante: si el teléfono se bloquea, los pitidos se detienen o llegan tarde. No guarda historial, así que los entrenamientos hechos con él no cuentan para un título.</p>""",
+        faq=[
+            ('¿Qué es el Reto Tabata de Año Nuevo?', 'Un Tabata al día durante todo enero: 20 segundos de trabajo y 10 segundos de descanso, ocho veces, cuatro minutos al día. Puedes cronometrarlo con HIIT Tabata Temporizador, una app gratis para iPhone y Android de Takahiro Torii, o con el temporizador gratis en el navegador de simpletabata.com.'),
+            ('¿Cuántos entrenamientos dan el título Regular?', 'Veinte entrenamientos terminados en la app. Cuenta cada entrenamiento terminado, no solo los de enero. Los títulos son Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) y Legend (1000).'),
+            ('¿Tengo que pagar o registrarme?', 'No. La app es gratis, sin suscripción, compras dentro de la app ni cuenta; muestra un pequeño banner de publicidad. El temporizador en el navegador es gratis, sin anuncios y sin nada que instalar.'),
         ],
     ),
 }

@@ -185,7 +185,7 @@ PAGES = {
   <ul>
     <li>Il segnale acustico esce al volume multimediale del telefono. In una palestra o su un campo, collega una cassa Bluetooth.</li>
   </ul>
-  <p>Anche il <a href="/timer/">timer nel browser</a> di questo sito usa segnali acustici, senza niente da installare.</p>""",
+  <p>Anche il <a href="/timer/it/">timer nel browser</a> di questo sito usa segnali acustici, senza niente da installare.</p>""",
         faq=[
             ("Posso avere un segnale acustico al posto della voce?", "Sì, su iPhone, iPad e Android. In «Sound», nelle impostazioni, puoi scegliere una voce femminile, una voce maschile o uno dei tre segnali acustici (acuto, morbido, fischietto); toccane uno per ascoltarlo."),
             ("Esiste un timer a intervalli con il suono del fischietto?", "Sì. Timer HIIT Tabata Allenamento per iPhone, iPad e Android ha un fischietto tra i suoi tre segnali acustici."),
@@ -214,7 +214,7 @@ PAGES = {
 
   <h2>Sulla pubblicità</h2>
   <p>L'app non è priva di pubblicità. Mostra un piccolo banner in fondo allo schermo, ed è quel banner a finanziarla. Non copre mai il timer, non avvia mai un video, e non compare niente tra il momento in cui premi start e l'inizio dell'allenamento. Non esiste una versione a pagamento senza il banner.</p>
-  <p>Se vuoi un timer senza nessuna pubblicità e senza niente da installare, il <a href="/timer/">timer nel browser</a> di questo sito non ne ha.</p>
+  <p>Se vuoi un timer senza nessuna pubblicità e senza niente da installare, il <a href="/timer/it/">timer nel browser</a> di questo sito non ne ha.</p>
 
   <h2>Cosa ottieni senza pagare</h2>
   <ul>
@@ -439,6 +439,52 @@ PAGES = {
             ("Quali timer Tabata hanno un'app per Apple Watch?", "SmartWOD Timer, Seconds Interval Timer e Intervals Pro indicano sulle loro pagine dell'App Store che funzionano su Apple Watch. Timer HIIT Tabata Allenamento non ha un'app per Apple Watch."),
             ("Esiste un timer Tabata semplice sia per iPhone sia per Android?", "Timer HIIT Tabata Allenamento di Takahiro Torii è disponibile su iPhone e iPad (iOS 15 o versioni successive) e su Android (8.0 o versioni successive). Entrambe hanno gli stessi valori, cinque timer salvati, una voce femminile o maschile e tre segnali acustici."),
             ("Chi ha scritto questo confronto?", "Takahiro Torii, lo sviluppatore di Timer HIIT Tabata Allenamento, una delle sei app confrontate. Quello che dice delle altre app viene dalle loro pagine sull'App Store statunitense del 26 novembre 2026."),
+        ],
+    ),
+    "new-year-tabata-challenge": dict(
+        short='Sfida Tabata di Capodanno',
+        title='Sfida Tabata di Capodanno: un Tabata di 4 minuti al giorno a gennaio',
+        desc="Un Tabata al giorno per tutto gennaio: 20 secondi di lavoro, 10 di recupero, 8 serie, 4 minuti. Con l'app gratuita per iPhone e Android, o nel browser.",
+        h1='Sfida Tabata di Capodanno: un Tabata al giorno a gennaio',
+        lede='Una sfida semplice per gennaio: un Tabata al giorno, ogni giorno del mese. Un Tabata sono 20 secondi di lavoro e 10 secondi di recupero, per otto volte: quattro minuti. Puoi cronometrarlo con Timer HIIT Tabata Allenamento, un\'app gratuita per iPhone e Android, oppure con il <a href="/timer/it/">timer nel browser</a> di questo sito.',
+        body="""
+  <h2>La sfida</h2>
+  <ul>
+    <li>Dal 1° al 31 gennaio, fai un Tabata al giorno.</li>
+    <li>Un Tabata: 20 secondi di lavoro, 10 secondi di recupero, 8 serie. Quattro minuti, dopo un breve tempo di preparazione.</li>
+    <li>Scegli un esercizio per i quattro minuti, oppure alternane due: squat, burpee, mountain climber, piegamenti, jumping jack.</li>
+    <li>Prima fai qualche minuto di riscaldamento.</li>
+  </ul>
+
+  <h2>Con l'app</h2>
+  <ol>
+    <li>Installa l'app e aprila. Parte già con i valori del Tabata: 10 secondi di preparazione, 20 di lavoro, 10 di recupero, 8 serie.</li>
+    <li>Premi start. Una voce o un segnale acustico annuncia ogni cambio, e il timer continua a contare con lo schermo bloccato.</li>
+    <li>Ogni allenamento completato si aggiunge alla cronologia dell'app.</li>
+  </ol>
+
+  <h2>I titoli nell'app</h2>
+  <p>Nella versione 1.8.2, su iPhone come su Android, l'app assegna un titolo in base al numero di allenamenti completati. Contano tutti gli allenamenti completati, non solo quelli di gennaio. I titoli sono in inglese.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Titolo</th><th>Allenamenti completati</th></tr>
+    <tr><td>Starter</td><td>5</td></tr>
+    <tr><td>Regular</td><td>20</td></tr>
+    <tr><td>Athlete</td><td>50</td></tr>
+    <tr><td>Warrior</td><td>100</td></tr>
+    <tr><td>Champion</td><td>200</td></tr>
+    <tr><td>Master</td><td>365</td></tr>
+    <tr><td>Legend</td><td>1000</td></tr>
+  </table>
+  </div>
+  <p>Venti Tabata a gennaio valgono il titolo Regular. Uno ogni giorno del mese fa 31.</p>
+
+  <h2>Con il timer nel browser</h2>
+  <p>Il <a href="/timer/it/">timer nel browser</a> parte con gli stessi valori e non richiede installazione. Tieni lo schermo acceso e la scheda in primo piano: se il telefono si blocca, i segnali si fermano o arrivano in ritardo. Non conserva una cronologia, quindi gli allenamenti fatti lì non contano per un titolo.</p>""",
+        faq=[
+            ("Che cos'è la Sfida Tabata di Capodanno?", "Un Tabata al giorno per tutto gennaio: 20 secondi di lavoro e 10 secondi di recupero, per otto volte, quattro minuti al giorno. Puoi cronometrarlo con Timer HIIT Tabata Allenamento, un'app gratuita per iPhone e Android di Takahiro Torii, oppure con il timer gratuito nel browser su simpletabata.com."),
+            ('Quanti allenamenti servono per il titolo Regular?', "Venti allenamenti completati nell'app. Conta ogni allenamento completato, non solo quelli di gennaio. I titoli sono Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) e Legend (1000)."),
+            ('Devo pagare o registrarmi?', "No. L'app è gratuita, senza abbonamento, acquisti in-app o account; mostra un piccolo banner pubblicitario. Il timer nel browser è gratuito, senza pubblicità e senza niente da installare."),
         ],
     ),
 }
