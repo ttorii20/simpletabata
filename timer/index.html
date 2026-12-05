@@ -8,6 +8,10 @@
 <link rel="canonical" href="https://simpletabata.com/timer/">
 <link rel="alternate" hreflang="en" href="https://simpletabata.com/timer/">
 <link rel="alternate" hreflang="ja" href="https://simpletabata.com/timer/ja/">
+<link rel="alternate" hreflang="fr" href="https://simpletabata.com/timer/fr/">
+<link rel="alternate" hreflang="de" href="https://simpletabata.com/timer/de/">
+<link rel="alternate" hreflang="it" href="https://simpletabata.com/timer/it/">
+<link rel="alternate" hreflang="es" href="https://simpletabata.com/timer/es/">
 <link rel="alternate" hreflang="x-default" href="https://simpletabata.com/timer/">
 <link rel="icon" href="/icon.png">
 <meta property="og:type" content="website">
@@ -127,7 +131,7 @@
 </head>
 <body>
 <main>
-  <p class="lang"><a href="/timer/" lang="en">English</a><a href="/timer/ja/" lang="ja">日本語</a></p>
+  <p class="lang"><a href="/timer/" lang="en">English</a><a href="/timer/ja/" lang="ja">日本語</a><a href="/timer/fr/" lang="fr">Français</a><a href="/timer/de/" lang="de">Deutsch</a><a href="/timer/it/" lang="it">Italiano</a><a href="/timer/es/" lang="es">Español</a></p>
 
   <h1>Online Tabata Timer</h1>
   <p class="by">by Takahiro Torii · runs in your browser · free</p>
@@ -195,8 +199,8 @@
   <p>This page is the small sibling of <a href="/">Tabata &amp; HIIT Interval Timer</a>, an app for iPhone and Android by the same developer. The app does what a browser cannot do reliably:</p>
   <ul>
     <li>It keeps running with the phone locked or another app in front.</li>
-    <li>A spoken countdown, in a female or male voice, plays over your music. On iPhone you can choose beeps instead.</li>
-    <li>Up to five saved timers on iPhone.</li>
+    <li>A spoken countdown, in a female or male voice, or one of three beeps, plays over your music. The voice speaks English.</li>
+    <li>Up to five saved timers.</li>
     <li>Workout history.</li>
   </ul>
   <p>It is free, with one small banner ad and no account.</p>
@@ -213,12 +217,13 @@
     <a href="/privacy.html">Privacy Policy</a>
     <a href="mailto:support@simpletabata.com">Contact: support@simpletabata.com</a>
     <a href="https://ttorii20.github.io/">Takahiro Torii</a>
-    <span>Last updated 23 November 2026</span>
+    <span>Last updated 5 December 2026</span>
   </footer>
 </main>
 <script>
-/* This script is the same, byte for byte, in /timer/ and /timer/ja/.
-   timer/test/timer.test.js reads it out of both pages and checks that. */
+/* This script is the same, byte for byte, in every page under /timer/
+   (en, ja, fr, de, it, es). timer/test/timer.test.js reads it out of all of
+   them and checks that. */
 (function () {
   'use strict';
 

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Writes the pages that answer one question each: boxing rounds, a class or
 a team, no connection, a beep instead of a voice, free with no subscription,
-music playing, Android, the simplest timer, and a comparison with other apps.
+music playing, Android, the simplest timer, a comparison with other apps, and
+a New Year challenge for January.
 
     python3 build_uses.py .
 
@@ -20,6 +21,10 @@ BASE = "https://simpletabata.com"
 UPDATED = {"en": "28 November 2026", "ja": "2026年11月28日", "fr": "28 novembre 2026", "de": "28. November 2026", "it": "28 novembre 2026", "es": "28 de noviembre de 2026"}
 MODIFIED = {l: "2026-11-28" for l in ("en", "ja", "fr", "de", "it", "es")}
 LANGS = ("en", "ja", "fr", "de", "it", "es")
+# Pages written later than the rest carry their own dates: slug -> (dateModified, footer date by language).
+PAGE_DATES = {
+    "new-year-tabata-challenge": ("2026-12-05", {"en": "5 December 2026", "ja": "2026年12月5日", "fr": "5 décembre 2026", "de": "5. Dezember 2026", "it": "5 dicembre 2026", "es": "5 de diciembre de 2026"}),
+}
 NAMES = {"en": "English", "ja": "日本語", "fr": "Français", "de": "Deutsch", "it": "Italiano", "es": "Español"}
 
 STYLE = """  :root { --ink:#1c1c1e; --muted:#6b6b70; --rule:#e4e4e7; --bg:#fff; --accent:#c9b817; --card:#f6f6f7; }
@@ -85,7 +90,7 @@ UI = {
         ios="Télécharger dans l'App Store", ios_url="https://apps.apple.com/fr/app/id1166542235",
         play="Disponible sur Google Play",
         questions="Questions", related="Autres usages", get="Obtenir l'app",
-        about="Présentation de l'app", timer="Minuteur dans le navigateur (en anglais)", timer_url="/timer/",
+        about="Présentation de l'app", timer="Minuteur dans le navigateur", timer_url="/timer/fr/",
         privacy="Politique de confidentialité", contact="Contact", updated="Dernière mise à jour :",
         alt="Icône de l'app Minuteur Sport HIIT &amp; Tabata",
     ),
@@ -95,7 +100,7 @@ UI = {
         ios="Laden im App Store", ios_url="https://apps.apple.com/de/app/id1166542235",
         play="Jetzt bei Google Play",
         questions="Fragen", related="Weitere Einsatzzwecke", get="App laden",
-        about="Über die App", timer="Timer im Browser (auf Englisch)", timer_url="/timer/",
+        about="Über die App", timer="Timer im Browser", timer_url="/timer/de/",
         privacy="Datenschutzerklärung", contact="Kontakt", updated="Zuletzt aktualisiert:",
         alt="App-Symbol von Intervall-Timer HIIT &amp; Tabata",
     ),
@@ -105,7 +110,7 @@ UI = {
         ios="Scarica su App Store", ios_url="https://apps.apple.com/it/app/id1166542235",
         play="Disponibile su Google Play",
         questions="Domande", related="Altri usi", get="Scarica l'app",
-        about="Informazioni sull'app", timer="Timer nel browser (in inglese)", timer_url="/timer/",
+        about="Informazioni sull'app", timer="Timer nel browser", timer_url="/timer/it/",
         privacy="Informativa sulla privacy", contact="Contatto", updated="Ultimo aggiornamento:",
         alt="Icona dell'app Timer HIIT Tabata Allenamento",
     ),
@@ -115,7 +120,7 @@ UI = {
         ios="Descargar en el App Store", ios_url="https://apps.apple.com/es/app/id1166542235",
         play="Disponible en Google Play",
         questions="Preguntas", related="Otros usos", get="Descargar la app",
-        about="Sobre la app", timer="Temporizador en el navegador (en inglés)", timer_url="/timer/",
+        about="Sobre la app", timer="Temporizador en el navegador", timer_url="/timer/es/",
         privacy="Política de privacidad", contact="Contacto", updated="Última actualización:",
         alt="Icono de la app HIIT Tabata Temporizador",
     ),
@@ -1016,6 +1021,100 @@ PAGES = {
             ],
         ),
     },
+    "new-year-tabata-challenge": {
+        "en": dict(
+            short='New Year Tabata Challenge',
+            title='New Year Tabata Challenge: one 4-minute Tabata a day in January',
+            desc='One Tabata a day through January: 20 seconds work, 10 seconds rest, 8 sets, 4 minutes. Time it with the free app for iPhone and Android, or in your browser.',
+            h1='New Year Tabata Challenge: one Tabata a day in January',
+            lede='A plain challenge for January: one Tabata a day, every day of the month. A Tabata is 20 seconds of work and 10 seconds of rest, eight times: four minutes. You can time it with Tabata &amp; HIIT Interval Timer, a free app for iPhone and Android, or with the <a href="/timer/">timer in your browser</a> on this site.',
+            body="""
+  <h2>The challenge</h2>
+  <ul>
+    <li>From 1 to 31 January, do one Tabata a day.</li>
+    <li>One Tabata: 20 seconds of work, 10 seconds of rest, 8 sets. Four minutes, after a short ready time.</li>
+    <li>Choose one exercise for the four minutes, or alternate two: squats, burpees, mountain climbers, push-ups, jumping jacks.</li>
+    <li>Warm up for a few minutes first.</li>
+  </ul>
+
+  <h2>With the app</h2>
+  <ol>
+    <li>Install the app and open it. It starts on the Tabata numbers: 10 seconds ready, 20 seconds work, 10 seconds rest, 8 sets.</li>
+    <li>Press start. A voice or a beep calls each change, and the timer keeps counting with the screen locked.</li>
+    <li>Each finished workout is added to the history in the app.</li>
+  </ol>
+
+  <h2>Titles in the app</h2>
+  <p>In version 1.8.2, on iPhone and on Android, the app gives a title for the number of workouts you have finished in it. The count includes every finished workout, not only January's.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Title</th><th>Finished workouts</th></tr>
+    <tr><td>Starter</td><td>5</td></tr>
+    <tr><td>Regular</td><td>20</td></tr>
+    <tr><td>Athlete</td><td>50</td></tr>
+    <tr><td>Warrior</td><td>100</td></tr>
+    <tr><td>Champion</td><td>200</td></tr>
+    <tr><td>Master</td><td>365</td></tr>
+    <tr><td>Legend</td><td>1000</td></tr>
+  </table>
+  </div>
+  <p>Twenty Tabatas in January earns Regular. One every day of the month is 31.</p>
+
+  <h2>With the browser timer</h2>
+  <p>The <a href="/timer/">timer in your browser</a> starts on the same numbers and needs nothing installed. Keep the screen on and the tab in front: if the phone locks, the beeps stop or come late. It keeps no history, so workouts timed there do not count towards a title.</p>""",
+            faq=[
+                ('What is the New Year Tabata Challenge?', 'One Tabata a day through January: 20 seconds of work and 10 seconds of rest, eight times, four minutes a day. You can time it with Tabata & HIIT Interval Timer, a free app for iPhone and Android by Takahiro Torii, or with the free timer in your browser on simpletabata.com.'),
+                ('How many workouts earn the Regular title?', 'Twenty finished workouts in the app. Every finished workout counts, not only those in January. The titles are Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) and Legend (1000).'),
+                ('Do I have to pay or sign up?', 'No. The app is free, with no subscription, in-app purchase or account; it shows one small banner ad. The browser timer is free, has no ads and needs nothing installed.'),
+            ],
+        ),
+        "ja": dict(
+            short='新年タバタチャレンジ',
+            title='新年タバタチャレンジ｜1月は毎日1回、4分のタバタ',
+            desc='1月の毎日、タバタを1回。運動20秒・休憩10秒を8セット、4分です。無料の iPhone・Android アプリか、このサイトのブラウザ版タイマーで計れます。',
+            h1='新年タバタチャレンジ: 1月は毎日1回タバタ',
+            lede='1月のあいだ、毎日1回タバタをする。それだけのチャレンジです。タバタは運動20秒・休憩10秒を8回、合計4分。無料の iPhone・Android アプリ「HIIT &amp; Tabata Timer - タバタタイマー」か、このサイトの<a href="/timer/ja/">ブラウザ版タイマー</a>で計れます。',
+            body="""
+  <h2>やること</h2>
+  <ul>
+    <li>1月1日から31日まで、1日1回タバタをします。</li>
+    <li>タバタ1回は、運動20秒・休憩10秒を8セット。短い準備時間のあと、4分です。</li>
+    <li>4分間は1つの種目でも、2つを交互にしてもかまいません。スクワット、バーピー、マウンテンクライマー、腕立て伏せ、ジャンピングジャックなど。</li>
+    <li>始める前に数分ウォームアップをしてください。</li>
+  </ul>
+
+  <h2>アプリで計る</h2>
+  <ol>
+    <li>アプリをインストールして開きます。最初からタバタの設定（準備10秒・運動20秒・休憩10秒・8セット）になっています。</li>
+    <li>スタートを押します。切り替わりを声かビープ音で知らせ、画面をロックしても動き続けます。</li>
+    <li>終えたワークアウトは、アプリの履歴に残ります。</li>
+  </ol>
+
+  <h2>アプリの称号</h2>
+  <p>バージョン 1.8.2 では、iPhone でも Android でも、アプリで終えたワークアウトの回数に応じて称号が付きます。数えるのはこれまでに終えたすべてのワークアウトで、1月の分だけではありません。称号の表示は英語です。</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>称号</th><th>終えたワークアウト</th></tr>
+    <tr><td>Starter</td><td>5回</td></tr>
+    <tr><td>Regular</td><td>20回</td></tr>
+    <tr><td>Athlete</td><td>50回</td></tr>
+    <tr><td>Warrior</td><td>100回</td></tr>
+    <tr><td>Champion</td><td>200回</td></tr>
+    <tr><td>Master</td><td>365回</td></tr>
+    <tr><td>Legend</td><td>1000回</td></tr>
+  </table>
+  </div>
+  <p>1月にタバタを20回終えると Regular になります。1か月毎日なら31回です。</p>
+
+  <h2>ブラウザ版タイマーで計る</h2>
+  <p>このサイトの<a href="/timer/ja/">ブラウザ版タイマー</a>も同じ設定で始まり、インストールは不要です。画面を点けたまま、タブを表示した状態で使ってください。スマートフォンがロックされると、ビープ音が止まるか遅れて鳴ります。履歴は残らないので、ブラウザ版で計った回数は称号には数えられません。</p>""",
+            faq=[
+                ('新年タバタチャレンジとは？', '1月のあいだ毎日1回、運動20秒・休憩10秒を8回、1日4分のタバタをするチャレンジです。Takahiro Torii の無料アプリ「HIIT & Tabata Timer - タバタタイマー」（iPhone・Android）か、simpletabata.com の無料のブラウザ版タイマーで計れます。'),
+                ('Regular の称号は何回で付きますか？', 'アプリで終えたワークアウト20回です。1月の分だけでなく、これまでに終えたすべてのワークアウトが数えられます。称号は Starter（5回）、Regular（20回）、Athlete（50回）、Warrior（100回）、Champion（200回）、Master（365回）、Legend（1000回）です。'),
+                ('お金や登録は必要ですか？', 'いりません。アプリは無料で、サブスクリプション・アプリ内課金・アカウント登録がなく、広告は小さなバナー1つだけです。ブラウザ版タイマーは無料で広告もなく、インストールも不要です。'),
+            ],
+        ),
+    },
 }
 
 SLUGS = list(PAGES)
@@ -1038,6 +1137,8 @@ def path(lang, slug):
 
 def page(lang, slug):
     p, u = PAGES[slug][lang], UI[lang]
+    modified, updated = PAGE_DATES.get(slug, (MODIFIED[lang], UPDATED))
+    updated = updated[lang]
     e = html.escape
     ld = [
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
@@ -1045,7 +1146,7 @@ def page(lang, slug):
                          "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"]]},
         {"@context": "https://schema.org", "@type": "WebPage", "inLanguage": lang,
          "name": p["h1"], "url": BASE + path(lang, slug),
-         "dateModified": MODIFIED[lang],
+         "dateModified": modified,
          "author": {"@type": "Person", "name": "Takahiro Torii"},
          "about": {"@type": "SoftwareApplication", "name": u["app_plain"],
                    "applicationCategory": "HealthApplication",
@@ -1123,7 +1224,7 @@ def page(lang, slug):
     <a href="{u['timer_url']}">{u['timer']}</a>
     <a href="/privacy.html">{u['privacy']}</a>
     <a href="mailto:support@simpletabata.com">{u['contact']}: support@simpletabata.com</a>
-    <span>{u['updated']} {UPDATED[lang]}</span>
+    <span>{u['updated']} {updated}</span>
   </footer>
 </main>
 </body>

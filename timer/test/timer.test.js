@@ -17,6 +17,10 @@ const path = require('node:path');
 const PAGES = {
   en: path.join(__dirname, '..', 'index.html'),
   ja: path.join(__dirname, '..', 'ja', 'index.html'),
+  fr: path.join(__dirname, '..', 'fr', 'index.html'),
+  de: path.join(__dirname, '..', 'de', 'index.html'),
+  it: path.join(__dirname, '..', 'it', 'index.html'),
+  es: path.join(__dirname, '..', 'es', 'index.html'),
 };
 
 function read(file) {
@@ -42,13 +46,26 @@ function loadCore(html) {
   )();
 }
 
-const html = { en: read(PAGES.en), ja: read(PAGES.ja) };
+const html = Object.fromEntries(Object.entries(PAGES).map(([name, file]) => [name, read(file)]));
 const core = loadCore(html.en);
 const TABATA = { ready: 10, work: 20, rest: 10, sets: 8 };
 const at = (seconds, s = TABATA) => core.stateAt(s, seconds * 1000);
 
-test('both pages carry the same script, byte for byte', () => {
-  assert.equal(inlineScript(html.ja), inlineScript(html.en));
+test('every page carries the same script, byte for byte', () => {
+  for (const name of Object.keys(PAGES)) {
+    if (name !== 'en') assert.equal(inlineScript(html[name]), inlineScript(html.en), name);
+  }
+});
+
+test('every page lists all six pages as alternates, with English as x-default', () => {
+  const urls = Object.keys(PAGES).map((name) => 'https://simpletabata.com/timer/' + (name === 'en' ? '' : name + '/'));
+  for (const [name, page] of Object.entries(html)) {
+    for (const [i, other] of Object.keys(PAGES).entries()) {
+      assert.ok(page.includes('<link rel="alternate" hreflang="' + other + '" href="' + urls[i] + '">'), name + ' -> ' + other);
+    }
+    assert.ok(page.includes('<link rel="alternate" hreflang="x-default" href="https://simpletabata.com/timer/">'), name);
+    assert.ok(page.includes('<html lang="' + name + '">'), name);
+  }
 });
 
 test('defaults are the Tabata protocol', () => {
@@ -248,7 +265,7 @@ test('pages are self-contained: nothing is loaded from another host', () => {
 });
 
 test('structured data is valid JSON and says only what the page says', () => {
-  const expected = { en: 'https://simpletabata.com/timer/', ja: 'https://simpletabata.com/timer/ja/' };
+  const expected = Object.fromEntries(Object.keys(PAGES).map((name) => [name, 'https://simpletabata.com/timer/' + (name === 'en' ? '' : name + '/')]));
   for (const [name, page] of Object.entries(html)) {
     const block = page.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
     assert.ok(block, name + ': JSON-LD missing');

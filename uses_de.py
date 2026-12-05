@@ -182,7 +182,7 @@ PAGES = {
   <ul>
     <li>Der Signalton wird in der Medienlautstärke des Handys abgespielt. Für die Halle oder den Sportplatz einen Bluetooth-Lautsprecher verbinden.</li>
   </ul>
-  <p>Auch der <a href="/timer/">Timer im Browser</a> auf dieser Website arbeitet mit Signaltönen, ganz ohne Installation.</p>""",
+  <p>Auch der <a href="/timer/de/">Timer im Browser</a> auf dieser Website arbeitet mit Signaltönen, ganz ohne Installation.</p>""",
         faq=[
             ("Gibt es statt der Stimme auch einen Signalton?", "Ja, auf iPhone, iPad und Android. Unter „Sound“ in den Einstellungen stehen eine weibliche Stimme, eine männliche Stimme und drei Signaltöne (scharf, weich, Pfeife) zur Wahl; antippen, um sie zu hören."),
             ("Gibt es einen Intervall-Timer mit Pfeifton?", "Ja. Intervall-Timer HIIT & Tabata für iPhone, iPad und Android hat unter seinen drei Signaltönen eine Pfeife."),
@@ -211,7 +211,7 @@ PAGES = {
 
   <h2>Zur Werbung</h2>
   <p>Die App ist nicht werbefrei. Sie zeigt ein kleines Banner am unteren Bildschirmrand, und dieses Banner finanziert sie. Es verdeckt nie den Timer, es spielt nie ein Video ab, und zwischen dem Druck auf Start und dem Beginn des Workouts erscheint nichts. Eine Bezahlversion ohne das Banner gibt es nicht.</p>
-  <p>Wer einen Timer ganz ohne Werbung und ohne Installation möchte: Der <a href="/timer/">Timer im Browser</a> auf dieser Website hat keine.</p>
+  <p>Wer einen Timer ganz ohne Werbung und ohne Installation möchte: Der <a href="/timer/de/">Timer im Browser</a> auf dieser Website hat keine.</p>
 
   <h2>Was es ohne Bezahlen gibt</h2>
   <ul>
@@ -436,6 +436,52 @@ PAGES = {
             ("Welche Tabata-Timer-Apps gibt es für die Apple Watch?", "SmartWOD Timer, Seconds Interval Timer und Intervals Pro geben auf ihren App-Store-Seiten an, auf der Apple Watch zu laufen. Intervall-Timer HIIT & Tabata hat keine Apple-Watch-App."),
             ("Gibt es einen einfachen Tabata-Timer für iPhone und Android?", "Intervall-Timer HIIT & Tabata von Takahiro Torii gibt es für iPhone und iPad (iOS 15 oder neuer) und für Android (8.0 oder neuer). Beide haben dieselben Bereiche, fünf gespeicherte Timer, eine weibliche oder männliche Stimme und drei Signaltöne."),
             ("Wer hat diesen Vergleich geschrieben?", "Takahiro Torii, der Entwickler von Intervall-Timer HIIT & Tabata, einer der sechs verglichenen Apps. Die Angaben zu den anderen Apps stammen von ihren Seiten im US-amerikanischen App Store vom 26. November 2026."),
+        ],
+    ),
+    "new-year-tabata-challenge": dict(
+        short='Neujahrs-Tabata-Challenge',
+        title='Neujahrs-Tabata-Challenge: im Januar jeden Tag 4 Minuten Tabata',
+        desc='Im Januar jeden Tag ein Tabata: 20 Sekunden Belastung, 10 Sekunden Pause, 8 Sätze, 4 Minuten. Mit der kostenlosen App für iPhone und Android oder im Browser.',
+        h1='Neujahrs-Tabata-Challenge: im Januar jeden Tag ein Tabata',
+        lede='Eine schlichte Challenge für den Januar: jeden Tag des Monats ein Tabata. Ein Tabata sind 20 Sekunden Belastung und 10 Sekunden Pause, achtmal: vier Minuten. Stoppen lässt es sich mit Intervall-Timer HIIT &amp; Tabata, einer kostenlosen App für iPhone und Android, oder mit dem <a href="/timer/de/">Timer im Browser</a> auf dieser Website.',
+        body="""
+  <h2>Die Challenge</h2>
+  <ul>
+    <li>Vom 1. bis 31. Januar jeden Tag ein Tabata.</li>
+    <li>Ein Tabata: 20 Sekunden Belastung, 10 Sekunden Pause, 8 Sätze. Vier Minuten, nach einer kurzen Vorbereitungszeit.</li>
+    <li>Eine Übung für die vier Minuten wählen oder zwei abwechseln: Kniebeugen, Burpees, Mountain Climbers, Liegestütze, Hampelmänner.</li>
+    <li>Vorher ein paar Minuten aufwärmen.</li>
+  </ul>
+
+  <h2>Mit der App</h2>
+  <ol>
+    <li>Die App installieren und öffnen. Sie startet mit den Tabata-Werten: 10 Sekunden Vorbereitung, 20 Sekunden Belastung, 10 Sekunden Pause, 8 Sätze.</li>
+    <li>Start drücken. Eine Stimme oder ein Signalton sagt jeden Wechsel an, und der Timer läuft bei gesperrtem Bildschirm weiter.</li>
+    <li>Jedes beendete Training kommt in den Verlauf der App.</li>
+  </ol>
+
+  <h2>Titel in der App</h2>
+  <p>In Version 1.8.2 vergibt die App auf iPhone wie auf Android einen Titel für die Zahl der Trainings, die in ihr beendet wurden. Gezählt wird jedes beendete Training, nicht nur die im Januar. Die Titel sind englisch.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Titel</th><th>Beendete Trainings</th></tr>
+    <tr><td>Starter</td><td>5</td></tr>
+    <tr><td>Regular</td><td>20</td></tr>
+    <tr><td>Athlete</td><td>50</td></tr>
+    <tr><td>Warrior</td><td>100</td></tr>
+    <tr><td>Champion</td><td>200</td></tr>
+    <tr><td>Master</td><td>365</td></tr>
+    <tr><td>Legend</td><td>1000</td></tr>
+  </table>
+  </div>
+  <p>Zwanzig Tabatas im Januar ergeben den Titel Regular. Eines an jedem Tag des Monats sind 31.</p>
+
+  <h2>Mit dem Timer im Browser</h2>
+  <p>Der <a href="/timer/de/">Timer im Browser</a> startet mit denselben Werten und braucht keine Installation. Den Bildschirm eingeschaltet und den Tab im Vordergrund lassen: Wird das Handy gesperrt, setzen die Signaltöne aus oder kommen zu spät. Er speichert keinen Verlauf, darum zählen Trainings dort nicht für einen Titel.</p>""",
+        faq=[
+            ('Was ist die Neujahrs-Tabata-Challenge?', 'Jeden Tag im Januar ein Tabata: 20 Sekunden Belastung und 10 Sekunden Pause, achtmal, vier Minuten am Tag. Stoppen lässt es sich mit Intervall-Timer HIIT & Tabata, einer kostenlosen App für iPhone und Android von Takahiro Torii, oder mit dem kostenlosen Timer im Browser auf simpletabata.com.'),
+            ('Wie viele Trainings braucht der Titel Regular?', 'Zwanzig in der App beendete Trainings. Jedes beendete Training zählt, nicht nur die im Januar. Die Titel sind Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) und Legend (1000).'),
+            ('Muss ich zahlen oder mich anmelden?', 'Nein. Die App ist kostenlos, ohne Abo, In-App-Käufe oder Konto; sie zeigt ein kleines Werbebanner. Der Timer im Browser ist kostenlos, ohne Werbung und ohne Installation.'),
         ],
     ),
 }

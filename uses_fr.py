@@ -185,7 +185,7 @@ PAGES = {
   <ul>
     <li>Le bip est joué au volume multimédia du téléphone. Dans un gymnase ou sur un terrain, connectez une enceinte Bluetooth.</li>
   </ul>
-  <p>Le <a href="/timer/">minuteur dans votre navigateur</a>, sur ce site, utilise lui aussi des bips, sans rien à installer.</p>""",
+  <p>Le <a href="/timer/fr/">minuteur dans votre navigateur</a>, sur ce site, utilise lui aussi des bips, sans rien à installer.</p>""",
         faq=[
             ("Puis-je avoir un bip à la place de la voix ?", "Oui, sur iPhone, iPad et Android. Dans les réglages, « Sound » propose une voix féminine, une voix masculine ou l'un des trois bips (aigu, doux, sifflet) ; touchez-en un pour l'écouter."),
             ("Existe-t-il un minuteur d'intervalles avec un son de sifflet ?", "Oui. Minuteur Sport HIIT & Tabata, pour iPhone, iPad et Android, compte un sifflet parmi ses trois bips."),
@@ -214,7 +214,7 @@ PAGES = {
 
   <h2>À propos de la publicité</h2>
   <p>L'app n'est pas sans publicité. Elle affiche une petite bannière en bas de l'écran, et c'est cette bannière qui la finance. Elle ne recouvre jamais le minuteur, ne lance jamais de vidéo, et rien n'apparaît entre le moment où vous appuyez sur démarrer et le début de la séance. Il n'existe pas de version payante sans la bannière.</p>
-  <p>Si vous voulez un minuteur sans aucune publicité et sans rien à installer, le <a href="/timer/">minuteur dans votre navigateur</a>, sur ce site, n'en a pas.</p>
+  <p>Si vous voulez un minuteur sans aucune publicité et sans rien à installer, le <a href="/timer/fr/">minuteur dans votre navigateur</a>, sur ce site, n'en a pas.</p>
 
   <h2>Ce que vous avez sans payer</h2>
   <ul>
@@ -439,6 +439,52 @@ PAGES = {
             ("Quels minuteurs Tabata ont une app Apple Watch ?", "SmartWOD Timer, Seconds Interval Timer et Intervals Pro indiquent sur leur page App Store qu'ils fonctionnent sur Apple Watch. Minuteur Sport HIIT & Tabata n'a pas d'app Apple Watch."),
             ("Existe-t-il un minuteur Tabata simple pour iPhone et Android ?", "Minuteur Sport HIIT & Tabata, de Takahiro Torii, existe sur iPhone et iPad (iOS 15 ou version ultérieure) et sur Android (8.0 ou version ultérieure). Les deux ont les mêmes plages, cinq minuteurs enregistrés, une voix féminine ou masculine et trois bips."),
             ("Qui a écrit ce comparatif ?", "Takahiro Torii, le développeur de Minuteur Sport HIIT & Tabata, l'une des six apps comparées. Ce qui est dit des autres apps vient de leurs pages sur l'App Store américain, le 26 novembre 2026."),
+        ],
+    ),
+    "new-year-tabata-challenge": dict(
+        short='Défi Tabata du Nouvel An',
+        title='Défi Tabata du Nouvel An : un Tabata de 4 minutes par jour en janvier',
+        desc="Un Tabata par jour en janvier : 20 secondes d'effort, 10 de repos, 8 séries, 4 minutes. Avec l'app gratuite pour iPhone et Android, ou dans votre navigateur.",
+        h1='Défi Tabata du Nouvel An : un Tabata par jour en janvier',
+        lede='Un défi tout simple pour janvier : un Tabata par jour, chaque jour du mois. Un Tabata, c\'est 20 secondes d\'effort et 10 secondes de repos, huit fois : quatre minutes. Vous pouvez le chronométrer avec Minuteur Sport HIIT &amp; Tabata, une app gratuite pour iPhone et Android, ou avec le <a href="/timer/fr/">minuteur dans votre navigateur</a>, sur ce site.',
+        body="""
+  <h2>Le défi</h2>
+  <ul>
+    <li>Du 1er au 31 janvier, faites un Tabata par jour.</li>
+    <li>Un Tabata : 20 secondes d'effort, 10 secondes de repos, 8 séries. Quatre minutes, après un court temps de préparation.</li>
+    <li>Choisissez un exercice pour les quatre minutes, ou alternez-en deux : squats, burpees, mountain climbers, pompes, jumping jacks.</li>
+    <li>Échauffez-vous quelques minutes avant.</li>
+  </ul>
+
+  <h2>Avec l'app</h2>
+  <ol>
+    <li>Installez l'app et ouvrez-la. Elle démarre sur les réglages Tabata : 10 secondes de préparation, 20 secondes d'effort, 10 secondes de repos, 8 séries.</li>
+    <li>Appuyez sur démarrer. Une voix ou un bip annonce chaque changement, et le minuteur continue avec l'écran verrouillé.</li>
+    <li>Chaque séance terminée s'ajoute à l'historique de l'app.</li>
+  </ol>
+
+  <h2>Les titres dans l'app</h2>
+  <p>Dans la version 1.8.2, sur iPhone comme sur Android, l'app attribue un titre selon le nombre de séances que vous y avez terminées. Toutes les séances terminées comptent, pas seulement celles de janvier. Les titres sont en anglais.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Titre</th><th>Séances terminées</th></tr>
+    <tr><td>Starter</td><td>5</td></tr>
+    <tr><td>Regular</td><td>20</td></tr>
+    <tr><td>Athlete</td><td>50</td></tr>
+    <tr><td>Warrior</td><td>100</td></tr>
+    <tr><td>Champion</td><td>200</td></tr>
+    <tr><td>Master</td><td>365</td></tr>
+    <tr><td>Legend</td><td>1000</td></tr>
+  </table>
+  </div>
+  <p>Vingt Tabatas en janvier donnent le titre Regular. Un par jour pendant tout le mois, cela fait 31.</p>
+
+  <h2>Avec le minuteur dans le navigateur</h2>
+  <p>Le <a href="/timer/fr/">minuteur dans votre navigateur</a> démarre sur les mêmes réglages, sans rien à installer. Gardez l'écran allumé et l'onglet au premier plan : si le téléphone se verrouille, les bips s'arrêtent ou arrivent en retard. Il ne garde aucun historique ; les séances faites avec lui ne comptent donc pas pour un titre.</p>""",
+        faq=[
+            ("Qu'est-ce que le défi Tabata du Nouvel An ?", "Un Tabata par jour pendant tout janvier : 20 secondes d'effort et 10 secondes de repos, huit fois, quatre minutes par jour. Vous pouvez le chronométrer avec Minuteur Sport HIIT & Tabata, une app gratuite pour iPhone et Android de Takahiro Torii, ou avec le minuteur gratuit dans le navigateur sur simpletabata.com."),
+            ('Combien de séances faut-il pour le titre Regular ?', "Vingt séances terminées dans l'app. Toutes les séances terminées comptent, pas seulement celles de janvier. Les titres sont Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) et Legend (1000)."),
+            ('Faut-il payer ou créer un compte ?', "Non. L'app est gratuite, sans abonnement, sans achat intégré et sans compte ; elle affiche une petite bannière publicitaire. Le minuteur dans le navigateur est gratuit, sans publicité, et il n'y a rien à installer."),
         ],
     ),
 }
