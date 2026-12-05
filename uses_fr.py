@@ -6,8 +6,8 @@
 PAGES = {
     "boxing-round-timer": dict(
         short="Minuteur de rounds de boxe",
-        title="Minuteur de rounds de boxe gratuit pour iPhone et Android : rounds de 3 minutes, 1 minute de repos",
-        desc="Réglez des rounds de trois minutes avec une minute de repos dans Minuteur Sport HIIT & Tabata, une app gratuite de Takahiro Torii. Rounds jusqu'à cinq minutes, jusqu'à 40 rounds, voix ou bip, sans abonnement.",
+        title="Minuteur de rounds de boxe gratuit : rounds de 3 min, 1 min de repos",
+        desc="Réglez des rounds de 3 minutes avec 1 minute de repos dans Minuteur Sport HIIT & Tabata, une app gratuite. Jusqu'à 40 rounds, voix ou bip, sans abonnement.",
         h1="Minuteur de rounds de boxe gratuit : rounds de 3 minutes, 1 minute de repos",
         lede="Minuteur Sport HIIT &amp; Tabata chronomètre les rounds de boxe sur iPhone, iPad et Android. Un round peut durer jusqu'à cinq minutes et un repos jusqu'à deux, pour 2 à 40 rounds : des rounds de trois minutes avec une minute de repos se règlent donc directement. L'app est gratuite, sans abonnement et sans compte.",
         body="""
@@ -53,8 +53,8 @@ PAGES = {
     ),
     "team-practice-timer": dict(
         short="Minuteur pour un cours ou une équipe",
-        title="Minuteur d'intervalles pour un cours collectif ou un entraînement d'équipe : des bips puissants sur une enceinte",
-        desc="Circuits, navettes et ateliers pour tout un groupe avec Minuteur Sport HIIT & Tabata, une app gratuite de Takahiro Torii. Connectez une enceinte Bluetooth, choisissez le bip sifflet et laissez le téléphone sur le banc.",
+        title="Minuteur d'intervalles pour cours collectif ou équipe : bips puissants",
+        desc="Circuits, navettes et ateliers en groupe avec Minuteur Sport HIIT & Tabata, une app gratuite. Connectez une enceinte Bluetooth, choisissez le bip sifflet.",
         h1="Minuteur d'intervalles pour un cours collectif ou un entraînement d'équipe",
         lede="Minuteur Sport HIIT &amp; Tabata peut donner le tempo à tout un groupe. Connectez le téléphone à une enceinte Bluetooth, choisissez un bip, appuyez sur démarrer et laissez-le sur le banc : tout le monde entend quand partir et quand s'arrêter. L'app est gratuite, sans abonnement et sans compte.",
         body="""
@@ -106,7 +106,7 @@ PAGES = {
     "offline-interval-timer": dict(
         short="Minuteur d'intervalles hors ligne",
         title="Minuteur d'intervalles hors ligne : sans connexion, sans compte",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, fonctionne sans connexion Internet : le minuteur, la voix et les bips marchent tous hors ligne, sans compte ni identification. Gratuit pour iPhone, iPad et Android.",
+        desc="Minuteur Sport HIIT & Tabata fonctionne sans connexion Internet : minuteur, voix et bips marchent hors ligne, sans compte. Gratuit pour iPhone, iPad et Android.",
         h1="Un minuteur d'intervalles qui fonctionne hors ligne",
         lede="Minuteur Sport HIIT &amp; Tabata fonctionne sans connexion Internet. Le minuteur, la voix et les bips marchent tous hors ligne, et il n'y a aucun compte auquel se connecter : il démarre donc de la même façon dans une salle en sous-sol, sur un terrain ou en mode avion. Il est gratuit pour iPhone, iPad et Android.",
         body="""
@@ -151,7 +151,7 @@ PAGES = {
     "interval-timer-with-beeps": dict(
         short="Minuteur d'intervalles avec bips",
         title="Minuteur d'intervalles avec bips ou sifflet à la place de la voix",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, peut émettre un bip à la place de la voix sur iPhone et Android : aigu, doux ou sifflet. Gratuit, sans abonnement. Les bips portent dans toute une salle et n'ont pas de langue.",
+        desc="Minuteur Sport HIIT & Tabata peut émettre un bip à la place de la voix sur iPhone et Android : aigu, doux ou sifflet. Gratuit, sans abonnement.",
         h1="Minuteur d'intervalles avec bips ou sifflet à la place de la voix",
         lede="Sur iPhone, iPad et Android, Minuteur Sport HIIT &amp; Tabata peut émettre un bip à la place de la voix. Il y a trois bips : aigu, doux et sifflet. L'app est gratuite, sans abonnement et sans compte.",
         body="""
@@ -195,8 +195,8 @@ PAGES = {
     ),
     "free-interval-timer-no-subscription": dict(
         short="Gratuit, sans abonnement",
-        title="Minuteur d'intervalles gratuit sans abonnement, sans achats intégrés et sans compte",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, est gratuit sur iPhone, iPad et Android : sans abonnement, sans achats intégrés, sans compte, sans période d'essai. Une seule petite bannière publicitaire, aucune publicité plein écran ni vidéo.",
+        title="Minuteur d'intervalles gratuit, sans abonnement ni achats intégrés",
+        desc="Minuteur Sport HIIT & Tabata est gratuit sur iPhone, iPad et Android : sans abonnement, sans achats intégrés, sans compte, sans essai. Une petite bannière.",
         h1="Minuteur d'intervalles gratuit, sans abonnement et sans compte",
         lede="Minuteur Sport HIIT &amp; Tabata est gratuit, et il l'est entièrement : pas d'abonnement, pas d'achat intégré, pas de période d'essai et pas de compte. Il est financé par une seule petite bannière publicitaire en bas de l'écran. Il fonctionne sur iPhone, iPad et Android.",
         body="""
@@ -242,8 +242,8 @@ PAGES = {
     ),
     "interval-timer-with-music": dict(
         short="Minuteur d'intervalles avec musique",
-        title="Minuteur d'intervalles qui fonctionne avec la musique, en arrière-plan et écran verrouillé",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, fait entendre sa voix ou son bip par-dessus votre musique ou votre podcast sans les mettre en pause ni baisser le volume, et continue de compter en arrière-plan et écran verrouillé. Gratuit, sans abonnement.",
+        title="Minuteur d'intervalles avec musique, arrière-plan, écran verrouillé",
+        desc="Minuteur Sport HIIT & Tabata fait entendre sa voix ou son bip par-dessus votre musique sans la mettre en pause, en arrière-plan et écran verrouillé. Gratuit.",
         h1="Un minuteur d'intervalles qui fonctionne avec votre musique",
         lede="Minuteur Sport HIIT &amp; Tabata se superpose à ce que vous écoutez. La musique ou le podcast continue à son propre volume, et la voix ou le bip du minuteur se fait entendre par-dessus. Il continue de compter en arrière-plan et écran verrouillé. L'app est gratuite, sans abonnement et sans compte.",
         body="""
@@ -283,8 +283,8 @@ PAGES = {
     ),
     "tabata-timer-for-android": dict(
         short="Minuteur Tabata pour Android",
-        title="Minuteur Tabata gratuit pour Android : 20 secondes d'effort, 10 secondes de repos, sans abonnement",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, fonctionne sur Android 8.0 ou version ultérieure (paquet com.tabatatimer). Il s'ouvre sur le protocole Tabata classique, compte à voix haute, continue écran éteint et il est gratuit, sans abonnement ni compte.",
+        title="Minuteur Tabata gratuit pour Android : 20 s d'effort, 10 s de repos",
+        desc="Minuteur Sport HIIT & Tabata fonctionne sur Android 8.0 ou ultérieur. Protocole Tabata par défaut, décompte vocal, continue écran éteint. Sans abonnement.",
         h1="Minuteur Tabata gratuit pour Android",
         lede="Minuteur Sport HIIT &amp; Tabata est sur Google Play pour Android 8.0 ou version ultérieure. Il s'ouvre sur le protocole Tabata classique, 20 secondes d'effort et 10 secondes de repos pendant 8 séries, et une voix annonce chaque changement. Il est gratuit, sans abonnement, sans achats intégrés et sans compte.",
         body="""
@@ -337,8 +337,8 @@ PAGES = {
     ),
     "simple-interval-timer": dict(
         short="Un minuteur d'intervalles simple",
-        title="Minuteur d'intervalles simple pour le HIIT et le repos entre les séries : quatre valeurs et un bouton démarrer",
-        desc="Minuteur Sport HIIT & Tabata, de Takahiro Torii, est un minuteur d'intervalles simple pour iPhone, iPad et Android : préparation, effort, repos, séries, et démarrer. Pas de programmes, pas de vidéos, pas de compte. Gratuit, sans abonnement.",
+        title="Minuteur d'intervalles simple pour HIIT et repos entre séries",
+        desc="Minuteur Sport HIIT & Tabata est un minuteur d'intervalles simple pour iPhone, iPad et Android : préparation, effort, repos, séries, démarrer. Gratuit.",
         h1="Un minuteur d'intervalles simple : quatre valeurs et un bouton démarrer",
         lede="Minuteur Sport HIIT &amp; Tabata tient en quatre valeurs : le temps de préparation, le temps d'effort, le temps de repos et le nombre de séries. Réglez-les, appuyez sur démarrer, et une voix ou un bip vous dit quand partir et quand vous arrêter. Il n'y a pas de programmes d'entraînement, pas de vidéos et pas de compte. Il est gratuit pour iPhone, iPad et Android, sans abonnement.",
         body="""
@@ -395,8 +395,8 @@ PAGES = {
     ),
     "tabata-timer-apps-compared": dict(
         short="Comparatif des minuteurs Tabata",
-        title="Comparatif des applications de minuteur Tabata : laquelle pour quel entraînement",
-        desc="Six applications de minuteur Tabata et d'intervalles côte à côte : Minuteur Sport HIIT & Tabata, SmartWOD Timer, Seconds, Intervals Pro et deux autres. Ce que fait chacune, ce qui est gratuit, lesquelles tournent sur Apple Watch. Écrit par le développeur de l'une d'elles.",
+        title="Comparatif des applications de minuteur Tabata : laquelle choisir",
+        desc="Six applications de minuteur Tabata et d'intervalles : Minuteur Sport HIIT & Tabata, SmartWOD Timer, Seconds, Intervals Pro et deux autres. Prix, Apple Watch.",
         h1="Comparatif des minuteurs Tabata : quelle application pour quel entraînement",
         lede="Il n'existe pas une seule meilleure application de minuteur Tabata. Un minuteur tout simple convient à une séance qui répète le même effort et le même repos ; un minuteur plus complet convient à une séance faite d'intervalles différents. Cette page en met six côte à côte. Elle est écrite par Takahiro Torii, qui développe l'une des six, Minuteur Sport HIIT &amp; Tabata, et elle dit aussi quand les autres conviennent mieux.",
         body="""

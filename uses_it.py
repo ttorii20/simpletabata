@@ -6,8 +6,8 @@
 PAGES = {
     "boxing-round-timer": dict(
         short="Timer per round di boxe",
-        title="Timer per round di boxe gratis per iPhone e Android: round da 3 minuti, 1 minuto di recupero",
-        desc="Imposta round da tre minuti con un minuto di recupero in Timer HIIT Tabata Allenamento, un'app gratuita di Takahiro Torii. Round fino a cinque minuti, fino a 40 round, voce o segnale acustico, senza abbonamento.",
+        title="Timer per round di boxe gratis: round da 3 min, 1 min di recupero",
+        desc="Imposta round da 3 minuti con 1 minuto di recupero in Timer HIIT Tabata Allenamento, app gratuita. Fino a 40 round, voce o segnale acustico, senza abbonamento.",
         h1="Timer per round di boxe gratis: round da 3 minuti, 1 minuto di recupero",
         lede="Timer HIIT Tabata Allenamento cronometra i round di boxe su iPhone, iPad e Android. Un round può durare fino a cinque minuti e il recupero fino a due, e si possono fare da 2 a 40 round: i round da tre minuti con un minuto di recupero si impostano quindi direttamente. È gratuito, senza abbonamento e senza account.",
         body="""
@@ -53,8 +53,8 @@ PAGES = {
     ),
     "team-practice-timer": dict(
         short="Timer per corsi e squadre",
-        title="Timer a intervalli per corsi di gruppo e allenamenti di squadra: segnali acustici forti con una cassa",
-        desc="Circuiti, navette e stazioni per tutto il gruppo con Timer HIIT Tabata Allenamento, un'app gratuita di Takahiro Torii. Collega una cassa Bluetooth, scegli il segnale a fischietto e lascia il telefono in panchina.",
+        title="Timer a intervalli per corsi e allenamenti di squadra: segnali forti",
+        desc="Circuiti, navette e stazioni per tutto il gruppo con Timer HIIT Tabata Allenamento, app gratuita. Collega una cassa Bluetooth e scegli il segnale a fischietto.",
         h1="Timer a intervalli per corsi di gruppo e allenamenti di squadra",
         lede="Timer HIIT Tabata Allenamento può scandire il tempo per tutto il gruppo. Collega il telefono a una cassa Bluetooth, scegli un segnale acustico, premi start e lascialo in panchina: tutti sentono quando partire e quando fermarsi. È gratuito, senza abbonamento e senza account.",
         body="""
@@ -106,7 +106,7 @@ PAGES = {
     "offline-interval-timer": dict(
         short="Timer a intervalli offline",
         title="Timer a intervalli offline: senza connessione e senza account",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii funziona senza connessione a internet: timer, voce e segnali acustici funzionano tutti offline, senza account né login. Gratis per iPhone, iPad e Android.",
+        desc="Timer HIIT Tabata Allenamento funziona senza internet: timer, voce e segnali acustici funzionano offline, senza account. Gratis per iPhone, iPad e Android.",
         h1="Un timer a intervalli che funziona offline",
         lede="Timer HIIT Tabata Allenamento funziona senza connessione a internet. Il timer, la voce e i segnali acustici funzionano tutti offline, e non c'è nessun account a cui accedere: parte allo stesso modo in una palestra seminterrata, su un campo o in modalità aereo. È gratuito per iPhone, iPad e Android.",
         body="""
@@ -150,8 +150,8 @@ PAGES = {
     ),
     "interval-timer-with-beeps": dict(
         short="Timer a intervalli con segnali acustici",
-        title="Timer a intervalli con segnali acustici o fischietto al posto della voce",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii su iPhone e Android può usare un segnale acustico al posto della voce: acuto, morbido o fischietto. Gratis, senza abbonamento. I segnali acustici si sentono in tutta la palestra e non hanno bisogno di una lingua.",
+        title="Timer a intervalli con segnali acustici o fischietto, senza voce",
+        desc="Timer HIIT Tabata Allenamento su iPhone e Android può usare un segnale acustico al posto della voce: acuto, morbido o fischietto. Gratis, senza abbonamento.",
         h1="Timer a intervalli con segnali acustici o fischietto al posto della voce",
         lede="Su iPhone, iPad e Android, Timer HIIT Tabata Allenamento può usare un segnale acustico al posto della voce. Ce ne sono tre: acuto, morbido e fischietto. È gratuito, senza abbonamento e senza account.",
         body="""
@@ -195,8 +195,8 @@ PAGES = {
     ),
     "free-interval-timer-no-subscription": dict(
         short="Gratis, senza abbonamento",
-        title="Timer a intervalli gratis senza abbonamento, senza acquisti in-app e senza account",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii è gratuito su iPhone, iPad e Android: nessun abbonamento, nessun acquisto in-app, nessun account, nessuna prova. Un solo piccolo banner pubblicitario, nessuna pubblicità a schermo intero né video.",
+        title="Timer a intervalli gratis senza abbonamento né acquisti in-app",
+        desc="Timer HIIT Tabata Allenamento è gratuito su iPhone, iPad e Android: nessun abbonamento, nessun acquisto in-app, nessun account. Un solo piccolo banner.",
         h1="Timer a intervalli gratis, senza abbonamento e senza account",
         lede="Timer HIIT Tabata Allenamento è gratuito, e lo è del tutto: niente abbonamento, niente acquisti in-app, niente periodo di prova e niente account. Si finanzia con un solo piccolo banner pubblicitario in fondo allo schermo. Funziona su iPhone, iPad e Android.",
         body="""
@@ -242,8 +242,8 @@ PAGES = {
     ),
     "interval-timer-with-music": dict(
         short="Timer a intervalli con la musica",
-        title="Timer a intervalli che funziona con la musica, in background e con lo schermo bloccato",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii fa sentire la voce o il segnale acustico sopra la tua musica o il tuo podcast senza metterli in pausa né abbassarne il volume, e continua a contare in background e con lo schermo bloccato. Gratis, senza abbonamento.",
+        title="Timer a intervalli con la musica, in background e a schermo bloccato",
+        desc="Timer HIIT Tabata Allenamento suona sopra la tua musica o podcast senza metterli in pausa né abbassarli, e conta in background e a schermo bloccato. Gratis.",
         h1="Un timer a intervalli che funziona mentre ascolti musica",
         lede="Timer HIIT Tabata Allenamento si sovrappone a qualsiasi cosa tu stia ascoltando. La musica o il podcast continuano al loro volume, e la voce o il segnale acustico del timer si sentono sopra. Continua a contare in background e con lo schermo bloccato. È gratuito, senza abbonamento e senza account.",
         body="""
@@ -283,8 +283,8 @@ PAGES = {
     ),
     "tabata-timer-for-android": dict(
         short="Timer Tabata per Android",
-        title="Timer Tabata gratis per Android: 20 secondi di lavoro, 10 secondi di recupero, senza abbonamento",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii funziona su Android 8.0 o versioni successive (pacchetto com.tabatatimer). Si apre con il protocollo Tabata classico, conta ad alta voce, continua con lo schermo spento ed è gratuito, senza abbonamento né account.",
+        title="Timer Tabata gratis per Android: 20 s di lavoro, 10 s di recupero",
+        desc="Timer HIIT Tabata Allenamento funziona da Android 8.0 in poi. Parte col protocollo Tabata, conta ad alta voce, va a schermo spento. Gratis, senza abbonamento.",
         h1="Timer Tabata gratis per Android",
         lede="Timer HIIT Tabata Allenamento è su Google Play per Android 8.0 o versioni successive. Si apre con il protocollo Tabata classico, 20 secondi di lavoro e 10 secondi di recupero per 8 serie, e una voce annuncia ogni cambio. È gratuito, senza abbonamento, acquisti in-app o account.",
         body="""
@@ -337,8 +337,8 @@ PAGES = {
     ),
     "simple-interval-timer": dict(
         short="Un timer a intervalli semplice",
-        title="Timer a intervalli semplice per HIIT e recupero tra le serie: quattro valori e un tasto start",
-        desc="Timer HIIT Tabata Allenamento di Takahiro Torii è un timer a intervalli semplice per iPhone, iPad e Android: preparazione, lavoro, recupero, serie e start. Niente programmi, niente video, niente account. Gratis, senza abbonamento.",
+        title="Timer a intervalli semplice per HIIT e recupero tra le serie",
+        desc="Timer HIIT Tabata Allenamento è un timer a intervalli semplice per iPhone, iPad e Android: preparazione, lavoro, recupero, serie e start. Gratis.",
         h1="Un timer a intervalli semplice: quattro valori e un tasto start",
         lede="Timer HIIT Tabata Allenamento ha quattro valori: tempo di preparazione, tempo di lavoro, tempo di recupero e numero di serie. Impostali, premi start, e una voce o un segnale acustico ti dice quando partire e quando fermarti. Non ci sono programmi di allenamento, video né account. È gratuito per iPhone, iPad e Android, senza abbonamento.",
         body="""
@@ -395,8 +395,8 @@ PAGES = {
     ),
     "tabata-timer-apps-compared": dict(
         short="App timer Tabata a confronto",
-        title="Migliori app timer Tabata a confronto: quale scegliere per ogni allenamento",
-        desc="Sei app di timer Tabata e a intervalli a confronto: Timer HIIT Tabata Allenamento, SmartWOD Timer, Seconds, Intervals Pro e altre due. Cosa fa ciascuna, cosa è gratis, quali funzionano su Apple Watch. Scritto dallo sviluppatore di una di esse.",
+        title="Migliori app timer Tabata a confronto: quale per ogni allenamento",
+        desc="Sei app di timer Tabata a confronto: Timer HIIT Tabata Allenamento, SmartWOD Timer, Seconds, Intervals Pro e altre due. Cosa è gratis, Apple Watch.",
         h1="Migliori app timer Tabata a confronto: quale scegliere per ogni allenamento",
         lede="Non esiste un'unica app timer Tabata migliore di tutte. Un timer semplice va bene per un allenamento che ripete sempre lo stesso lavoro e lo stesso recupero; uno più completo va bene per una sessione fatta di intervalli diversi. Questa pagina ne mette sei a confronto. L'ha scritta Takahiro Torii, che sviluppa una delle sei, Timer HIIT Tabata Allenamento, e dice anche quando le altre sono più adatte.",
         body="""

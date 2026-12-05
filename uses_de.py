@@ -3,8 +3,8 @@
 PAGES = {
     "boxing-round-timer": dict(
         short="Boxtimer / Rundentimer",
-        title="Kostenloser Boxtimer für iPhone und Android: Rundentimer für 3-Minuten-Runden mit 1 Minute Pause",
-        desc="3-Minuten-Runden mit 1 Minute Pause einstellen – mit Intervall-Timer HIIT & Tabata, einer kostenlosen App von Takahiro Torii. Runden bis fünf Minuten, bis zu 40 Runden, Stimme oder Signalton, kein Abo.",
+        title="Kostenloser Boxtimer und Rundentimer: 3-Minuten-Runden, 1 Minute Pause",
+        desc="3-Minuten-Runden mit 1 Minute Pause einstellen – mit Intervall-Timer HIIT & Tabata, einer kostenlosen App für iPhone und Android. Bis zu 40 Runden, ohne Abo.",
         h1="Kostenloser Boxtimer: Rundentimer für 3-Minuten-Runden mit 1 Minute Pause",
         lede="Intervall-Timer HIIT &amp; Tabata stoppt Boxrunden auf iPhone, iPad und Android. Eine Runde kann bis zu fünf Minuten dauern, eine Pause bis zu zwei, bei 2 bis 40 Runden – 3-Minuten-Runden mit 1 Minute Pause lassen sich also direkt einstellen. Die App ist kostenlos, ohne Abo und ohne Konto.",
         body="""
@@ -50,8 +50,8 @@ PAGES = {
     ),
     "team-practice-timer": dict(
         short="Timer für Kurs und Mannschaft",
-        title="Intervall-Timer für Kurs, Verein und Mannschaftstraining: laute Signaltöne über den Lautsprecher",
-        desc="Zirkel, Pendelläufe und Stationen für die ganze Gruppe takten – mit Intervall-Timer HIIT & Tabata, einer kostenlosen App von Takahiro Torii. Bluetooth-Lautsprecher verbinden, die Pfeife als Signalton wählen, das Handy auf der Bank liegen lassen.",
+        title="Intervall-Timer für Kurs, Verein und Mannschaft: laute Signaltöne",
+        desc="Zirkel, Pendelläufe und Stationen für die ganze Gruppe takten – mit Intervall-Timer HIIT & Tabata, kostenlos. Bluetooth-Lautsprecher verbinden, Pfeife wählen.",
         h1="Intervall-Timer für Kurs und Mannschaftstraining",
         lede="Intervall-Timer HIIT &amp; Tabata kann für eine ganze Gruppe die Zeit nehmen. Das Handy mit einem Bluetooth-Lautsprecher verbinden, einen Signalton wählen, Start drücken und es auf der Bank liegen lassen: Alle hören, wann es losgeht und wann Schluss ist. Die App ist kostenlos, ohne Abo und ohne Konto.",
         body="""
@@ -103,7 +103,7 @@ PAGES = {
     "offline-interval-timer": dict(
         short="Intervall-Timer offline",
         title="Intervall-Timer offline nutzen: ohne Internet, ohne Konto",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii funktioniert ohne Internetverbindung: Timer, Stimme und Signaltöne laufen alle offline, ohne Konto und ohne Anmeldung. Kostenlos für iPhone, iPad und Android.",
+        desc="Intervall-Timer HIIT & Tabata funktioniert ohne Internet: Timer, Stimme und Signaltöne laufen offline, ohne Konto. Kostenlos für iPhone, iPad und Android.",
         h1="Intervall-Timer, der offline funktioniert",
         lede="Intervall-Timer HIIT &amp; Tabata funktioniert ohne Internetverbindung. Timer, Stimme und Signaltöne laufen alle offline, und es gibt kein Konto, bei dem man sich anmelden müsste – er startet also im Kellergym, auf dem Sportplatz und im Flugmodus genau gleich. Die App ist kostenlos für iPhone, iPad und Android.",
         body="""
@@ -148,7 +148,7 @@ PAGES = {
     "interval-timer-with-beeps": dict(
         short="Intervall-Timer mit Signalton",
         title="Intervall-Timer mit Signalton oder Pfeife statt Stimme",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii kann auf iPhone und Android statt einer Stimme einen Signalton abspielen: scharf, weich oder Pfeife. Kostenlos, kein Abo. Signaltöne tragen durch die ganze Halle und sind an keine Sprache gebunden.",
+        desc="Intervall-Timer HIIT & Tabata kann auf iPhone und Android statt einer Stimme einen Signalton abspielen: scharf, weich oder Pfeife. Kostenlos, kein Abo.",
         h1="Intervall-Timer mit Signalton oder Pfeife statt Stimme",
         lede="Auf iPhone, iPad und Android kann Intervall-Timer HIIT &amp; Tabata statt einer Stimme einen Signalton abspielen. Es gibt drei Signaltöne: scharf, weich und Pfeife. Die App ist kostenlos, ohne Abo und ohne Konto.",
         body="""
@@ -193,7 +193,7 @@ PAGES = {
     "free-interval-timer-no-subscription": dict(
         short="Kostenlos, ohne Abo",
         title="Kostenloser Intervall-Timer ohne Abo, ohne In-App-Käufe und ohne Konto",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii ist auf iPhone, iPad und Android kostenlos: kein Abo, keine In-App-Käufe, kein Konto, keine Testphase. Ein kleines Werbebanner, keine Vollbild- oder Videowerbung.",
+        desc="Intervall-Timer HIIT & Tabata ist auf iPhone, iPad und Android kostenlos: kein Abo, keine In-App-Käufe, kein Konto, keine Testphase. Ein kleines Werbebanner.",
         h1="Kostenloser Intervall-Timer ohne Abo und ohne Konto",
         lede="Intervall-Timer HIIT &amp; Tabata ist kostenlos, und zwar komplett: Es gibt kein Abo, keinen In-App-Kauf, keine Testphase und kein Konto. Finanziert wird die App durch ein kleines Werbebanner am unteren Bildschirmrand. Sie läuft auf iPhone, iPad und Android.",
         body="""
@@ -239,8 +239,8 @@ PAGES = {
     ),
     "interval-timer-with-music": dict(
         short="Intervall-Timer mit Musik",
-        title="Intervall-Timer mit Musik: läuft über der Musik, im Hintergrund und bei gesperrtem Bildschirm",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii legt Stimme oder Signalton über Ihre Musik oder Ihren Podcast, ohne sie anzuhalten oder leiser zu stellen, und zählt im Hintergrund und bei gesperrtem Bildschirm weiter. Kostenlos, kein Abo.",
+        title="Intervall-Timer mit Musik: läuft weiter bei gesperrtem Bildschirm",
+        desc="Intervall-Timer HIIT & Tabata legt Stimme oder Signalton über Ihre Musik, ohne sie anzuhalten oder leiser zu stellen, und zählt im Hintergrund weiter.",
         h1="Intervall-Timer, der zu Ihrer Musik läuft",
         lede="Intervall-Timer HIIT &amp; Tabata läuft über allem, was Sie gerade hören. Musik oder Podcast laufen in ihrer eigenen Lautstärke weiter, und die Stimme oder der Signalton des Timers erklingt darüber. Er zählt im Hintergrund und bei gesperrtem Bildschirm weiter. Die App ist kostenlos, ohne Abo und ohne Konto.",
         body="""
@@ -280,8 +280,8 @@ PAGES = {
     ),
     "tabata-timer-for-android": dict(
         short="Tabata-Timer für Android",
-        title="Kostenloser Tabata-Timer für Android: 20 Sekunden Belastung, 10 Sekunden Pause, ohne Abo",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii läuft unter Android 8.0 oder neuer (Paket com.tabatatimer). Er startet mit dem klassischen Tabata-Protokoll, zählt laut mit, läuft bei ausgeschaltetem Bildschirm weiter und ist kostenlos, ohne Abo und ohne Konto.",
+        title="Kostenloser Tabata-Timer für Android: 20 s Belastung, 10 s Pause",
+        desc="Intervall-Timer HIIT & Tabata läuft ab Android 8.0, startet mit dem Tabata-Protokoll, zählt laut mit, läuft bei ausgeschaltetem Bildschirm. Ohne Abo.",
         h1="Kostenloser Tabata-Timer für Android",
         lede="Intervall-Timer HIIT &amp; Tabata gibt es bei Google Play für Android 8.0 oder neuer. Er startet mit dem klassischen Tabata-Protokoll – 20 Sekunden Belastung und 10 Sekunden Pause, 8 Sätze –, und eine Stimme sagt jeden Wechsel an. Die App ist kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto.",
         body="""
@@ -334,8 +334,8 @@ PAGES = {
     ),
     "simple-interval-timer": dict(
         short="Einfacher Intervall-Timer",
-        title="Einfacher Intervall-Timer für HIIT und Satzpausen: vier Zahlen und ein Startknopf",
-        desc="Intervall-Timer HIIT & Tabata von Takahiro Torii ist ein einfacher Intervall-Timer für iPhone, iPad und Android: Vorbereitungszeit, Belastungszeit, Pausenzeit, Sätze – und Start. Keine Trainingspläne, keine Videos, kein Konto. Kostenlos, kein Abo.",
+        title="Einfacher Intervall-Timer für HIIT und Satzpausen",
+        desc="Intervall-Timer HIIT & Tabata ist ein einfacher Intervall-Timer für iPhone, iPad und Android: Vorbereitung, Belastung, Pause, Sätze, Start. Kostenlos, kein Abo.",
         h1="Einfacher Intervall-Timer: vier Zahlen und ein Startknopf",
         lede="Intervall-Timer HIIT &amp; Tabata hat vier Zahlen: Vorbereitungszeit, Belastungszeit, Pausenzeit und die Anzahl der Sätze. Einstellen, Start drücken – und eine Stimme oder ein Signalton sagt Ihnen, wann es losgeht und wann Schluss ist. Es gibt keine Trainingspläne, keine Videos und kein Konto. Die App ist kostenlos für iPhone, iPad und Android, ohne Abo.",
         body="""
@@ -393,7 +393,7 @@ PAGES = {
     "tabata-timer-apps-compared": dict(
         short="Tabata-Timer-Apps im Vergleich",
         title="Tabata-Timer-Apps im Vergleich: Welche App passt zu welchem Training?",
-        desc="Sechs Tabata- und Intervall-Timer-Apps nebeneinander: Intervall-Timer HIIT & Tabata, SmartWOD Timer, Seconds, Intervals Pro und zwei weitere. Was jede kann, was kostenlos ist, welche auf der Apple Watch laufen. Geschrieben vom Entwickler einer der sechs.",
+        desc="Sechs Tabata-Timer-Apps im Vergleich: Intervall-Timer HIIT & Tabata, SmartWOD Timer, Seconds, Intervals Pro und zwei weitere. Preise, Apple Watch.",
         h1="Tabata-Timer-Apps im Vergleich: Welche App passt zu welchem Training?",
         lede="Die eine beste Tabata-Timer-App gibt es nicht. Ein schlichter Timer passt zu einem Training, das dieselbe Belastung und dieselbe Pause wiederholt; ein umfangreicherer passt zu einer Einheit aus unterschiedlichen Intervallen. Diese Seite stellt sechs Apps nebeneinander. Geschrieben hat sie Takahiro Torii, der eine der sechs entwickelt, Intervall-Timer HIIT &amp; Tabata. Sie sagt auch, wann die anderen besser passen.",
         body="""

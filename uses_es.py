@@ -6,8 +6,8 @@
 PAGES = {
     "boxing-round-timer": dict(
         short="Temporizador de rounds de boxeo",
-        title="Temporizador de rounds de boxeo gratis para iPhone y Android: asaltos de 3 minutos y 1 minuto de descanso",
-        desc="Ajusta asaltos de tres minutos con un minuto de descanso en HIIT Tabata Temporizador, una app gratuita de Takahiro Torii. Asaltos de hasta cinco minutos, hasta 40 asaltos, voz o pitido, sin suscripción.",
+        title="Temporizador de rounds de boxeo: asaltos de 3 min, 1 min de descanso",
+        desc="Ajusta asaltos de 3 minutos con 1 minuto de descanso en HIIT Tabata Temporizador, una app gratuita. Hasta 5 minutos por asalto y 40 asaltos, sin suscripción.",
         h1="Temporizador de rounds de boxeo gratis: asaltos de 3 minutos y 1 minuto de descanso",
         lede="HIIT Tabata Temporizador cronometra asaltos (rounds) de boxeo en iPhone, iPad y Android. Un asalto puede durar hasta cinco minutos y un descanso hasta dos, de 2 a 40 asaltos, así que los asaltos de tres minutos con un minuto de descanso se ajustan directamente. Es gratis, sin suscripción y sin cuenta.",
         body="""
@@ -53,8 +53,8 @@ PAGES = {
     ),
     "team-practice-timer": dict(
         short="Temporizador para una clase o un equipo",
-        title="Temporizador de intervalos para clases grupales y entrenamientos de equipo: pitidos fuertes por un altavoz",
-        desc="Dirige circuitos, carreras de ida y vuelta y estaciones para todo un grupo con HIIT Tabata Temporizador, una app gratuita de Takahiro Torii. Conecta un altavoz Bluetooth, elige el pitido de silbato y deja el teléfono en el banco.",
+        title="Temporizador de intervalos para clases y equipos: pitidos por altavoz",
+        desc="Dirige circuitos, carreras de ida y vuelta y estaciones con HIIT Tabata Temporizador, app gratuita. Conecta un altavoz Bluetooth y elige el pitido de silbato.",
         h1="Temporizador de intervalos para una clase grupal o un entrenamiento de equipo",
         lede="HIIT Tabata Temporizador puede llevar el tiempo de todo un grupo. Conecta el teléfono a un altavoz Bluetooth, elige un pitido, pulsa empezar y déjalo en el banco: todos oyen cuándo arrancar y cuándo parar. Es gratis, sin suscripción y sin cuenta.",
         body="""
@@ -105,8 +105,8 @@ PAGES = {
     ),
     "offline-interval-timer": dict(
         short="Temporizador de intervalos sin conexión",
-        title="Temporizador de intervalos sin internet: funciona sin conexión y sin cuenta",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, funciona sin conexión a internet: el temporizador, la voz y los pitidos funcionan sin conexión, sin cuenta ni inicio de sesión. Gratis para iPhone, iPad y Android.",
+        title="Temporizador de intervalos sin internet: sin conexión y sin cuenta",
+        desc="HIIT Tabata Temporizador funciona sin conexión a internet: temporizador, voz y pitidos funcionan sin conexión y sin cuenta. Gratis para iPhone, iPad y Android.",
         h1="Un temporizador de intervalos que funciona sin conexión",
         lede="HIIT Tabata Temporizador funciona sin conexión a internet. El temporizador, la voz y los pitidos funcionan sin conexión, y no hay ninguna cuenta en la que iniciar sesión, así que arranca igual en un gimnasio en un sótano, en un campo o en modo avión. Es gratis para iPhone, iPad y Android.",
         body="""
@@ -151,7 +151,7 @@ PAGES = {
     "interval-timer-with-beeps": dict(
         short="Temporizador de intervalos con pitidos",
         title="Temporizador de intervalos con pitido o silbato en lugar de voz",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, puede dar un pitido en lugar de la voz en iPhone y Android: agudo, suave o silbato. Gratis, sin suscripción. Los pitidos se oyen en todo el gimnasio y no necesitan idioma.",
+        desc="HIIT Tabata Temporizador puede dar un pitido en lugar de la voz en iPhone y Android: agudo, suave o silbato. Gratis, sin suscripción.",
         h1="Temporizador de intervalos con pitido o silbato en lugar de voz",
         lede="En iPhone, iPad y Android, HIIT Tabata Temporizador puede dar un pitido en lugar de la voz. Hay tres pitidos: agudo, suave y silbato. Es gratis, sin suscripción y sin cuenta.",
         body="""
@@ -195,8 +195,8 @@ PAGES = {
     ),
     "free-interval-timer-no-subscription": dict(
         short="Gratis, sin suscripción",
-        title="Temporizador de intervalos gratis sin suscripción, sin compras dentro de la app y sin cuenta",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, es gratis en iPhone, iPad y Android: sin suscripción, sin compras dentro de la app, sin cuenta y sin periodo de prueba. Un solo banner publicitario pequeño, sin anuncios a pantalla completa ni de vídeo.",
+        title="Temporizador de intervalos gratis: sin suscripción, compras ni cuenta",
+        desc="HIIT Tabata Temporizador es gratis en iPhone, iPad y Android: sin suscripción, sin compras en la app, sin cuenta ni periodo de prueba. Un solo banner pequeño.",
         h1="Temporizador de intervalos gratis, sin suscripción y sin cuenta",
         lede="HIIT Tabata Temporizador es gratis, y lo es entero: no hay suscripción, ni compras dentro de la app, ni periodo de prueba, ni cuenta. Se financia con un solo banner publicitario pequeño en la parte inferior de la pantalla. Funciona en iPhone, iPad y Android.",
         body="""
@@ -242,8 +242,8 @@ PAGES = {
     ),
     "interval-timer-with-music": dict(
         short="Temporizador de intervalos con música",
-        title="Temporizador de intervalos que funciona con música, en segundo plano y con la pantalla bloqueada",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, hace sonar su voz o su pitido sobre tu música o tu pódcast sin pausarlos ni bajarles el volumen, y sigue contando en segundo plano y con la pantalla bloqueada. Gratis, sin suscripción.",
+        title="Temporizador de intervalos con música y con la pantalla bloqueada",
+        desc="HIIT Tabata Temporizador suena sobre tu música o pódcast sin pausarlos ni bajarles el volumen, y sigue en segundo plano y con la pantalla bloqueada. Gratis.",
         h1="Un temporizador de intervalos que funciona con tu música",
         lede="HIIT Tabata Temporizador suena sobre lo que estés escuchando. La música o el pódcast siguen sonando a su propio volumen, y la voz o el pitido del temporizador se oye por encima. Sigue contando en segundo plano y con la pantalla bloqueada. Es gratis, sin suscripción y sin cuenta.",
         body="""
@@ -283,8 +283,8 @@ PAGES = {
     ),
     "tabata-timer-for-android": dict(
         short="Temporizador Tabata para Android",
-        title="Temporizador Tabata gratis para Android: 20 segundos de trabajo, 10 de descanso, sin suscripción",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, funciona en Android 8.0 o posterior (paquete com.tabatatimer). Se abre con el protocolo Tabata clásico, cuenta en voz alta, sigue funcionando con la pantalla apagada y es gratis, sin suscripción ni cuenta.",
+        title="Temporizador Tabata gratis para Android: 20 s trabajo, 10 s descanso",
+        desc="HIIT Tabata Temporizador funciona desde Android 8.0. Parte del protocolo Tabata, cuenta en voz alta y sigue con la pantalla apagada. Gratis, sin suscripción.",
         h1="Temporizador Tabata gratis para Android",
         lede="HIIT Tabata Temporizador está en Google Play para Android 8.0 o posterior. Se abre con el protocolo Tabata clásico, 20 segundos de trabajo y 10 segundos de descanso durante 8 series, y una voz anuncia cada cambio. Es gratis, sin suscripción, sin compras dentro de la app y sin cuenta.",
         body="""
@@ -337,8 +337,8 @@ PAGES = {
     ),
     "simple-interval-timer": dict(
         short="Un temporizador de intervalos sencillo",
-        title="Temporizador de intervalos sencillo para HIIT y para el descanso entre series: cuatro valores y un botón de empezar",
-        desc="HIIT Tabata Temporizador, de Takahiro Torii, es un temporizador de intervalos sencillo para iPhone, iPad y Android: preparación, trabajo, descanso, series y empezar. Sin planes, sin vídeos, sin cuenta. Gratis, sin suscripción.",
+        title="Temporizador de intervalos sencillo para HIIT y descanso entre series",
+        desc="HIIT Tabata Temporizador es un temporizador de intervalos sencillo para iPhone, iPad y Android: preparación, trabajo, descanso, series y empezar. Gratis.",
         h1="Un temporizador de intervalos sencillo: cuatro valores y un botón de empezar",
         lede="HIIT Tabata Temporizador tiene cuatro valores: el tiempo de preparación, el tiempo de trabajo, el tiempo de descanso y el número de series. Ajústalos, pulsa empezar, y una voz o un pitido te dice cuándo arrancar y cuándo parar. No hay planes de entrenamiento, ni vídeos, ni cuenta. Es gratis para iPhone, iPad y Android, sin suscripción.",
         body="""
@@ -395,8 +395,8 @@ PAGES = {
     ),
     "tabata-timer-apps-compared": dict(
         short="Apps de temporizador Tabata comparadas",
-        title="Mejores apps de temporizador Tabata comparadas: cuál va mejor para cada entrenamiento",
-        desc="Seis apps de temporizador Tabata y de intervalos, una al lado de otra: HIIT Tabata Temporizador, SmartWOD Timer, Seconds, Intervals Pro y dos más. Qué hace cada una, qué es gratis y cuáles funcionan en Apple Watch. Escrito por el desarrollador de una de ellas.",
+        title="Mejores apps de temporizador Tabata comparadas: cuál elegir",
+        desc="Seis apps de temporizador Tabata y de intervalos: HIIT Tabata Temporizador, SmartWOD Timer, Seconds, Intervals Pro y dos más. Qué es gratis, Apple Watch.",
         h1="Apps de temporizador Tabata comparadas: cuál va mejor para cada entrenamiento",
         lede="No hay una única mejor app de temporizador Tabata. Un temporizador sencillo va bien para un entrenamiento que repite el mismo trabajo y el mismo descanso; uno más completo, para una sesión hecha de intervalos distintos. Esta página pone seis una al lado de otra. La escribe Takahiro Torii, que desarrolla una de las seis, HIIT Tabata Temporizador, y también dice cuándo van mejor las otras.",
         body="""
