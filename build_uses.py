@@ -1073,6 +1073,7 @@ def page(lang, slug):
 <link rel="icon" href="/icon.png">
 <meta name="apple-itunes-app" content="app-id=1166542235">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="Tabata &amp; HIIT Interval Timer">
 <meta property="og:title" content="{e(p['h1'])}">
 <meta property="og:description" content="{e(p['desc'])}">
 <meta property="og:url" content="{BASE}{path(lang, slug)}">
