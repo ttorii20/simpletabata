@@ -127,8 +127,8 @@ PAGES = {
     "boxing-round-timer": {
         "en": dict(
             short="Boxing round timer",
-            title="A free boxing round timer for iPhone and Android: three-minute rounds, one-minute rests",
-            desc="Set three-minute rounds with a one-minute rest in Tabata & HIIT Interval Timer, a free app by Takahiro Torii. Rounds up to five minutes, up to 40 rounds, a voice or a beep, no subscription.",
+            title="Free boxing round timer, iPhone and Android: 3-min rounds, 1-min rest",
+            desc="Set 3-minute rounds and 1-minute rests in Tabata & HIIT Interval Timer, a free app. Rounds up to 5 minutes, up to 40 rounds, voice or beep, no subscription.",
             h1="A free boxing round timer: three-minute rounds, one-minute rests",
             lede="Tabata &amp; HIIT Interval Timer times boxing rounds on iPhone, iPad and Android. A round can be up to five minutes and a rest up to two, for 2 to 40 rounds, so three-minute rounds with a one-minute rest can be set directly. It is free, with no subscription and no account.",
             body="""
@@ -223,8 +223,8 @@ PAGES = {
     "team-practice-timer": {
         "en": dict(
             short="Timer for a class or a team",
-            title="An interval timer for a class or a team practice: loud beeps through a speaker",
-            desc="Run circuits, shuttles and stations for a whole group with Tabata & HIIT Interval Timer, a free app by Takahiro Torii. Connect a Bluetooth speaker, choose a whistle beep, and leave the phone on the bench.",
+            title="Interval timer for a class or team practice: loud beeps via a speaker",
+            desc="Run circuits, shuttles and stations for a whole group with Tabata & HIIT Interval Timer, a free app. Connect a Bluetooth speaker and choose a whistle beep.",
             h1="An interval timer for a class or a team practice",
             lede="Tabata &amp; HIIT Interval Timer can run the clock for a whole group. Connect the phone to a Bluetooth speaker, choose a beep, press start and leave it on the bench: everyone hears when to go and when to stop. It is free, with no subscription and no account.",
             body="""
@@ -330,7 +330,7 @@ PAGES = {
         "en": dict(
             short="Offline interval timer",
             title="An interval timer that works offline: no connection, no account",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii works without an internet connection: the timer, the voice and the beeps all run offline, with no account and no sign-in. Free for iPhone, iPad and Android.",
+            desc="Tabata & HIIT Interval Timer works with no internet connection: the timer, voice and beeps all run offline. No account. Free for iPhone, iPad and Android.",
             h1="An interval timer that works offline",
             lede="Tabata &amp; HIIT Interval Timer works without an internet connection. The timer, the voice and the beeps all run offline, and there is no account to sign in to, so it starts the same way in a basement gym, on a field or in airplane mode. It is free for iPhone, iPad and Android.",
             body="""
@@ -422,7 +422,7 @@ PAGES = {
         "en": dict(
             short="Interval timer with beeps",
             title="An interval timer with beeps or a whistle instead of a voice",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii can sound a beep instead of a voice on iPhone and Android: sharp, soft or whistle. Free, no subscription. Beeps carry across a gym and need no language.",
+            desc="Tabata & HIIT Interval Timer by Takahiro Torii can sound a beep instead of a voice on iPhone and Android: sharp, soft or whistle. Free, no subscription.",
             h1="An interval timer with beeps or a whistle instead of a voice",
             lede="On iPhone, iPad and Android, Tabata &amp; HIIT Interval Timer can sound a beep instead of a voice. There are three beeps: sharp, soft and whistle. It is free, with no subscription and no account.",
             body="""
@@ -513,8 +513,8 @@ PAGES = {
     "free-interval-timer-no-subscription": {
         "en": dict(
             short="Free, with no subscription",
-            title="A free interval timer with no subscription, no in-app purchases and no account",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii is free on iPhone, iPad and Android: no subscription, no in-app purchases, no account, no trial. One small banner ad, no full-screen or video ads.",
+            title="Free interval timer: no subscription, no in-app purchases, no account",
+            desc="Tabata & HIIT Interval Timer is free on iPhone, iPad and Android: no subscription, no in-app purchases, no account, no trial, and one small banner ad.",
             h1="A free interval timer with no subscription and no account",
             lede="Tabata &amp; HIIT Interval Timer is free, and all of it is free: there is no subscription, no in-app purchase, no trial and no account. It is paid for by one small banner ad at the bottom of the screen. It runs on iPhone, iPad and Android.",
             body="""
@@ -609,8 +609,8 @@ PAGES = {
     "interval-timer-with-music": {
         "en": dict(
             short="Interval timer with music",
-            title="An interval timer that works with music playing, in the background and with the screen locked",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii plays its voice or beep over your music or podcast without pausing or lowering it, and keeps counting in the background and with the screen locked. Free, no subscription.",
+            title="Interval timer that works with music playing and the screen locked",
+            desc="Tabata & HIIT Interval Timer plays its voice or beep over your music or podcast without pausing or lowering it. Runs in the background and when locked. Free.",
             h1="An interval timer that works with your music playing",
             lede="Tabata &amp; HIIT Interval Timer plays over whatever you are listening to. Music or a podcast keeps playing at its own volume, and the timer's voice or beep sounds over it. It keeps counting in the background and with the screen locked. It is free, with no subscription and no account.",
             body="""
@@ -693,8 +693,8 @@ PAGES = {
     "tabata-timer-for-android": {
         "en": dict(
             short="Tabata timer for Android",
-            title="A free Tabata timer for Android: 20 seconds on, 10 seconds off, no subscription",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii runs on Android 8.0 or later (package com.tabatatimer). It opens on the standard Tabata protocol, counts aloud, keeps running with the screen off and is free with no subscription or account.",
+            title="Free Tabata timer for Android: 20 seconds on, 10 off, no subscription",
+            desc="Tabata & HIIT Interval Timer runs on Android 8.0 or later. Starts on the Tabata protocol, counts aloud, runs with the screen off. Free, no subscription.",
             h1="A free Tabata timer for Android",
             lede="Tabata &amp; HIIT Interval Timer is on Google Play for Android 8.0 or later. It opens on the standard Tabata protocol, 20 seconds of work and 10 seconds of rest for 8 sets, and a voice counts each change. It is free, with no subscription, no in-app purchases and no account.",
             body="""
@@ -803,8 +803,8 @@ PAGES = {
     "simple-interval-timer": {
         "en": dict(
             short="A simple interval timer",
-            title="A simple interval timer for HIIT and for rest between sets: four numbers and a start button",
-            desc="Tabata & HIIT Interval Timer by Takahiro Torii is a simple interval timer for iPhone, iPad and Android: ready time, work time, rest time, sets, and start. No plans, no videos, no account. Free, no subscription.",
+            title="A simple interval timer for HIIT and rest between sets: four numbers",
+            desc="Tabata & HIIT Interval Timer is a simple interval timer for iPhone, iPad and Android: ready, work, rest, sets, start. No plans, no videos, no account. Free.",
             h1="A simple interval timer: four numbers and a start button",
             lede="Tabata &amp; HIIT Interval Timer has four numbers: ready time, work time, rest time and the number of sets. Set them, press start, and a voice or a beep tells you when to go and when to stop. There are no workout plans, no videos and no account. It is free for iPhone, iPad and Android, with no subscription.",
             body="""
@@ -922,7 +922,7 @@ PAGES = {
         "en": dict(
             short="Tabata timer apps compared",
             title="Tabata timer apps compared: which one suits which workout",
-            desc="Six Tabata and interval timer apps side by side: Tabata & HIIT Interval Timer, SmartWOD Timer, Seconds, Intervals Pro and two more. What each does, what is free, which run on Apple Watch. Written by the developer of one of them.",
+            desc="Six Tabata and interval timer apps side by side: Tabata & HIIT Interval Timer, SmartWOD Timer, Seconds, Intervals Pro and two more. What is free, Apple Watch.",
             h1="Tabata timer apps compared: which one suits which workout",
             lede="There is no single best Tabata timer app. A plain timer suits a workout that repeats the same work and rest; a fuller one suits a session built from different intervals. This page puts six of them side by side. It is written by Takahiro Torii, who makes one of the six, Tabata &amp; HIIT Interval Timer, and it says where the others suit better.",
             body="""

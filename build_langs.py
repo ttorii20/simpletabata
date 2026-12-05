@@ -23,8 +23,8 @@ L = {}
 
 L["fr"] = dict(
     name="Minuteur Sport HIIT & Tabata",
-    title="Minuteur Sport HIIT & Tabata — un minuteur d'intervalles gratuit et simple pour iPhone et Android",
-    metadesc="Minuteur Sport HIIT & Tabata, par Takahiro Torii : un minuteur d'intervalles gratuit pour iPhone et Android. Réglez l'effort, le repos et les séries, puis lancez. Décompte vocal, fonctionne en arrière-plan, par-dessus votre musique. Sans compte ni abonnement.",
+    title="Minuteur Sport HIIT & Tabata — un minuteur d'intervalles gratuit",
+    metadesc="Minuteur Sport HIIT & Tabata : minuteur d'intervalles gratuit pour iPhone et Android. Décompte vocal, arrière-plan, par-dessus votre musique. Sans abonnement.",
     ogdesc="Un minuteur d'intervalles gratuit et simple pour iPhone et Android. Décompte vocal, arrière-plan, sans compte ni abonnement.",
     alt="Icône de l'app Minuteur Sport HIIT & Tabata",
     by="par Takahiro Torii · iPhone, iPad et Android · gratuit",
@@ -85,8 +85,8 @@ L["fr"] = dict(
 
 L["de"] = dict(
     name="Intervall-Timer HIIT & Tabata",
-    title="Intervall-Timer HIIT & Tabata — ein kostenloser, einfacher Intervall-Timer für iPhone und Android",
-    metadesc="Intervall-Timer HIIT & Tabata von Takahiro Torii: ein kostenloser Intervall-Timer für iPhone und Android. Belastung, Pause und Sätze einstellen, Start drücken. Sprach-Countdown, läuft im Hintergrund und über Ihrer Musik. Ohne Konto, ohne Abo.",
+    title="Intervall-Timer HIIT & Tabata — kostenlos für iPhone und Android",
+    metadesc="Intervall-Timer HIIT & Tabata: ein kostenloser Intervall-Timer für iPhone und Android. Sprach-Countdown, läuft im Hintergrund und über Ihrer Musik. Ohne Abo.",
     ogdesc="Ein kostenloser, einfacher Intervall-Timer für iPhone und Android. Sprach-Countdown, läuft im Hintergrund, ohne Konto und ohne Abo.",
     alt="App-Symbol von Intervall-Timer HIIT & Tabata",
     by="von Takahiro Torii · iPhone, iPad und Android · kostenlos",
@@ -147,8 +147,8 @@ L["de"] = dict(
 
 L["it"] = dict(
     name="Timer HIIT Tabata Allenamento",
-    title="Timer HIIT Tabata Allenamento — un timer a intervalli gratuito e semplice per iPhone e Android",
-    metadesc="Timer HIIT Tabata Allenamento di Takahiro Torii: un timer a intervalli gratuito per iPhone e Android. Imposta lavoro, recupero e serie, poi premi start. Conto alla rovescia vocale, funziona in background e sopra la tua musica. Senza account né abbonamento.",
+    title="Timer HIIT Tabata Allenamento — timer a intervalli gratuito",
+    metadesc="Timer HIIT Tabata Allenamento: timer a intervalli gratuito per iPhone e Android. Conto alla rovescia vocale, in background e sopra la musica. Senza abbonamento.",
     ogdesc="Un timer a intervalli gratuito e semplice per iPhone e Android. Conto alla rovescia vocale, funziona in background, senza account né abbonamento.",
     alt="Icona dell'app Timer HIIT Tabata Allenamento",
     by="di Takahiro Torii · iPhone, iPad e Android · gratis",
@@ -209,8 +209,8 @@ L["it"] = dict(
 
 L["es"] = dict(
     name="HIIT Tabata Temporizador",
-    title="HIIT Tabata Temporizador — un temporizador de intervalos gratuito y sencillo para iPhone y Android",
-    metadesc="HIIT Tabata Temporizador, de Takahiro Torii: un temporizador de intervalos gratuito para iPhone y Android. Ajusta el trabajo, el descanso y las series, y pulsa empezar. Cuenta atrás por voz, funciona en segundo plano y sobre tu música. Sin cuenta ni suscripción.",
+    title="HIIT Tabata Temporizador — temporizador de intervalos gratuito",
+    metadesc="HIIT Tabata Temporizador: temporizador de intervalos gratis para iPhone y Android. Cuenta atrás por voz, en segundo plano y sobre tu música. Sin suscripción.",
     ogdesc="Un temporizador de intervalos gratuito y sencillo para iPhone y Android. Cuenta atrás por voz, funciona en segundo plano, sin cuenta ni suscripción.",
     alt="Icono de la app HIIT Tabata Temporizador",
     by="de Takahiro Torii · iPhone, iPad y Android · gratis",
@@ -271,8 +271,8 @@ L["es"] = dict(
 
 L["nl"] = dict(
     name="Intervaltimer HIIT & Tabata",
-    title="Intervaltimer HIIT & Tabata — een gratis, eenvoudige intervaltimer voor iPhone en Android",
-    metadesc="Intervaltimer HIIT & Tabata van Takahiro Torii: een gratis intervaltimer voor iPhone en Android. Stel inspanning, rust en sets in en druk op start. Gesproken aftelling, werkt op de achtergrond en over je muziek heen. Geen account, geen abonnement.",
+    title="Intervaltimer HIIT & Tabata — gratis voor iPhone en Android",
+    metadesc="Intervaltimer HIIT & Tabata: een gratis intervaltimer voor iPhone en Android. Gesproken aftelling, werkt op de achtergrond en over je muziek. Geen abonnement.",
     ogdesc="Een gratis, eenvoudige intervaltimer voor iPhone en Android. Gesproken aftelling, werkt op de achtergrond, geen account en geen abonnement.",
     alt="Appsymbool van Intervaltimer HIIT & Tabata",
     by="door Takahiro Torii · iPhone, iPad en Android · gratis",
@@ -332,8 +332,8 @@ L["nl"] = dict(
 
 L["sv"] = dict(
     name="Intervalltimer HIIT & Tabata",
-    title="Intervalltimer HIIT & Tabata — en gratis, enkel intervalltimer för iPhone och Android",
-    metadesc="Intervalltimer HIIT & Tabata av Takahiro Torii: en gratis intervalltimer för iPhone och Android. Ställ in arbete, vila och antal set och tryck på start. Röstnedräkning, fortsätter i bakgrunden och hörs över din musik. Inget konto, ingen prenumeration.",
+    title="Intervalltimer HIIT & Tabata — gratis för iPhone och Android",
+    metadesc="Intervalltimer HIIT & Tabata: en gratis intervalltimer för iPhone och Android. Röstnedräkning, går i bakgrunden och hörs över din musik. Ingen prenumeration.",
     ogdesc="En gratis, enkel intervalltimer för iPhone och Android. Röstnedräkning, fortsätter i bakgrunden, inget konto och ingen prenumeration.",
     alt="Appsymbol för Intervalltimer HIIT & Tabata",
     by="av Takahiro Torii · iPhone, iPad och Android · gratis",
