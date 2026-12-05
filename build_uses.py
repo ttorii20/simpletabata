@@ -1180,9 +1180,7 @@ def page(lang, slug):
 <meta property="og:url" content="{BASE}{path(lang, slug)}">
 <meta property="og:image" content="{BASE}/icon.png">
 {scripts}
-<style>
-{STYLE}
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <main>
@@ -1238,3 +1236,22 @@ for slug in SLUGS:
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page(lang, slug), encoding="utf-8")
 print("built", ", ".join(SLUGS))
+
+
+import re  # noqa: E402
+
+# The browser timer pages load nothing from anywhere (timer/test checks it), so
+# they carry a copy of site.css inline. Keep that copy in step with the file.
+_css = (SITE / "site.css").read_text(encoding="utf-8")
+# ...minus anything with url(): the test forbids it, and those lines are only
+# the header picture and the store-button glyphs.
+_css = "".join(l for l in _css.splitlines(keepends=True) if "url(" not in l)
+_css += ".get a::before { display:none; }\n"
+for _lang in ("", "ja/", "fr/", "de/", "it/", "es/"):
+    _p = SITE / "timer" / _lang / "index.html"
+    _s = _p.read_text(encoding="utf-8")
+    _s = re.sub(r'<link rel="stylesheet" href="/site.css">\n<style>\n',
+                "<style>\n/* site.css */\n/* end site.css */\n", _s)
+    _s = re.sub(r"/\* site\.css \*/\n.*?/\* end site\.css \*/\n",
+                lambda m: "/* site.css */\n" + _css + "/* end site.css */\n", _s, flags=re.S)
+    _p.write_text(_s, encoding="utf-8")

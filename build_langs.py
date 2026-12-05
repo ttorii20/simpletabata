@@ -521,7 +521,7 @@ L["zh-Hant"] = dict(
 )
 
 en = (SITE / "index.html").read_text(encoding="utf-8")
-STYLE = re.search(r"<style>.*?</style>", en, re.S).group(0)
+STYLE = '<link rel="stylesheet" href="/site.css">'
 
 HREFLANG = "\n".join(
     f'<link rel="alternate" hreflang="{c}" href="{BASE}{p}">' for c, _, p in ALL
@@ -618,17 +618,17 @@ def page(code, t):
     </div>
   </header>
 
-  <p>{e(t['summary'])}</p>
-
   <p class="lede">{e(t['lede'])}</p>
+
+{get}
+  <p>{e(t['summary'])}</p>
 
   <p>{e(t['p2'])} <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>{e(t.get('p2_end', '.'))}</p>
 
-{get}
 
   <h2>{e(t['h_glance'])}</h2>
   <div class="tablewrap">
-  <table>
+  <table class="glance">
 {rows}
   </table>
   </div>

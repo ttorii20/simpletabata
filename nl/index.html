@@ -147,43 +147,7 @@
   ]
 }
 </script>
-<style>
-  :root { --ink:#1c1c1e; --muted:#6b6b70; --rule:#e4e4e7; --bg:#fff; --accent:#c9b817; --card:#f6f6f7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#ececef; --muted:#9a9aa0; --rule:#303034; --bg:#131315; --card:#1c1c20; }
-  }
-  * { box-sizing:border-box; }
-  body {
-    margin:0; padding:3rem 1.25rem 5rem;
-    background:var(--bg); color:var(--ink);
-    font:16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
-  }
-  main { max-width:44rem; margin:0 auto; }
-  .lang { font-size:.875rem; color:var(--muted); margin:0 0 2.5rem; }
-  .lang a { display:inline-block; margin-right:.75rem; }
-  header { display:flex; gap:1.25rem; align-items:center; margin:0 0 1.5rem; }
-  header img { width:88px; height:88px; border-radius:20px; flex:none; }
-  h1 { font-size:1.65rem; line-height:1.3; margin:0 0 .25rem; letter-spacing:-.01em; }
-  .by { color:var(--muted); font-size:.9rem; margin:0; }
-  .lede { font-size:1.1rem; }
-  h2 { font-size:1.1rem; margin:2.75rem 0 .6rem; padding-top:1.5rem; border-top:1px solid var(--rule); }
-  h3 { font-size:1rem; margin:1.6rem 0 .3rem; }
-  ul { padding-left:1.15rem; }
-  li { margin:.4rem 0; }
-  a { color:inherit; text-decoration-color:var(--accent); text-underline-offset:3px; }
-  .get { display:flex; flex-wrap:wrap; gap:.75rem; margin:1.75rem 0 0; }
-  .get a {
-    display:inline-block; padding:.6rem 1.1rem; border-radius:10px;
-    background:var(--ink); color:var(--bg); text-decoration:none; font-weight:600; font-size:.95rem;
-  }
-  .tablewrap { overflow-x:auto; }
-  table { border-collapse:collapse; width:100%; margin:1rem 0; font-size:.92rem; }
-  th, td { text-align:left; padding:.55rem .6rem; border-bottom:1px solid var(--rule); vertical-align:top; }
-  th { font-weight:600; color:var(--muted); width:11rem; }
-  .note { color:var(--muted); font-size:.875rem; }
-  footer { margin-top:4rem; padding-top:1.5rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.85rem; }
-  footer a { margin-right:1rem; }
-</style>
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <main>
@@ -197,20 +161,20 @@
     </div>
   </header>
 
-  <p>Intervaltimer HIIT &amp; Tabata is een intervaltimer-app voor iPhone en iPad (iOS 15 of nieuwer) en Android (8.0 of nieuwer), gemaakt door Takahiro Torii. De app is gratis, met één kleine advertentiebanner: geen abonnement, geen in-app-aankopen, geen account. Op iPhone en Android stel je de inspanningstijd in van 5 tot 300 seconden, de voorbereiding en de rust van 5 tot 120 seconden en het aantal sets van 2 tot 40; je kunt maximaal vijf timers bewaren, en de signalen zijn een vrouwen- of mannenstem of een van de drie pieptonen (scherp, zacht, fluitje). Laatst bijgewerkt op 28 november 2026, voor versie 1.8.2 op iPhone en Android.</p>
-
   <p class="lede">Een eenvoudige intervaltimer. Stel de inspanningstijd, de rusttijd en het aantal sets in en druk op start. Een stem telt de laatste vijf seconden af en kondigt elke wissel aan, zodat je tijdens het trainen nooit naar het scherm hoeft te kijken.</p>
-
-  <p>Hij doet één ding. Geen trainingsschema&#x27;s, geen video&#x27;s, geen account, geen abonnement. Hij staat sinds 2016 in de App Store; elders heet hij ‘Tabata &amp; HIIT Interval Timer’, in Japan <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>.</p>
 
   <div class="get">
     <a href="https://apps.apple.com/nl/app/id1166542235">Download in de App Store</a>
     <a href="https://play.google.com/store/apps/details?id=com.tabatatimer&amp;hl=nl">Ontdek het op Google Play</a>
   </div>
+  <p>Intervaltimer HIIT &amp; Tabata is een intervaltimer-app voor iPhone en iPad (iOS 15 of nieuwer) en Android (8.0 of nieuwer), gemaakt door Takahiro Torii. De app is gratis, met één kleine advertentiebanner: geen abonnement, geen in-app-aankopen, geen account. Op iPhone en Android stel je de inspanningstijd in van 5 tot 300 seconden, de voorbereiding en de rust van 5 tot 120 seconden en het aantal sets van 2 tot 40; je kunt maximaal vijf timers bewaren, en de signalen zijn een vrouwen- of mannenstem of een van de drie pieptonen (scherp, zacht, fluitje). Laatst bijgewerkt op 28 november 2026, voor versie 1.8.2 op iPhone en Android.</p>
+
+  <p>Hij doet één ding. Geen trainingsschema&#x27;s, geen video&#x27;s, geen account, geen abonnement. Hij staat sinds 2016 in de App Store; elders heet hij ‘Tabata &amp; HIIT Interval Timer’, in Japan <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>.</p>
+
 
   <h2>In het kort</h2>
   <div class="tablewrap">
-  <table>
+  <table class="glance">
     <tr><th>Prijs</th><td>Gratis. Geen abonnement, geen in-app-aankopen, geen account.</td></tr>
     <tr><th>Advertenties</th><td>Eén kleine banner onder in het scherm. Geen schermvullende of videoadvertenties.</td></tr>
     <tr><th>Platforms</th><td>iPhone en iPad (iOS 15 of nieuwer), Android (8.0 of nieuwer)</td></tr>
