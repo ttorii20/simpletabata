@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" fill="none">
+  <style>
+    .t { font-family: Impact, Haettenschweiler, "Arial Narrow Bold", "Helvetica Neue", sans-serif; font-weight: 800; font-stretch: condensed; fill: #7d8090; text-anchor: middle; }
+    .arc { stroke-dasharray: 628.3; animation: down 10s linear infinite; }
+    .n { opacity: 0; animation: tick 10s step-end infinite; }
+    @keyframes down { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 628.3; } }
+    @keyframes tick { 0% { opacity: 1; } 10% { opacity: 0; } 100% { opacity: 0; } }
+    .play { animation: pulse 2s ease-in-out infinite; transform-origin: 150px 528px; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+    @media (prefers-reduced-motion: reduce) {
+      .arc, .n, .play { animation: none; }
+      .n { opacity: 0; } .n0 { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a5c70"/>
+      <stop offset=".5" stop-color="#2a2b3a"/>
+      <stop offset="1" stop-color="#4a4c60"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".55" r=".6">
+      <stop offset="0" stop-color="#2a2a44"/>
+      <stop offset="1" stop-color="#1b1b2e"/>
+    </radialGradient>
+  </defs>
+  <rect x="3" y="3" width="294" height="604" rx="48" fill="#0a0a12" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="13" y="13" width="274" height="584" rx="39" fill="url(#glow)"/>
+  <rect x="113" y="25" width="74" height="22" rx="11" fill="#000"/>
+
+  <text class="t" x="150" y="104" font-size="34" style="fill:#4a4b5e" letter-spacing="1">TABATA TIMER</text>
+
+  <circle cx="78" cy="186" r="50" stroke="#2f8fdc" stroke-width="3"/>
+  <text class="t" x="78" y="192" font-size="30">10</text>
+  <text class="t" x="78" y="212" font-size="12">Sec</text>
+
+  <circle cx="222" cy="186" r="50" stroke="#d23166" stroke-width="3"/>
+  <text class="t" x="222" y="192" font-size="30">20</text>
+  <text class="t" x="222" y="212" font-size="12">Sec</text>
+
+  <circle cx="150" cy="360" r="100" stroke="#c9b91f" stroke-opacity=".18" stroke-width="5"/>
+  <circle class="arc" cx="150" cy="360" r="100" stroke="#d8c72a" stroke-width="5" stroke-linecap="round" transform="rotate(-90 150 360)"/>
+
+  <g class="t" font-size="64" style="fill:#e7e8ef">
+    <text class="n n0" x="150" y="372" style="animation-delay:0s">10</text>
+    <text class="n" x="150" y="372" style="animation-delay:1s">9</text>
+    <text class="n" x="150" y="372" style="animation-delay:2s">8</text>
+    <text class="n" x="150" y="372" style="animation-delay:3s">7</text>
+    <text class="n" x="150" y="372" style="animation-delay:4s">6</text>
+    <text class="n" x="150" y="372" style="animation-delay:5s">5</text>
+    <text class="n" x="150" y="372" style="animation-delay:6s">4</text>
+    <text class="n" x="150" y="372" style="animation-delay:7s">3</text>
+    <text class="n" x="150" y="372" style="animation-delay:8s">2</text>
+    <text class="n" x="150" y="372" style="animation-delay:9s">1</text>
+  </g>
+  <text class="t" x="150" y="402" font-size="20">Sec</text>
+
+  <circle cx="88" cy="528" r="17" stroke="#55576a" stroke-width="2.5"/>
+  <path d="M81 522h14M81 528h14M81 534h14" stroke="#7d8090" stroke-width="2.5" stroke-linecap="round"/>
+  <g class="play">
+    <circle cx="150" cy="528" r="28" stroke="#5cc069" stroke-width="3.5"/>
+    <path d="M142 514 L164 528 L142 542 Z" stroke="#5cc069" stroke-width="3.5" stroke-linejoin="round"/>
+  </g>
+  <circle cx="212" cy="528" r="17" stroke="#55576a" stroke-width="2.5"/>
+  <circle cx="212" cy="528" r="6" stroke="#7d8090" stroke-width="2.5"/>
+</svg>
