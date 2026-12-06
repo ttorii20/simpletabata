@@ -1184,6 +1184,7 @@ def page(lang, slug):
 </head>
 <body>
 <main>
+<div class="top">
   <p class="lang"><a href="{u['home']}">{u['app']}</a>{others}</p>
 
   <header>
@@ -1200,6 +1201,7 @@ def page(lang, slug):
     <a href="{u['ios_url']}">{u['ios']}</a>
     <a href="https://play.google.com/store/apps/details?id=com.tabatatimer">{u['play']}</a>
   </div>
+</div>
 {p['body']}
 
   <h2>{u['questions']}</h2>

@@ -608,6 +608,7 @@ def page(code, t):
 </head>
 <body>
 <main>
+<div class="top">
   {NAV}
 
   <header>
@@ -621,6 +622,7 @@ def page(code, t):
   <p class="lede">{e(t['lede'])}</p>
 
 {get}
+</div>
   <p>{e(t['summary'])}</p>
 
   <p>{e(t['p2'])} <span lang="ja">HIIT &amp; Tabata Timer - タバタタイマー</span>{e(t.get('p2_end', '.'))}</p>
