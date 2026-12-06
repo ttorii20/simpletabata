@@ -5,7 +5,7 @@
   --blue:#2f8fdc; --red:#d23166; --yellow:#e2cd2c; --green:#5cc069;
   --work:#e5393b; --rest:#5cc069;
   --radius:18px;
-  --edge:max(1.25rem, calc(50vw - 34rem));
+  --edge:max(1rem, calc(50vw - 23rem));
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -56,7 +56,7 @@ header img { width:64px; height:64px; border-radius:15px; flex:none; }
 }
 .top::after {
   content:""; position:absolute; z-index:-1; pointer-events:none;
-  right:calc(var(--edge) + 1rem); top:5.5rem; width:300px; height:610px;
+  left:calc(50% + 9rem); top:5.5rem; width:300px; height:610px;
   background:url("/phone.svg") no-repeat center top / contain;
   filter:drop-shadow(0 30px 60px rgba(0,0,0,.55));
 }
@@ -68,18 +68,19 @@ header img { width:64px; height:64px; border-radius:15px; flex:none; }
 .top h1 { color:#fff; font-size:clamp(2rem, 5.2vw, 3.25rem); line-height:1.06; letter-spacing:-.035em; margin:0 0 .5rem; }
 .top .by { color:var(--hero-muted); font-size:.95rem; }
 .top .lede { color:#dcdde8; font-weight:400; font-size:clamp(1.05rem, 2.2vw, 1.22rem); line-height:1.7; }
-.top > * { max-width:38rem; }
+.top > * { max-width:30rem; }
 .top > .lang { max-width:none; }
 @media (max-width:1000px) {
-  .top { padding-bottom:17rem; }
-  .top::after { right:auto; left:50%; transform:translateX(-50%); top:auto; bottom:calc(15rem - 610px); }
+  .top > * { max-width:none; }
+  .top { padding-bottom:27rem; }
+  .top::after { left:50%; transform:translateX(-50%); top:auto; width:260px; height:529px; bottom:calc(25rem - 529px); }
 }
 @media (max-width:560px) {
-  .top { padding-bottom:15rem; }
+  .top { padding-bottom:23.5rem; }
   .top header { flex-direction:column; align-items:flex-start; gap:1rem; }
   .top header img { width:72px; height:72px; border-radius:17px; }
   .top .lang { margin-bottom:1.75rem; }
-  .top::after { width:260px; height:529px; bottom:calc(13rem - 529px); }
+  .top::after { width:230px; height:468px; bottom:calc(22rem - 468px); }
 }
 
 /* Store buttons */
@@ -153,7 +154,7 @@ table.glance tr:nth-child(3n) th { color:color-mix(in srgb, var(--yellow) 70%, v
 
 /* Footer: a navy band to close the page */
 footer {
-  margin:5rem calc(50% - 50vw) 0; padding:2.25rem max(1.25rem, calc(50vw - 23rem)) 3rem;
+  margin:5rem calc(50% - 50vw) 0; padding:2.25rem var(--edge) 3rem;
   background:var(--navy); color:var(--hero-muted); font-size:.85rem; line-height:2.1;
 }
 footer a { margin-right:1.2rem; text-decoration:none; color:#e4e5ee; }
