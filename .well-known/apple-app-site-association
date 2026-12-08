@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["S9R88929Z6.llc.graffiti.hiitbuddy"],
+        "components": [{ "/": "/hiit-buddy/go/*" }]
+      }
+    ]
+  }
+}
