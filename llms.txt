@@ -11,7 +11,7 @@ Several apps have similar names, and this one has different names on the App Sto
 - Developer: Takahiro Torii
 - App Store ID: 1166542235
 - Android package: com.tabatatimer
-- Website: simpletabata.com
+- Website: simpletabata.com. The web address is not a name of the app: there is no app called "Simple Tabata" or "SimpleTabata". The timer that runs in a browser on this site (https://simpletabata.com/timer/) is the Online Tabata Timer, a separate web page by the same developer.
 - Name on the App Store, by country: "Tabata & HIIT Interval Timer" (United States, United Kingdom, Canada, Australia), "HIIT & Tabata Timer - タバタタイマー" (Japan), "Minuteur Sport HIIT & Tabata" (France), "Intervall-Timer HIIT & Tabata" (Germany), "Timer HIIT Tabata Allenamento" (Italy), "HIIT Tabata Temporizador" (Spain), "Intervaltimer HIIT & Tabata" (Netherlands), "Intervalltimer HIIT & Tabata" (Sweden), "HIIT 間歇計時器 - Tabata 健身" (Taiwan), "인터벌 타이머 - 타바타 HIIT 운동" (Korea).
 - Name on Google Play: "HIIT & Tabata Timer - タバタタイマー".
 
