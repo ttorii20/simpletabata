@@ -172,7 +172,7 @@ PAGES = {
   </ul>""",
             faq=[
                 ("Can it time three-minute boxing rounds?", "Yes, on iPhone, iPad and Android. Set the work time to 180 seconds and the rest time to 60 seconds, and set the number of sets to the number of rounds. Work time goes up to 300 seconds, rest up to 120 seconds, and there can be 2 to 40 rounds."),
-                ("Is the boxing round timer free?", "Yes. Every feature is free, with no subscription, no in-app purchases and no account. There is one small banner ad at the bottom of the screen and no full-screen or video ads."),
+                ("Is the boxing round timer free?", "Yes. Every feature is free, with no subscription and no account. There is one small banner ad at the bottom of the screen and no full-screen or video ads. On iPhone and iPad, an optional one-time purchase removes it; on Android there are no in-app purchases."),
                 ("Does it keep timing rounds with the screen locked?", "Yes. It keeps counting and sounding in the background and with the screen locked. On iPhone with iOS 16.1 or later the remaining time and a stop button show on the Lock Screen."),
                 ("Can I use it for MMA or grappling rounds?", "Yes. A round can be up to five minutes (300 seconds) with a rest of up to two minutes."),
                 ("Does the Android version time three-minute rounds?", "Yes. Since version 1.8.2 the Android app has the same ranges as the iPhone app: work up to 300 seconds, rest up to 120 seconds and 2 to 40 rounds."),
@@ -219,7 +219,7 @@ PAGES = {
   </ul>""",
             faq=[
                 ("ボクシングの3分ラウンドを計れますか？", "はい、iPhone・iPad・Android で計れます。運動時間を180秒、休憩時間を60秒にして、セット数をラウンド数に合わせます。運動時間は300秒まで、休憩は120秒まで、ラウンド数は2〜40です。"),
-                ("無料で使えますか？", "はい。すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録はありません。広告は画面下の小さなバナー1つだけで、全画面広告や動画広告は出ません。"),
+                ("無料で使えますか？", "はい。すべての機能が無料で、サブスクリプション・アカウント登録はありません。広告は画面下の小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。"),
                 ("画面をロックしてもラウンドを計り続けますか？", "はい。バックグラウンドでも画面ロック中でも、カウントと音は続きます。iOS 16.1 以降の iPhone では、ロック画面に残り時間と停止ボタンが出ます。"),
                 ("総合格闘技やグラップリングの5分ラウンドにも使えますか？", "はい。1ラウンドは最大5分（300秒）、休憩は最大2分まで設定できます。"),
                 ("Android 版で3分ラウンドは計れますか？", "計れます。バージョン 1.8.2 から、Android 版の設定範囲は iPhone 版と同じで、運動時間は300秒まで、休憩は120秒まで、ラウンド数は2〜40です。"),
@@ -275,7 +275,7 @@ PAGES = {
                 ("Is it loud enough for a class or a team practice?", "The cues play at the phone's media volume, so they are as loud as the phone or the speaker it is connected to. For a hall or a pitch, connect a Bluetooth speaker and choose a beep under Sound in Settings: a beep cuts through noise better than a voice."),
                 ("Can the app make the phone louder?", "No. It already plays at the phone's maximum media volume. To go louder, connect a Bluetooth speaker."),
                 ("Does it have a whistle sound?", "Yes, on iPhone, iPad and Android. Under Sound in Settings there are three beeps: sharp, soft and whistle."),
-                ("Does it cost anything for a school or a club?", "No. Every feature is free, with no subscription, no in-app purchases and no account. There is one small banner ad at the bottom of the screen and no full-screen or video ads."),
+                ("Does it cost anything for a school or a club?", "No. Every feature is free, with no subscription and no account. There is one small banner ad at the bottom of the screen and no full-screen or video ads. On iPhone and iPad, an optional one-time purchase removes it; on Android there are no in-app purchases."),
                 ("Does it work on a field with no signal?", "Yes. The timer, the voice and the beeps all work without an internet connection."),
             ],
         ),
@@ -327,7 +327,7 @@ PAGES = {
                 ("部活やクラスで使える音量ですか？", "合図はスマートフォンのメディア音量で鳴るので、音の大きさは本体か、つないだスピーカーしだいです。体育館やグラウンドでは Bluetooth スピーカーにつなぎ、設定の「Sound」でビープ音を選ぶのがおすすめです。ビープ音は声より騒音の中で通ります。"),
                 ("アプリで音量をもっと大きくできますか？", "できません。すでにスマートフォンのメディア音量の最大で鳴らしています。それより大きくするには、Bluetooth スピーカーにつないでください。"),
                 ("ホイッスルの音はありますか？", "はい、iPhone・iPad・Android にあります。設定の「Sound」で、シャープ、ソフト、ホイッスルの3種類のビープ音から選べます。"),
-                ("学校や部活で使うのに料金はかかりますか？", "かかりません。すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録はありません。広告は画面下の小さなバナー1つだけで、全画面広告や動画広告は出ません。"),
+                ("学校や部活で使うのに料金はかかりますか？", "かかりません。すべての機能が無料で、サブスクリプション・アカウント登録はありません。広告は画面下の小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。"),
                 ("電波の届かないグラウンドでも使えますか？", "はい。タイマーも音声もビープ音も、インターネットにつながっていなくても動きます。"),
             ],
         ),
@@ -365,7 +365,7 @@ PAGES = {
   <h2>At a glance</h2>
   <div class="tablewrap">
   <table>
-    <tr><th>Price</th><td>Free. No subscription, no in-app purchases, no account.</td></tr>
+    <tr><th>Price</th><td>Free. No subscription, no account. On iPhone and iPad, an optional one-time purchase removes the banner ad. On Android there are no in-app purchases.</td></tr>
     <tr><th>Platforms</th><td>iPhone and iPad (iOS 15 or later), Android (8.0 or later)</td></tr>
     <tr><th>Ranges</th><td>Work 5–300 s, ready and rest 5–120 s, 2–40 sets, on iPhone and Android</td></tr>
     <tr><th>Ads</th><td>One small banner. No full-screen or video ads.</td></tr>
@@ -410,7 +410,7 @@ PAGES = {
   <h2>概要</h2>
   <div class="tablewrap">
   <table>
-    <tr><th>価格</th><td>無料。サブスク・アプリ内課金・アカウント登録なし。</td></tr>
+    <tr><th>価格</th><td>無料。サブスク・アカウント登録なし。iPhone・iPad では任意の買い切り購入でバナー広告を消せます。Android にアプリ内課金はありません。</td></tr>
     <tr><th>対応機種</th><td>iPhone・iPad（iOS 15 以降）、Android（8.0 以降）</td></tr>
     <tr><th>設定範囲</th><td>運動5〜300秒、準備・休憩5〜120秒、2〜40セット（iPhone・Android 共通）</td></tr>
     <tr><th>広告</th><td>小さなバナー1つだけ。全画面広告・動画広告はありません。</td></tr>
@@ -467,7 +467,7 @@ PAGES = {
                 ("Can I have a beep instead of a voice?", "Yes, on iPhone, iPad and Android. Under Sound in Settings you can choose a female voice, a male voice, or one of three beeps (sharp, soft, whistle), and tap one to hear it."),
                 ("Is there an interval timer with a whistle sound?", "Yes. Tabata & HIIT Interval Timer for iPhone, iPad and Android has a whistle among its three beeps."),
                 ("Do the beeps play over music?", "Yes. Whatever is playing keeps playing at its own volume, and the beep plays over it."),
-                ("Is it free?", "Yes. Every sound is free, with no subscription, no in-app purchases and no account. There is one small banner ad and no full-screen or video ads."),
+                ("Is it free?", "Yes. Every sound is free, with no subscription and no account. There is one small banner ad and no full-screen or video ads. On iPhone and iPad, an optional one-time purchase removes it; on Android there are no in-app purchases."),
             ],
         ),
         "ja": dict(
@@ -512,32 +512,32 @@ PAGES = {
                 ("音声の代わりにビープ音にできますか？", "はい、iPhone・iPad・Android でできます。設定の「Sound」で、女性の声・男性の声・3種類のビープ音（シャープ、ソフト、ホイッスル）から選べ、タップすると試聴できます。"),
                 ("ホイッスルの音が鳴るインターバルタイマーはありますか？", "はい。iPhone・iPad・Android 版の HIIT & Tabata Timer - タバタタイマー には、3種類のビープ音の1つとしてホイッスルがあります。"),
                 ("音楽を流しながらでもビープ音は鳴りますか？", "はい。再生中の音はそのままの音量で流れ続け、その上にビープ音が重なります。"),
-                ("無料ですか？", "はい。どの音も無料で、サブスクリプション・アプリ内課金・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。"),
+                ("無料ですか？", "はい。どの音も無料で、サブスクリプション・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。"),
             ],
         ),
     },
     "free-interval-timer-no-subscription": {
         "en": dict(
             short="Free, with no subscription",
-            title="Free interval timer: no subscription, no in-app purchases, no account",
-            desc="Tabata & HIIT Interval Timer is free on iPhone, iPad and Android: no subscription, no in-app purchases, no account, no trial, and one small banner ad.",
+            title="Free interval timer: no subscription, no account",
+            desc="Tabata & HIIT Interval Timer is free on iPhone, iPad and Android: no subscription, no account, no trial, and one small banner ad. On iPhone and iPad, an optional one-time purchase removes the ad.",
             h1="A free interval timer with no subscription and no account",
-            lede="Tabata &amp; HIIT Interval Timer is free, and all of it is free: there is no subscription, no in-app purchase, no trial and no account. It is paid for by one small banner ad at the bottom of the screen. It runs on iPhone, iPad and Android.",
+            lede="Tabata &amp; HIIT Interval Timer is free, and all of it is free: there is no subscription, no trial and no account. It is paid for by one small banner ad at the bottom of the screen. On iPhone and iPad, an optional one-time purchase removes the banner; on Android there are no in-app purchases. It runs on iPhone, iPad and Android.",
             body="""
   <h2>What "free" means here</h2>
   <div class="tablewrap">
   <table>
     <tr><th>Price</th><td>Free to download and to use</td></tr>
     <tr><th>Subscription</th><td>None</td></tr>
-    <tr><th>In-app purchases</th><td>None. Nothing is locked behind a payment.</td></tr>
-    <tr><th>Free trial</th><td>None, because there is nothing to pay for afterwards</td></tr>
+    <tr><th>In-app purchases</th><td>iPhone and iPad: one, optional. A one-time purchase that removes the banner ad: ¥500 in Japan, US$4.99 in the US, set by Apple in other countries. Android: none. No feature is locked behind a payment.</td></tr>
+    <tr><th>Free trial</th><td>None, because no feature needs unlocking</td></tr>
     <tr><th>Account</th><td>None. No sign-up, no email address, no sign-in.</td></tr>
     <tr><th>Ads</th><td>One small banner at the bottom of the screen. No full-screen ads and no video ads.</td></tr>
   </table>
   </div>
 
   <h2>About the ad</h2>
-  <p>The app is not ad-free. It shows one small banner at the bottom of the screen, and that banner is what pays for it. It never covers the timer, it never plays a video, and nothing appears between pressing start and the workout beginning. There is no paid version without the banner.</p>
+  <p>Used for free, the app is not ad-free. It shows one small banner at the bottom of the screen, and that banner is what pays for it. It never covers the timer, it never plays a video, and nothing appears between pressing start and the workout beginning. On iPhone and iPad, an optional one-time purchase in Settings removes the banner and changes nothing else. On Android there is no way to pay to remove it.</p>
   <p>If you want a timer with no ad at all and nothing to install, the <a href="/timer/">timer in your browser</a> on this site has none.</p>
 
   <h2>What you get without paying</h2>
@@ -557,9 +557,9 @@ PAGES = {
   </ul>
   <p>Timers that do these things are often the ones with a subscription. This one stays small, and free.</p>""",
             faq=[
-                ("Is there a free interval timer with no subscription?", "Yes. Tabata & HIIT Interval Timer by Takahiro Torii is free on iPhone, iPad and Android, with no subscription, no in-app purchases, no trial and no account. It is paid for by one small banner ad."),
+                ("Is there a free interval timer with no subscription?", "Yes. Tabata & HIIT Interval Timer by Takahiro Torii is free on iPhone, iPad and Android, with no subscription, no trial and no account. It is paid for by one small banner ad. On iPhone and iPad, an optional one-time purchase removes the ad."),
                 ("Does it have ads?", "One small banner at the bottom of the screen. There are no full-screen ads and no video ads, and nothing interrupts a workout."),
-                ("Can I pay to remove the ad?", "No. There are no in-app purchases of any kind, so there is no paid version without the banner."),
+                ("Can I pay to remove the ad?", "On iPhone and iPad, yes: a one-time purchase at the bottom of Settings removes the banner. It is not a subscription, and every feature stays the same. On Android, no; there are no in-app purchases."),
                 ("Do I need to sign up?", "No. There is no account, no sign-up and no email address to give."),
                 ("Are any features locked?", "No. Every setting, sound and theme is available without paying. Five of the fifteen themes are earned by finishing workouts, not bought."),
             ],
@@ -567,24 +567,24 @@ PAGES = {
         "ja": dict(
             short="無料・サブスクなしのタイマー",
             title="無料でサブスクなし・登録なしのインターバルタイマー｜広告は小さなバナー1つ｜タバタタイマー",
-            desc="HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad・Android で無料です。サブスクリプション、アプリ内課金、アカウント登録、お試し期間はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。",
+            desc="HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad・Android で無料です。サブスクリプション、アカウント登録、お試し期間はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入で広告を消せます。",
             h1="無料でサブスクなし・登録なしのインターバルタイマー",
-            lede="HIIT &amp; Tabata Timer - タバタタイマー は無料で、すべての機能が無料です。サブスクリプションも、アプリ内課金も、お試し期間も、アカウント登録もありません。費用は、画面下の小さなバナー広告1つでまかなっています。iPhone・iPad・Android で使えます。",
+            lede="HIIT &amp; Tabata Timer - タバタタイマー は無料で、すべての機能が無料です。サブスクリプションも、お試し期間も、アカウント登録もありません。費用は、画面下の小さなバナー広告1つでまかなっています。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。iPhone・iPad・Android で使えます。",
             body="""
   <h2>「無料」の中身</h2>
   <div class="tablewrap">
   <table>
     <tr><th>価格</th><td>ダウンロードも利用も無料</td></tr>
     <tr><th>サブスクリプション</th><td>なし</td></tr>
-    <tr><th>アプリ内課金</th><td>なし。課金しないと使えない機能はありません。</td></tr>
-    <tr><th>お試し期間</th><td>なし。あとから支払うものがないためです。</td></tr>
+    <tr><th>アプリ内課金</th><td>iPhone・iPad: 任意の買い切り購入が1つ。バナー広告を消すもので、日本では500円、米国では4.99ドル、その他の国では Apple が決めた価格です。Android: なし。課金しないと使えない機能はありません。</td></tr>
+    <tr><th>お試し期間</th><td>なし。支払って開く機能がないためです。</td></tr>
     <tr><th>アカウント登録</th><td>なし。登録もメールアドレスの入力もログインもありません。</td></tr>
     <tr><th>広告</th><td>画面下の小さなバナー1つ。全画面広告と動画広告はありません。</td></tr>
   </table>
   </div>
 
   <h2>広告について</h2>
-  <p>広告がまったくないアプリではありません。画面下に小さなバナーが1つ出ます。このバナーがアプリの費用をまかなっています。バナーがタイマーを隠すことはなく、動画が流れることもなく、スタートを押してから運動が始まるまでの間に何かが挟まることもありません。バナーを消す有料版はありません。</p>
+  <p>無料のまま使う場合、広告がまったくないアプリではありません。画面下に小さなバナーが1つ出ます。このバナーがアプリの費用をまかなっています。バナーがタイマーを隠すことはなく、動画が流れることもなく、スタートを押してから運動が始まるまでの間に何かが挟まることもありません。iPhone・iPad では、設定画面の任意の買い切り購入でバナーを消せます。ほかは何も変わりません。Android では、お金を払ってバナーを消すことはできません。</p>
   <p>広告がまったくなく、インストールもしたくない場合は、このサイトの<a href="/timer/ja/">ブラウザ版タイマー</a>に広告はありません。</p>
 
   <h2>無料で使えるもの</h2>
@@ -604,9 +604,9 @@ PAGES = {
   </ul>
   <p>こうした機能を持つタイマーには、サブスクリプションのものが多くあります。このアプリは小さいまま、無料のままです。</p>""",
             faq=[
-                ("無料でサブスクなしのインターバルタイマーはありますか？", "はい。HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad・Android で無料です。サブスクリプション、アプリ内課金、お試し期間、アカウント登録はありません。費用は小さなバナー広告1つでまかなっています。"),
+                ("無料でサブスクなしのインターバルタイマーはありますか？", "はい。HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad・Android で無料です。サブスクリプション、お試し期間、アカウント登録はありません。費用は小さなバナー広告1つでまかなっています。iPhone・iPad では任意の買い切り購入で広告を消せます。"),
                 ("広告はありますか？", "画面下に小さなバナーが1つあります。全画面広告と動画広告はなく、ワークアウトの途中で広告に中断されることはありません。"),
-                ("お金を払って広告を消せますか？", "できません。アプリ内課金が一切ないので、バナーのない有料版もありません。"),
+                ("お金を払って広告を消せますか？", "iPhone・iPad ではできます。設定画面のいちばん下にある買い切りの購入で、バナーが消えます。サブスクリプションではなく、機能は何も変わりません。Android ではできません。アプリ内課金はありません。"),
                 ("登録は必要ですか？", "いいえ。アカウント登録もメールアドレスの入力もありません。"),
                 ("課金しないと使えない機能はありますか？", "ありません。設定も音もテーマも、支払いなしで使えます。15種類のテーマのうち5つは、ワークアウトを終えた回数で開くもので、購入するものではありません。"),
             ],
@@ -651,7 +651,7 @@ PAGES = {
                 ("Does it pause or lower my music?", "No. It neither pauses the music nor turns it down. The cue plays over it."),
                 ("Does it work with Spotify, Apple Music or a podcast app?", "Yes. It plays over audio from any app, because it does not take over the sound from the app that is playing."),
                 ("Does it work with headphones?", "Yes. The cues play at the phone's media volume through the same headphones or speaker as the music."),
-                ("Is it free?", "Yes. Every feature is free, with no subscription, no in-app purchases and no account. There is one small banner ad and no full-screen or video ads."),
+                ("Is it free?", "Yes. Every feature is free, with no subscription and no account. There is one small banner ad and no full-screen or video ads. On iPhone and iPad, an optional one-time purchase removes it; on Android there are no in-app purchases."),
             ],
         ),
         "ja": dict(
@@ -692,7 +692,7 @@ PAGES = {
                 ("音楽が止まったり、音量が下がったりしますか？", "いいえ。音楽は止まらず、音量も下がりません。合図がその上に重なります。"),
                 ("Spotify や Apple Music、ポッドキャストのアプリと一緒に使えますか？", "はい。再生しているアプリから音を奪わないので、どのアプリの音にも重ねて鳴ります。"),
                 ("イヤホンでも使えますか？", "はい。合図はスマートフォンのメディア音量で、音楽と同じイヤホンやスピーカーから鳴ります。"),
-                ("無料ですか？", "はい。すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。"),
+                ("無料ですか？", "はい。すべての機能が無料で、サブスクリプション・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。"),
             ],
         ),
     },
@@ -862,7 +862,7 @@ PAGES = {
                 ("Can I use it without setting anything?", "Yes. It opens on 10 seconds ready, 20 seconds work, 10 seconds rest and 8 sets, the standard Tabata protocol. Press start."),
                 ("Can I use it as a rest timer between strength sets?", "Yes, for sets done against the clock: it repeats one work time and one rest time, with rest up to 120 seconds. It does not wait for a tap at the end of a set, so it does not suit sets of varying length."),
                 ("Can I save more than one timer?", "Yes, up to five, on iPhone and on Android, and you swipe between them."),
-                ("Is it free?", "Yes. Every feature is free, with no subscription, no in-app purchases and no account. There is one small banner ad and no full-screen or video ads."),
+                ("Is it free?", "Yes. Every feature is free, with no subscription and no account. There is one small banner ad and no full-screen or video ads. On iPhone and iPad, an optional one-time purchase removes it; on Android there are no in-app purchases."),
             ],
         ),
         "ja": dict(
@@ -920,7 +920,7 @@ PAGES = {
                 ("何も設定せずに使えますか？", "はい。最初から準備10秒、運動20秒、休憩10秒、8セットの標準のタバタ式になっています。スタートを押すだけです。"),
                 ("筋トレのセット間の休憩タイマーとして使えますか？", "時間で区切る筋トレなら使えます。1つの運動時間と1つの休憩時間を繰り返し、休憩は120秒まで設定できます。セットの終わりにタップして休憩を始める形ではないので、セットごとに長さが変わる場合には向きません。"),
                 ("タイマーを複数保存できますか？", "iPhone でも Android でも5つまで保存でき、スワイプで切り替えます。"),
-                ("無料ですか？", "はい。すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。"),
+                ("無料ですか？", "はい。すべての機能が無料で、サブスクリプション・アカウント登録はありません。広告は小さなバナー1つだけで、全画面広告や動画広告は出ません。iPhone・iPad では任意の買い切り購入でバナーを消せます。Android にアプリ内課金はありません。"),
             ],
         ),
     },
@@ -944,7 +944,7 @@ PAGES = {
   <div class="tablewrap">
   <table>
     <tr><th>App</th><th>What its App Store page says it does</th><th>Paying</th></tr>
-    <tr><td>Tabata &amp; HIIT Interval Timer<br>Takahiro Torii</td><td>One ready time, work time and rest time, and a number of sets. A voice or one of three beeps. Up to five saved timers. Runs in the background and on the Lock Screen, over music. No custom sequences.</td><td>Free. One small banner ad. No subscription and no in-app purchases.</td></tr>
+    <tr><td>Tabata &amp; HIIT Interval Timer<br>Takahiro Torii</td><td>One ready time, work time and rest time, and a number of sets. A voice or one of three beeps. Up to five saved timers. Runs in the background and on the Lock Screen, over music. No custom sequences.</td><td>Free. One small banner ad; on iPhone and iPad an optional one-time purchase removes it. No subscription.</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>AMRAP, EMOM, For Time and Tabata timers and a custom timer. Presets, Apple Watch, casting to a TV, a workout log.</td><td>Free to download. Its page lists subscriptions.</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>Templates for HIIT, Tabata and circuits. Intervals of different lengths, and timers chained into one. Voice, beeps and bells. Runs on Apple Watch by itself.</td><td>Free to download. Seconds Pro is a separate paid app.</td></tr>
     <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>A name, a duration, an alert and a colour for each interval. Apple Watch workouts without the phone, heart-rate monitors, running pace targets, widgets.</td><td>Free to download, with one free timer. Its page describes a monthly or yearly subscription for more timers.</td></tr>
@@ -967,7 +967,7 @@ PAGES = {
   </ul>""",
             faq=[
                 ("What is the best Tabata timer app?", "It depends on the workout. For plain Tabata, 20 seconds of work and 10 seconds of rest eight times, Tabata & HIIT Interval Timer by Takahiro Torii opens on exactly those numbers and starts in two taps; it is free, with no subscription. For EMOM and AMRAP, SmartWOD Timer has those modes. For sessions built from intervals of different lengths, Seconds Interval Timer and Intervals Pro are made for that."),
-                ("Which Tabata timer app is free with no subscription?", "Tabata & HIIT Interval Timer by Takahiro Torii: every feature is free, with no subscription, no in-app purchases and no account, and one small banner ad. The other apps on this page are free to download; the App Store pages of SmartWOD Timer, of Intervals Pro and of Float Tech's Interval Timer describe subscriptions."),
+                ("Which Tabata timer app is free with no subscription?", "Tabata & HIIT Interval Timer by Takahiro Torii: every feature is free, with no subscription and no account, and one small banner ad, which an optional one-time purchase removes on iPhone and iPad. The other apps on this page are free to download; the App Store pages of SmartWOD Timer, of Intervals Pro and of Float Tech's Interval Timer describe subscriptions."),
                 ("Which Tabata timer apps have an Apple Watch app?", "SmartWOD Timer, Seconds Interval Timer and Intervals Pro say on their App Store pages that they run on Apple Watch. Tabata & HIIT Interval Timer has no Apple Watch app."),
                 ("Is there a simple Tabata timer for both iPhone and Android?", "Tabata & HIIT Interval Timer by Takahiro Torii is on iPhone and iPad (iOS 15 or later) and on Android (8.0 or later). Both have the same ranges, five saved timers, a female or male voice and three beeps."),
                 ("Who wrote this comparison?", "Takahiro Torii, the developer of Tabata & HIIT Interval Timer, one of the six apps compared. What it says about the other apps comes from their US App Store pages on 6 December 2026."),
@@ -992,7 +992,7 @@ PAGES = {
   <div class="tablewrap">
   <table>
     <tr><th>アプリ</th><th>App Store のページに書かれていること</th><th>料金</th></tr>
-    <tr><td>HIIT &amp; Tabata Timer - タバタタイマー<br>Takahiro Torii</td><td>準備時間・運動時間・休憩時間を1つずつと、セット数。声か3種類のビープ音。タイマーを5つまで保存。バックグラウンドとロック画面で動き、音楽に重ねて鳴る。区間ごとに長さを変えるメニューはない。</td><td>無料。小さなバナー広告が1つ。サブスクリプションとアプリ内課金はなし。</td></tr>
+    <tr><td>HIIT &amp; Tabata Timer - タバタタイマー<br>Takahiro Torii</td><td>準備時間・運動時間・休憩時間を1つずつと、セット数。声か3種類のビープ音。タイマーを5つまで保存。バックグラウンドとロック画面で動き、音楽に重ねて鳴る。区間ごとに長さを変えるメニューはない。</td><td>無料。小さなバナー広告が1つ（iPhone・iPad では任意の買い切り購入で消せる）。サブスクリプションはなし。</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>AMRAP、EMOM、For Time、タバタのタイマーと、自分で組むタイマー。プリセット、Apple Watch、テレビへのキャスト、トレーニングの記録。</td><td>ダウンロードは無料。ページにサブスクリプションの記載あり。</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>HIIT、タバタ、サーキットのテンプレート。長さの違う区間を組め、複数のタイマーを1つにつなげられる。声、ビープ音、ベル。Apple Watch だけでも動く。</td><td>ダウンロードは無料。Seconds Pro は別の有料アプリ。</td></tr>
     <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>区間ごとに名前・長さ・音・色を設定。iPhone なしで動く Apple Watch のワークアウト、心拍計、ランニングのペース目標、ウィジェット。</td><td>ダウンロードは無料で、無料のタイマーが1つ。ページには、タイマーを増やすための月額・年額のサブスクリプションの記載があります。</td></tr>
@@ -1015,7 +1015,7 @@ PAGES = {
   </ul>""",
             faq=[
                 ("おすすめのタバタタイマーアプリはどれですか？", "トレーニングの内容で変わります。20秒運動・10秒休憩を8回繰り返す標準のタバタ式なら、HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）が最初からその数字になっていて、2タップで始まります。無料で、サブスクリプションはありません。EMOM や AMRAP なら、そのモードがある SmartWOD Timer。長さの違う区間を組むなら、Seconds Interval Timer か Intervals Pro がそのためのアプリです。"),
-                ("無料でサブスクリプションのないタバタタイマーアプリは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、すべての機能が無料で、サブスクリプション・アプリ内課金・アカウント登録がなく、広告は小さなバナー1つだけです。このページのほかのアプリもダウンロードは無料ですが、SmartWOD Timer、Intervals Pro、Float Tech の Interval Timer は、App Store のページにサブスクリプションの記載があります。"),
+                ("無料でサブスクリプションのないタバタタイマーアプリは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、すべての機能が無料で、サブスクリプション・アカウント登録がなく、広告は小さなバナー1つだけです（iPhone・iPad では任意の買い切り購入で消せます）。このページのほかのアプリもダウンロードは無料ですが、SmartWOD Timer、Intervals Pro、Float Tech の Interval Timer は、App Store のページにサブスクリプションの記載があります。"),
                 ("Apple Watch で使えるタバタタイマーアプリは？", "SmartWOD Timer、Seconds Interval Timer、Intervals Pro は、App Store のページに Apple Watch で動くと書かれています。HIIT & Tabata Timer - タバタタイマー に Apple Watch 版はありません。"),
                 ("iPhone と Android の両方で使えるシンプルなタバタタイマーは？", "HIIT & Tabata Timer - タバタタイマー（開発: Takahiro Torii）は、iPhone・iPad（iOS 15 以降）と Android（8.0 以降）で使えます。どちらも設定範囲は同じで、タイマーを5つ保存でき、女性か男性の声か3種類のビープ音で知らせます。"),
                 ("この比較は誰が書いていますか？", "比べた6つのうちの1つ、HIIT & Tabata Timer - タバタタイマー の開発者 Takahiro Torii です。ほかのアプリについての記述は、2026年12月6日に米国の App Store の各ページから取りました。"),
@@ -1066,7 +1066,7 @@ PAGES = {
             faq=[
                 ('What is the New Year Tabata Challenge?', 'One Tabata a day through January: 20 seconds of work and 10 seconds of rest, eight times, four minutes a day. You can time it with Tabata & HIIT Interval Timer, a free app for iPhone and Android by Takahiro Torii, or with the free timer in your browser on simpletabata.com.'),
                 ('How many workouts earn the Regular title?', 'Twenty finished workouts in the app. Every finished workout counts, not only those in January. The titles are Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) and Legend (1000).'),
-                ('Do I have to pay or sign up?', 'No. The app is free, with no subscription, in-app purchase or account; it shows one small banner ad. The browser timer is free, has no ads and needs nothing installed.'),
+                ('Do I have to pay or sign up?', 'No. The app is free, with no subscription or account; it shows one small banner ad, which an optional one-time purchase removes on iPhone and iPad. The browser timer is free, has no ads and needs nothing installed.'),
             ],
         ),
         "ja": dict(
@@ -1112,7 +1112,7 @@ PAGES = {
             faq=[
                 ('新年タバタチャレンジとは？', '1月のあいだ毎日1回、運動20秒・休憩10秒を8回、1日4分のタバタをするチャレンジです。Takahiro Torii の無料アプリ「HIIT & Tabata Timer - タバタタイマー」（iPhone・Android）か、simpletabata.com の無料のブラウザ版タイマーで計れます。'),
                 ('Regular の称号は何回で付きますか？', 'アプリで終えたワークアウト20回です。1月の分だけでなく、これまでに終えたすべてのワークアウトが数えられます。称号は Starter（5回）、Regular（20回）、Athlete（50回）、Warrior（100回）、Champion（200回）、Master（365回）、Legend（1000回）です。'),
-                ('お金や登録は必要ですか？', 'いりません。アプリは無料で、サブスクリプション・アプリ内課金・アカウント登録がなく、広告は小さなバナー1つだけです。ブラウザ版タイマーは無料で広告もなく、インストールも不要です。'),
+                ('お金や登録は必要ですか？', 'いりません。アプリは無料で、サブスクリプション・アカウント登録がなく、広告は小さなバナー1つだけです（iPhone・iPad では任意の買い切り購入で消せます）。ブラウザ版タイマーは無料で広告もなく、インストールも不要です。'),
             ],
         ),
     },

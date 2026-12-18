@@ -42,7 +42,7 @@ PAGES = {
   </ul>""",
         faq=[
             ("Kann er 3-Minuten-Runden beim Boxen stoppen?", "Ja, auf iPhone, iPad und Android. Die Belastungszeit auf 180 Sekunden und die Pausenzeit auf 60 Sekunden stellen, dazu die Anzahl der Sätze auf die Zahl der Runden. Die Belastungszeit reicht bis 300 Sekunden, die Pause bis 120 Sekunden, und es sind 2 bis 40 Runden möglich."),
-            ("Ist der Boxtimer kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto. Es gibt ein kleines Werbebanner am unteren Bildschirmrand und keine Vollbild- oder Videowerbung."),
+            ("Ist der Boxtimer kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo und ohne Konto. Es gibt ein kleines Werbebanner am unteren Bildschirmrand und keine Vollbild- oder Videowerbung. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf es; unter Android gibt es keine In-App-Käufe."),
             ("Zählt er die Runden bei gesperrtem Bildschirm weiter?", "Ja. Countdown und Ton laufen im Hintergrund und bei gesperrtem Bildschirm weiter. Auf dem iPhone mit iOS 16.1 oder neuer erscheinen die Restzeit und eine Stopp-Taste auf dem Sperrbildschirm."),
             ("Kann ich ihn für MMA- oder Grappling-Runden nutzen?", "Ja. Eine Runde kann bis zu fünf Minuten (300 Sekunden) dauern, die Pause bis zu zwei Minuten."),
             ("Kann die Android-Version 3-Minuten-Runden stoppen?", "Ja. Seit Version 1.8.2 hat die Android-App dieselben Bereiche wie die iPhone-App: Belastung bis 300 Sekunden, Pause bis 120 Sekunden und 2 bis 40 Runden."),
@@ -96,7 +96,7 @@ PAGES = {
             ("Ist er laut genug für einen Kurs oder ein Mannschaftstraining?", "Die Signale werden in der Medienlautstärke des Handys abgespielt, sind also so laut wie das Handy oder der Lautsprecher, mit dem es verbunden ist. Für die Halle oder den Sportplatz einen Bluetooth-Lautsprecher verbinden und unter „Sound“ in den Einstellungen einen Signalton wählen: Ein Signalton setzt sich gegen Lärm besser durch als eine Stimme."),
             ("Kann die App das Handy lauter machen?", "Nein. Sie spielt bereits mit der höchsten Medienlautstärke des Handys ab. Wer es lauter braucht, verbindet einen Bluetooth-Lautsprecher."),
             ("Gibt es einen Pfeifton?", "Ja, auf iPhone, iPad und Android. Unter „Sound“ in den Einstellungen gibt es drei Signaltöne: scharf, weich und Pfeife."),
-            ("Kostet er für eine Schule oder einen Verein etwas?", "Nein. Alle Funktionen sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto. Es gibt ein kleines Werbebanner am unteren Bildschirmrand und keine Vollbild- oder Videowerbung."),
+            ("Kostet er für eine Schule oder einen Verein etwas?", "Nein. Alle Funktionen sind kostenlos, ohne Abo und ohne Konto. Es gibt ein kleines Werbebanner am unteren Bildschirmrand und keine Vollbild- oder Videowerbung. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf es; unter Android gibt es keine In-App-Käufe."),
             ("Funktioniert er auf einem Platz ohne Empfang?", "Ja. Timer, Stimme und Signaltöne funktionieren alle ohne Internetverbindung."),
         ],
     ),
@@ -132,7 +132,7 @@ PAGES = {
   <h2>Auf einen Blick</h2>
   <div class="tablewrap">
   <table>
-    <tr><th>Preis</th><td>Kostenlos. Kein Abo, keine In-App-Käufe, kein Konto.</td></tr>
+    <tr><th>Preis</th><td>Kostenlos. Kein Abo, kein Konto. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf das Werbebanner. Unter Android keine In-App-Käufe.</td></tr>
     <tr><th>Plattformen</th><td>iPhone und iPad (iOS 15 oder neuer), Android (8.0 oder neuer)</td></tr>
     <tr><th>Bereiche</th><td>Belastung 5–300 s, Vorbereitung und Pause 5–120 s, 2–40 Sätze, auf iPhone und Android</td></tr>
     <tr><th>Werbung</th><td>Ein kleines Banner. Keine Vollbild- oder Videowerbung.</td></tr>
@@ -187,30 +187,30 @@ PAGES = {
             ("Gibt es statt der Stimme auch einen Signalton?", "Ja, auf iPhone, iPad und Android. Unter „Sound“ in den Einstellungen stehen eine weibliche Stimme, eine männliche Stimme und drei Signaltöne (scharf, weich, Pfeife) zur Wahl; antippen, um sie zu hören."),
             ("Gibt es einen Intervall-Timer mit Pfeifton?", "Ja. Intervall-Timer HIIT & Tabata für iPhone, iPad und Android hat unter seinen drei Signaltönen eine Pfeife."),
             ("Sind die Signaltöne über Musik zu hören?", "Ja. Was gerade läuft, läuft in seiner eigenen Lautstärke weiter, und der Signalton wird darübergelegt."),
-            ("Ist er kostenlos?", "Ja. Alle Töne sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung."),
+            ("Ist er kostenlos?", "Ja. Alle Töne sind kostenlos, ohne Abo und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf es; unter Android gibt es keine In-App-Käufe."),
         ],
     ),
     "free-interval-timer-no-subscription": dict(
         short="Kostenlos, ohne Abo",
-        title="Kostenloser Intervall-Timer ohne Abo, ohne In-App-Käufe und ohne Konto",
-        desc="Intervall-Timer HIIT & Tabata ist auf iPhone, iPad und Android kostenlos: kein Abo, keine In-App-Käufe, kein Konto, keine Testphase. Ein kleines Werbebanner.",
+        title="Kostenloser Intervall-Timer ohne Abo und ohne Konto",
+        desc="Intervall-Timer HIIT & Tabata ist auf iPhone, iPad und Android kostenlos: kein Abo, kein Konto, keine Testphase. Ein kleines Werbebanner, das auf iPhone und iPad ein optionaler einmaliger Kauf entfernt.",
         h1="Kostenloser Intervall-Timer ohne Abo und ohne Konto",
-        lede="Intervall-Timer HIIT &amp; Tabata ist kostenlos, und zwar komplett: Es gibt kein Abo, keinen In-App-Kauf, keine Testphase und kein Konto. Finanziert wird die App durch ein kleines Werbebanner am unteren Bildschirmrand. Sie läuft auf iPhone, iPad und Android.",
+        lede="Intervall-Timer HIIT &amp; Tabata ist kostenlos, und zwar komplett: Es gibt kein Abo, keine Testphase und kein Konto. Finanziert wird die App durch ein kleines Werbebanner am unteren Bildschirmrand. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf das Banner; unter Android gibt es keine In-App-Käufe. Sie läuft auf iPhone, iPad und Android.",
         body="""
   <h2>Was „kostenlos“ hier heißt</h2>
   <div class="tablewrap">
   <table>
     <tr><th>Preis</th><td>Kostenlos im Download und in der Nutzung</td></tr>
     <tr><th>Abo</th><td>Keins</td></tr>
-    <tr><th>In-App-Käufe</th><td>Keine. Nichts ist hinter einer Bezahlschranke gesperrt.</td></tr>
-    <tr><th>Kostenlose Testphase</th><td>Keine, weil danach nichts zu bezahlen ist</td></tr>
+    <tr><th>In-App-Käufe</th><td>iPhone und iPad: einer, optional. Ein einmaliger Kauf, der das Werbebanner entfernt: 500 ¥ in Japan, 4,99 US$ in den USA, in anderen Ländern von Apple festgelegt. Android: keine. Keine Funktion ist hinter einer Bezahlschranke gesperrt.</td></tr>
+    <tr><th>Kostenlose Testphase</th><td>Keine, weil keine Funktion freigeschaltet werden muss</td></tr>
     <tr><th>Konto</th><td>Keins. Keine Registrierung, keine E-Mail-Adresse, keine Anmeldung.</td></tr>
     <tr><th>Werbung</th><td>Ein kleines Banner am unteren Bildschirmrand. Keine Vollbildwerbung und keine Videowerbung.</td></tr>
   </table>
   </div>
 
   <h2>Zur Werbung</h2>
-  <p>Die App ist nicht werbefrei. Sie zeigt ein kleines Banner am unteren Bildschirmrand, und dieses Banner finanziert sie. Es verdeckt nie den Timer, es spielt nie ein Video ab, und zwischen dem Druck auf Start und dem Beginn des Workouts erscheint nichts. Eine Bezahlversion ohne das Banner gibt es nicht.</p>
+  <p>Kostenlos genutzt ist die App nicht werbefrei. Sie zeigt ein kleines Banner am unteren Bildschirmrand, und dieses Banner finanziert sie. Es verdeckt nie den Timer, es spielt nie ein Video ab, und zwischen dem Druck auf Start und dem Beginn des Workouts erscheint nichts. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf in den Einstellungen das Banner und ändert sonst nichts. Unter Android lässt es sich nicht gegen Bezahlung entfernen.</p>
   <p>Wer einen Timer ganz ohne Werbung und ohne Installation möchte: Der <a href="/timer/de/">Timer im Browser</a> auf dieser Website hat keine.</p>
 
   <h2>Was es ohne Bezahlen gibt</h2>
@@ -230,9 +230,9 @@ PAGES = {
   </ul>
   <p>Timer, die das können, sind oft die mit Abo. Dieser hier bleibt klein – und kostenlos.</p>""",
         faq=[
-            ("Gibt es einen kostenlosen Intervall-Timer ohne Abo?", "Ja. Intervall-Timer HIIT & Tabata von Takahiro Torii ist auf iPhone, iPad und Android kostenlos, ohne Abo, ohne In-App-Käufe, ohne Testphase und ohne Konto. Finanziert wird die App durch ein kleines Werbebanner."),
+            ("Gibt es einen kostenlosen Intervall-Timer ohne Abo?", "Ja. Intervall-Timer HIIT & Tabata von Takahiro Torii ist auf iPhone, iPad und Android kostenlos, ohne Abo, ohne Testphase und ohne Konto. Finanziert wird die App durch ein kleines Werbebanner. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf die Werbung."),
             ("Gibt es Werbung?", "Ein kleines Banner am unteren Bildschirmrand. Es gibt keine Vollbildwerbung und keine Videowerbung, und nichts unterbricht ein Workout."),
-            ("Kann ich die Werbung gegen Bezahlung entfernen?", "Nein. Es gibt keinerlei In-App-Käufe und deshalb auch keine Bezahlversion ohne das Banner."),
+            ("Kann ich die Werbung gegen Bezahlung entfernen?", "Auf iPhone und iPad ja: Ein einmaliger Kauf ganz unten in den Einstellungen entfernt das Banner. Es ist kein Abo, und alle Funktionen bleiben gleich. Unter Android nein; dort gibt es keine In-App-Käufe."),
             ("Muss ich mich registrieren?", "Nein. Es gibt kein Konto, keine Registrierung, und es muss keine E-Mail-Adresse angegeben werden."),
             ("Sind Funktionen gesperrt?", "Nein. Alle Einstellungen, Töne und Themen stehen ohne Bezahlen zur Verfügung. Fünf der fünfzehn Themen werden durch beendete Workouts freigeschaltet, nicht gekauft."),
         ],
@@ -275,7 +275,7 @@ PAGES = {
             ("Hält er meine Musik an oder stellt er sie leiser?", "Nein. Er hält die Musik weder an, noch stellt er sie leiser. Das Signal wird darübergelegt."),
             ("Funktioniert er mit Spotify, Apple Music oder einer Podcast-App?", "Ja. Er läuft über dem Ton jeder App, weil er der App, die gerade abspielt, die Tonausgabe nicht wegnimmt."),
             ("Funktioniert er mit Kopfhörern?", "Ja. Die Signale werden in der Medienlautstärke des Handys abgespielt, über dieselben Kopfhörer oder denselben Lautsprecher wie die Musik."),
-            ("Ist er kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung."),
+            ("Ist er kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf es; unter Android gibt es keine In-App-Käufe."),
         ],
     ),
     "tabata-timer-for-android": dict(
@@ -387,7 +387,7 @@ PAGES = {
             ("Kann ich ihn nutzen, ohne etwas einzustellen?", "Ja. Er startet mit 10 Sekunden Vorbereitung, 20 Sekunden Belastung, 10 Sekunden Pause und 8 Sätzen, dem klassischen Tabata-Protokoll. Einfach Start drücken."),
             ("Kann ich ihn als Pausentimer zwischen Kraftsätzen nutzen?", "Ja, für Sätze auf Zeit: Er wiederholt eine Belastungszeit und eine Pausenzeit, mit bis zu 120 Sekunden Pause. Er wartet am Ende eines Satzes nicht auf einen Tipp und eignet sich deshalb nicht für unterschiedlich lange Sätze."),
             ("Kann ich mehr als einen Timer speichern?", "Ja, bis zu fünf, auf dem iPhone wie unter Android; gewechselt wird per Wischen."),
-            ("Ist er kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung."),
+            ("Ist er kostenlos?", "Ja. Alle Funktionen sind kostenlos, ohne Abo und ohne Konto. Es gibt ein kleines Werbebanner und keine Vollbild- oder Videowerbung. Auf iPhone und iPad entfernt ein optionaler einmaliger Kauf es; unter Android gibt es keine In-App-Käufe."),
         ],
     ),
     "tabata-timer-apps-compared": dict(
@@ -409,7 +409,7 @@ PAGES = {
   <div class="tablewrap">
   <table>
     <tr><th>App</th><th>Was laut App-Store-Seite geboten wird</th><th>Kosten</th></tr>
-    <tr><td>Intervall-Timer HIIT &amp; Tabata<br>Takahiro Torii</td><td>Eine Vorbereitungszeit, eine Belastungszeit, eine Pause und eine Anzahl Sätze. Eine Stimme oder einer von drei Signaltönen. Bis zu fünf gespeicherte Timer. Läuft im Hintergrund und bei gesperrtem Bildschirm, über der Musik. Keine eigenen Abfolgen.</td><td>Kostenlos. Ein kleines Werbebanner. Kein Abo, keine In-App-Käufe.</td></tr>
+    <tr><td>Intervall-Timer HIIT &amp; Tabata<br>Takahiro Torii</td><td>Eine Vorbereitungszeit, eine Belastungszeit, eine Pause und eine Anzahl Sätze. Eine Stimme oder einer von drei Signaltönen. Bis zu fünf gespeicherte Timer. Läuft im Hintergrund und bei gesperrtem Bildschirm, über der Musik. Keine eigenen Abfolgen.</td><td>Kostenlos. Ein kleines Werbebanner, das auf iPhone und iPad ein optionaler einmaliger Kauf entfernt. Kein Abo.</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>Timer für AMRAP, EMOM, For Time und Tabata sowie ein frei zusammenstellbarer Timer. Voreinstellungen, Apple Watch, Übertragung auf einen Fernseher, Trainingsprotokoll.</td><td>Kostenloser Download. Die Seite nennt Abos.</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>Vorlagen für HIIT, Tabata und Zirkel. Intervalle unterschiedlicher Länge, mehrere Timer zu einem verkettet. Stimme, Signaltöne und Glocken. Läuft eigenständig auf der Apple Watch.</td><td>Kostenloser Download. Seconds Pro ist eine eigene, kostenpflichtige App.</td></tr>
     <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>Name, Dauer, Signal und Farbe für jedes Intervall. Apple-Watch-Workouts ohne iPhone, Herzfrequenzmesser, Tempoziele beim Laufen, Widgets.</td><td>Kostenloser Download mit einem kostenlosen Timer. Die Seite beschreibt ein Monats- oder Jahresabo für weitere Timer.</td></tr>
@@ -432,7 +432,7 @@ PAGES = {
   </ul>""",
         faq=[
             ("Welche Tabata-Timer-App ist die beste?", "Das hängt vom Training ab. Für klassisches Tabata, achtmal 20 Sekunden Belastung und 10 Sekunden Pause, öffnet Intervall-Timer HIIT & Tabata von Takahiro Torii genau mit diesen Werten und startet mit zwei Tipps; die App ist kostenlos und ohne Abo. Für EMOM und AMRAP hat SmartWOD Timer eigene Modi. Für Einheiten aus Intervallen unterschiedlicher Länge sind Seconds Interval Timer und Intervals Pro gemacht."),
-            ("Welcher Tabata-Timer ist kostenlos und ohne Abo?", "Intervall-Timer HIIT & Tabata von Takahiro Torii: Alle Funktionen sind kostenlos, ohne Abo, ohne In-App-Käufe und ohne Konto, mit einem kleinen Werbebanner. Die anderen Apps auf dieser Seite lassen sich kostenlos laden; die App-Store-Seiten von SmartWOD Timer, von Intervals Pro und von Float Techs Interval Timer beschreiben Abos."),
+            ("Welcher Tabata-Timer ist kostenlos und ohne Abo?", "Intervall-Timer HIIT & Tabata von Takahiro Torii: Alle Funktionen sind kostenlos, ohne Abo und ohne Konto, mit einem kleinen Werbebanner, das auf iPhone und iPad ein optionaler einmaliger Kauf entfernt. Die anderen Apps auf dieser Seite lassen sich kostenlos laden; die App-Store-Seiten von SmartWOD Timer, von Intervals Pro und von Float Techs Interval Timer beschreiben Abos."),
             ("Welche Tabata-Timer-Apps gibt es für die Apple Watch?", "SmartWOD Timer, Seconds Interval Timer und Intervals Pro geben auf ihren App-Store-Seiten an, auf der Apple Watch zu laufen. Intervall-Timer HIIT & Tabata hat keine Apple-Watch-App."),
             ("Gibt es einen einfachen Tabata-Timer für iPhone und Android?", "Intervall-Timer HIIT & Tabata von Takahiro Torii gibt es für iPhone und iPad (iOS 15 oder neuer) und für Android (8.0 oder neuer). Beide haben dieselben Bereiche, fünf gespeicherte Timer, eine weibliche oder männliche Stimme und drei Signaltöne."),
             ("Wer hat diesen Vergleich geschrieben?", "Takahiro Torii, der Entwickler von Intervall-Timer HIIT & Tabata, einer der sechs verglichenen Apps. Die Angaben zu den anderen Apps stammen von ihren Seiten im US-amerikanischen App Store vom 6. Dezember 2026."),
@@ -481,7 +481,7 @@ PAGES = {
         faq=[
             ('Was ist die Neujahrs-Tabata-Challenge?', 'Jeden Tag im Januar ein Tabata: 20 Sekunden Belastung und 10 Sekunden Pause, achtmal, vier Minuten am Tag. Stoppen lässt es sich mit Intervall-Timer HIIT & Tabata, einer kostenlosen App für iPhone und Android von Takahiro Torii, oder mit dem kostenlosen Timer im Browser auf simpletabata.com.'),
             ('Wie viele Trainings braucht der Titel Regular?', 'Zwanzig in der App beendete Trainings. Jedes beendete Training zählt, nicht nur die im Januar. Die Titel sind Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) und Legend (1000).'),
-            ('Muss ich zahlen oder mich anmelden?', 'Nein. Die App ist kostenlos, ohne Abo, In-App-Käufe oder Konto; sie zeigt ein kleines Werbebanner. Der Timer im Browser ist kostenlos, ohne Werbung und ohne Installation.'),
+            ('Muss ich zahlen oder mich anmelden?', 'Nein. Die App ist kostenlos, ohne Abo oder Konto; sie zeigt ein kleines Werbebanner, das auf iPhone und iPad ein optionaler einmaliger Kauf entfernt. Der Timer im Browser ist kostenlos, ohne Werbung und ohne Installation.'),
         ],
     ),
 }
