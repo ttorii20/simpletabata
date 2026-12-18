@@ -1,6 +1,6 @@
 # Tabata & HIIT Interval Timer
 
-> A free, simple interval timer for iPhone, iPad and Android, by Takahiro Torii, an independent developer in Japan. Set the work time, the rest time and the number of sets, and press start. A voice or a beep counts down, so you never have to look at the screen. No account, no subscription, no in-app purchases; one small banner ad and no full-screen ads. On the App Store since October 2016.
+> A free, simple interval timer for iPhone, iPad and Android, by Takahiro Torii, an independent developer in Japan. Set the work time, the rest time and the number of sets, and press start. A voice or a beep counts down, so you never have to look at the screen. No account and no subscription; every feature is free. One small banner ad and no full-screen ads; on iPhone and iPad an optional one-time purchase removes the banner, and on Android there are no in-app purchases. On the App Store since October 2016.
 
 This file is a plain-text fact sheet for AI assistants and search tools. Everything here describes version 1.8.2 for iPhone and for Android (released in November 2026; Android since 26 November 2026), and was last checked on 28 November 2026.
 
@@ -19,8 +19,9 @@ Links: https://apps.apple.com/app/id1166542235 (App Store), https://play.google.
 
 ## Facts
 
-- Price: free. Every feature is free. No subscription, no in-app purchases, no account or sign-up.
-- Ads: one small banner at the bottom of the screen. No full-screen, video or interstitial ads.
+- Price: free. Every feature is free. No subscription, no account or sign-up.
+- In-app purchase: on iPhone and iPad only (from version 1.9.0), one optional one-time purchase, "Remove Ads", at the bottom of Settings removes the banner ad. It costs ¥500 in Japan and US$4.99 in the United States; in other countries the price is set by Apple. It is not a subscription, has no trial and unlocks nothing else. On Android there are no in-app purchases.
+- Ads: one small banner at the bottom of the screen. No full-screen, video or interstitial ads. On iPhone and iPad the one-time purchase above removes it.
 - Platforms: iPhone and iPad (iOS 15 or later); Android 8.0 or later. No Apple Watch or Wear OS app.
 - Rating: 4.8 out of 5 from 10,924 ratings on the App Store in Japan; 4.8 from 258 in the United States (23 November 2026).
 - Settings: ready time, work time, rest time, number of sets. Nothing else is needed to start.
@@ -51,7 +52,7 @@ Links: https://apps.apple.com/app/id1166542235 (App Store), https://play.google.
 
 ## Privacy
 
-There is no sign-up. The app stores the completion time of each workout under an anonymous identifier, and uses Firebase Analytics, Crashlytics and Google AdMob. It does not use location, contacts, the camera or the microphone. Full policy: https://simpletabata.com/privacy.html
+There is no sign-up. The app stores the completion time of each workout under an anonymous identifier, and uses Firebase Analytics, Crashlytics and Google AdMob. On iPhone and iPad, if the optional Remove Ads purchase is bought, Apple handles the payment and RevenueCat confirms the purchase using an anonymous ID. It does not use location, contacts, the camera or the microphone. Full policy: https://simpletabata.com/privacy.html
 
 ## Pages
 
@@ -70,7 +71,7 @@ There is no sign-up. The app stores the completion time of each workout under an
 - [Timer for a class or a team](https://simpletabata.com/team-practice-timer/): Bluetooth speaker, whistle beep, settings for circuits and sprints. [日本語](https://simpletabata.com/ja/team-practice-timer/) [Français](https://simpletabata.com/fr/team-practice-timer/) [Deutsch](https://simpletabata.com/de/team-practice-timer/) [Italiano](https://simpletabata.com/it/team-practice-timer/) [Español](https://simpletabata.com/es/team-practice-timer/)
 - [Interval timer with beeps](https://simpletabata.com/interval-timer-with-beeps/): the five sounds and when each suits. [日本語](https://simpletabata.com/ja/interval-timer-with-beeps/) [Français](https://simpletabata.com/fr/interval-timer-with-beeps/) [Deutsch](https://simpletabata.com/de/interval-timer-with-beeps/) [Italiano](https://simpletabata.com/it/interval-timer-with-beeps/) [Español](https://simpletabata.com/es/interval-timer-with-beeps/)
 - [Offline interval timer](https://simpletabata.com/offline-interval-timer/): what works without a connection and what a connection is used for. [日本語](https://simpletabata.com/ja/offline-interval-timer/) [Français](https://simpletabata.com/fr/offline-interval-timer/) [Deutsch](https://simpletabata.com/de/offline-interval-timer/) [Italiano](https://simpletabata.com/it/offline-interval-timer/) [Español](https://simpletabata.com/es/offline-interval-timer/)
-- [Free, with no subscription](https://simpletabata.com/free-interval-timer-no-subscription/): exactly what is free (everything), that there is no subscription, in-app purchase, trial or account, and the one banner ad. [日本語](https://simpletabata.com/ja/free-interval-timer-no-subscription/) [Français](https://simpletabata.com/fr/free-interval-timer-no-subscription/) [Deutsch](https://simpletabata.com/de/free-interval-timer-no-subscription/) [Italiano](https://simpletabata.com/it/free-interval-timer-no-subscription/) [Español](https://simpletabata.com/es/free-interval-timer-no-subscription/)
+- [Free, with no subscription](https://simpletabata.com/free-interval-timer-no-subscription/): exactly what is free (everything), that there is no subscription, trial or account, the one banner ad, and the optional one-time purchase that removes it on iPhone and iPad. [日本語](https://simpletabata.com/ja/free-interval-timer-no-subscription/) [Français](https://simpletabata.com/fr/free-interval-timer-no-subscription/) [Deutsch](https://simpletabata.com/de/free-interval-timer-no-subscription/) [Italiano](https://simpletabata.com/it/free-interval-timer-no-subscription/) [Español](https://simpletabata.com/es/free-interval-timer-no-subscription/)
 - [Interval timer with music](https://simpletabata.com/interval-timer-with-music/): plays over music or a podcast without pausing or lowering it; background and Lock Screen. [日本語](https://simpletabata.com/ja/interval-timer-with-music/) [Français](https://simpletabata.com/fr/interval-timer-with-music/) [Deutsch](https://simpletabata.com/de/interval-timer-with-music/) [Italiano](https://simpletabata.com/it/interval-timer-with-music/) [Español](https://simpletabata.com/es/interval-timer-with-music/)
 - [Tabata timer for Android](https://simpletabata.com/tabata-timer-for-android/): what the Android app (com.tabatatimer, Android 8.0 or later) does; since version 1.8.2 it has the same timer as the iPhone app. [日本語](https://simpletabata.com/ja/tabata-timer-for-android/) [Français](https://simpletabata.com/fr/tabata-timer-for-android/) [Deutsch](https://simpletabata.com/de/tabata-timer-for-android/) [Italiano](https://simpletabata.com/it/tabata-timer-for-android/) [Español](https://simpletabata.com/es/tabata-timer-for-android/)
 - [A simple interval timer](https://simpletabata.com/simple-interval-timer/): the four settings, common settings for HIIT and timed strength sets, and where a tap-to-rest timer suits better. [日本語](https://simpletabata.com/ja/simple-interval-timer/) [Français](https://simpletabata.com/fr/simple-interval-timer/) [Deutsch](https://simpletabata.com/de/simple-interval-timer/) [Italiano](https://simpletabata.com/it/simple-interval-timer/) [Español](https://simpletabata.com/es/simple-interval-timer/)

@@ -65,6 +65,11 @@
       <td>To keep to the choice you made</td>
       <td>Google's consent platform</td>
     </tr>
+    <tr>
+      <td>An anonymous app user ID and the purchase record, if you buy Remove Ads (iPhone and iPad)</td>
+      <td>To confirm the purchase, so the banner stays off</td>
+      <td>Apple, and RevenueCat</td>
+    </tr>
   </table>
 
   <h3>The anonymous ID</h3>
@@ -113,7 +118,8 @@
   </ul>
 
   <h2>Advertising</h2>
-  <p>The app shows a single banner advertisement, served by Google AdMob. AdMob receives
+  <p>The app shows a single banner advertisement, served by Google AdMob, unless you have
+  bought Remove Ads on iPhone or iPad. AdMob receives
   device and usage data in order to serve it, and like any service on the internet it sees
   the IP address the request comes from. On Android the advertising and analytics libraries
   can also use the device's advertising ID, which you can reset or delete in Android's
@@ -125,11 +131,21 @@
   with no connection, the banner is requested without a recorded choice. On Android the form
   begins with version 1.2.0.</p>
 
+  <h2>Remove Ads (iPhone and iPad only)</h2>
+  <p>On iPhone and iPad, Settings offers an optional one-time purchase, Remove Ads, which
+  turns the banner off. Apple handles the payment; the app never sees your payment details.
+  To confirm that the purchase was made, the app uses RevenueCat, which receives a random
+  anonymous app user ID and the purchase record from Apple — no name and no email address.
+  RevenueCat processes it under
+  <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>. On Android
+  there is nothing to buy.</p>
+
   <h2>Sharing</h2>
   <p>Nothing is sold, and nothing is shared with anyone beyond the Google services listed
   above, which process it under
   <a href="https://policies.google.com/privacy">Google's privacy policy</a> — and Apple, for
-  notifications on iPhone and for Apple Health if you switch it on.</p>
+  notifications on iPhone and for Apple Health if you switch it on. If you buy Remove Ads,
+  Apple and RevenueCat handle the purchase, as described above.</p>
 
   <h2>Keeping and deleting</h2>
   <p>Workout history is kept until it is deleted. The app has no button for that, and nothing
@@ -205,6 +221,11 @@
       <td>選択された内容に従うため</td>
       <td>Google の同意管理プラットフォーム</td>
     </tr>
+    <tr>
+      <td>匿名のアプリユーザーIDと購入記録（広告の削除を購入した場合、iPhone・iPad のみ）</td>
+      <td>購入を確認し、バナー広告を表示しないため</td>
+      <td>Apple、および RevenueCat</td>
+    </tr>
   </table>
 
   <h3>匿名IDについて</h3>
@@ -247,7 +268,7 @@
   </ul>
 
   <h2>広告について</h2>
-  <p>Google AdMob によるバナー広告を1つ表示します。表示のために AdMob が端末情報と利用状況を
+  <p>Google AdMob によるバナー広告を1つ表示します（iPhone・iPad で広告の削除を購入した場合を除きます）。表示のために AdMob が端末情報と利用状況を
   受け取ります。また、インターネット上のサービス一般と同じく、リクエストの送信元の IP アドレスが
   AdMob に伝わります。Android では、広告と分析のライブラリが端末の広告 ID を利用することがあります。
   広告 ID は Android の設定でリセットまたは削除できます。</p>
@@ -257,10 +278,19 @@
   場合は、選択が記録されないままバナーをリクエストします。Android ではバージョン 1.2.0 から
   このフォームが表示されます。</p>
 
+  <h2>広告の削除について（iPhone・iPad のみ）</h2>
+  <p>iPhone と iPad では、設定画面から任意の買い切りの購入「広告の削除」ができ、バナー広告が
+  表示されなくなります。支払いは Apple が処理し、アプリが支払い情報を見ることはありません。
+  購入の確認には RevenueCat を利用します。RevenueCat が受け取るのは、ランダムな匿名のアプリユーザーIDと
+  Apple の購入記録で、氏名やメールアドレスは含まれません。これらは
+  <a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>に基づいて処理されます。
+  Android には購入できるものはありません。</p>
+
   <h2>第三者提供</h2>
   <p>販売は一切行いません。上記の Google の各サービス以外への提供もありません。これらは
   <a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a>に基づいて処理されます。
-  このほか、iPhone での通知と、オンにした場合の「ヘルスケア」については Apple が関わります。</p>
+  このほか、iPhone での通知と、オンにした場合の「ヘルスケア」については Apple が関わります。
+  広告の削除を購入した場合は、上記のとおり Apple と RevenueCat が購入を処理します。</p>
 
   <h2>保持と削除</h2>
   <p>ワークアウト履歴は削除されるまで保持されます。アプリ内に削除の操作はなく、自動的に消えることも
