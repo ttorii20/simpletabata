@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <title>HIIT Buddy</title>
 <link rel="stylesheet" href="/site.css">
@@ -11,6 +12,10 @@
   .go { display:inline-block; margin:1.5rem 0 1rem; padding:.9rem 2.2rem; border-radius:999px;
         background:var(--accent); color:var(--accent-ink); font-weight:800; font-size:1.15rem; text-decoration:none; }
   .soon { color:var(--muted); font-size:.9rem; }
+  [hidden] { display:none!important }
+  .stores { display:flex; justify-content:center; gap:1rem; flex-wrap:wrap }
+  .stores a { display:inline-block; padding: .8rem 1rem; font-weight:700 }
+  #choice { font-size:.875rem; display:block; margin:1rem auto; max-width:24rem }
 </style>
 </head>
 <body>
@@ -18,19 +23,10 @@
   <h1>HIIT Buddy</h1>
   <p id="len" class="lede"></p>
   <a id="go" class="go" href="hiitbuddy://go?min=1"></a>
+  <div class="stores"><a id="apple" hidden>App Store</a><a id="play" hidden>Google Play</a></div>
   <p id="soon" class="soon"></p>
+  <label id="choice" hidden><input type="checkbox" id="opt" autocomplete="off"> <span id="optLabel"></span></label>
 </main>
-<script>
-  // Opened from a HIIT Buddy LINE button. If the app is installed, iOS opens it before this page
-  // (universal link); otherwise this button hands the length to the app by its own scheme.
-  const min = new URLSearchParams(location.search).get('min') === '5' ? 5 : 1;
-  const ja = /^ja\b/i.test(navigator.language || '');
-  document.documentElement.lang = ja ? 'ja' : 'en';
-  document.getElementById('len').textContent = ja ? `${min}分` : `${min} min`;
-  const go = document.getElementById('go');
-  go.href = `hiitbuddy://go?min=${min}`;
-  go.textContent = ja ? 'アプリで開く' : 'Open the app';
-  document.getElementById('soon').textContent = ja ? 'App Store に近日登場' : 'Coming soon to the App Store';
-</script>
+<script src="./acquisition.js"></script>
 </body>
 </html>
