@@ -45,7 +45,7 @@ PAGES = {
   </ul>""",
         faq=[
             ("Peut-il chronométrer des rounds de boxe de trois minutes ?", "Oui, sur iPhone, iPad et Android. Mettez le temps d'effort sur 180 secondes, le temps de repos sur 60 secondes, et le nombre de séries sur le nombre de rounds. L'effort va jusqu'à 300 secondes, le repos jusqu'à 120 secondes, et l'on peut faire de 2 à 40 rounds."),
-            ("Le minuteur de rounds de boxe est-il gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement, sans achats intégrés et sans compte. Il y a une seule petite bannière publicitaire en bas de l'écran, et aucune publicité plein écran ni vidéo."),
+            ("Le minuteur de rounds de boxe est-il gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement et sans compte. Il y a une seule petite bannière publicitaire en bas de l'écran, et aucune publicité plein écran ni vidéo. Sur iPhone et iPad, un achat unique facultatif la retire ; sur Android, il n'y a aucun achat intégré."),
             ("Continue-t-il de chronométrer les rounds écran verrouillé ?", "Oui. Le décompte et le son continuent en arrière-plan et écran verrouillé. Sur iPhone, sous iOS 16.1 ou version ultérieure, le temps restant et un bouton d'arrêt s'affichent sur l'écran verrouillé."),
             ("Puis-je l'utiliser pour des rounds de MMA ou de grappling ?", "Oui. Un round peut durer jusqu'à cinq minutes (300 secondes), avec un repos allant jusqu'à deux minutes."),
             ("La version Android chronomètre-t-elle des rounds de trois minutes ?", "Oui. Depuis la version 1.8.2, l'app Android a les mêmes plages que l'app iPhone : l'effort jusqu'à 300 secondes, le repos jusqu'à 120 secondes et de 2 à 40 rounds."),
@@ -99,7 +99,7 @@ PAGES = {
             ("Est-il assez fort pour un cours collectif ou un entraînement d'équipe ?", "Les signaux sont joués au volume multimédia du téléphone : ils sont donc aussi forts que le téléphone, ou que l'enceinte à laquelle il est connecté. Dans un gymnase ou sur un terrain, connectez une enceinte Bluetooth et choisissez un bip sous « Sound », dans les réglages : un bip perce mieux le bruit qu'une voix."),
             ("L'app peut-elle rendre le téléphone plus fort ?", "Non. Elle joue déjà au volume multimédia maximal du téléphone. Pour aller plus fort, connectez une enceinte Bluetooth."),
             ("Y a-t-il un son de sifflet ?", "Oui, sur iPhone, iPad et Android. Dans les réglages, « Sound » propose trois bips : aigu, doux et sifflet."),
-            ("Est-ce payant pour une école ou un club ?", "Non. Toutes les fonctions sont gratuites, sans abonnement, sans achats intégrés et sans compte. Il y a une seule petite bannière publicitaire en bas de l'écran, et aucune publicité plein écran ni vidéo."),
+            ("Est-ce payant pour une école ou un club ?", "Non. Toutes les fonctions sont gratuites, sans abonnement et sans compte. Il y a une seule petite bannière publicitaire en bas de l'écran, et aucune publicité plein écran ni vidéo. Sur iPhone et iPad, un achat unique facultatif la retire ; sur Android, il n'y a aucun achat intégré."),
             ("Fonctionne-t-il sur un terrain sans réseau ?", "Oui. Le minuteur, la voix et les bips fonctionnent tous sans connexion Internet."),
         ],
     ),
@@ -135,7 +135,7 @@ PAGES = {
   <h2>En bref</h2>
   <div class="tablewrap">
   <table>
-    <tr><th>Prix</th><td>Gratuit. Sans abonnement, sans achats intégrés, sans compte.</td></tr>
+    <tr><th>Prix</th><td>Gratuit. Sans abonnement, sans compte. Sur iPhone et iPad, un achat unique facultatif retire la bannière publicitaire. Sur Android, aucun achat intégré.</td></tr>
     <tr><th>Plateformes</th><td>iPhone et iPad (iOS 15 ou version ultérieure), Android (8.0 ou version ultérieure)</td></tr>
     <tr><th>Plages</th><td>Effort 5–300 s, préparation et repos 5–120 s, 2–40 séries, sur iPhone et Android</td></tr>
     <tr><th>Publicité</th><td>Une petite bannière. Aucune publicité plein écran ni vidéo.</td></tr>
@@ -190,30 +190,30 @@ PAGES = {
             ("Puis-je avoir un bip à la place de la voix ?", "Oui, sur iPhone, iPad et Android. Dans les réglages, « Sound » propose une voix féminine, une voix masculine ou l'un des trois bips (aigu, doux, sifflet) ; touchez-en un pour l'écouter."),
             ("Existe-t-il un minuteur d'intervalles avec un son de sifflet ?", "Oui. Minuteur Sport HIIT & Tabata, pour iPhone, iPad et Android, compte un sifflet parmi ses trois bips."),
             ("Les bips passent-ils par-dessus la musique ?", "Oui. Ce qui est en cours de lecture continue à son propre volume, et le bip s'y superpose."),
-            ("Est-ce gratuit ?", "Oui. Tous les sons sont gratuits, sans abonnement, sans achats intégrés et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo."),
+            ("Est-ce gratuit ?", "Oui. Tous les sons sont gratuits, sans abonnement et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo. Sur iPhone et iPad, un achat unique facultatif la retire ; sur Android, il n'y a aucun achat intégré."),
         ],
     ),
     "free-interval-timer-no-subscription": dict(
         short="Gratuit, sans abonnement",
-        title="Minuteur d'intervalles gratuit, sans abonnement ni achats intégrés",
-        desc="Minuteur Sport HIIT & Tabata est gratuit sur iPhone, iPad et Android : sans abonnement, sans achats intégrés, sans compte, sans essai. Une petite bannière.",
+        title="Minuteur d'intervalles gratuit, sans abonnement ni compte",
+        desc="Minuteur Sport HIIT & Tabata est gratuit sur iPhone, iPad et Android : sans abonnement, sans compte, sans essai. Une petite bannière, qu'un achat unique facultatif retire sur iPhone et iPad.",
         h1="Minuteur d'intervalles gratuit, sans abonnement et sans compte",
-        lede="Minuteur Sport HIIT &amp; Tabata est gratuit, et il l'est entièrement : pas d'abonnement, pas d'achat intégré, pas de période d'essai et pas de compte. Il est financé par une seule petite bannière publicitaire en bas de l'écran. Il fonctionne sur iPhone, iPad et Android.",
+        lede="Minuteur Sport HIIT &amp; Tabata est gratuit, et il l'est entièrement : pas d'abonnement, pas de période d'essai et pas de compte. Il est financé par une seule petite bannière publicitaire en bas de l'écran. Sur iPhone et iPad, un achat unique facultatif retire la bannière ; sur Android, il n'y a aucun achat intégré. Il fonctionne sur iPhone, iPad et Android.",
         body="""
   <h2>Ce que « gratuit » veut dire ici</h2>
   <div class="tablewrap">
   <table>
     <tr><th>Prix</th><td>Gratuit à télécharger et à utiliser</td></tr>
     <tr><th>Abonnement</th><td>Aucun</td></tr>
-    <tr><th>Achats intégrés</th><td>Aucun. Rien n'est verrouillé derrière un paiement.</td></tr>
-    <tr><th>Essai gratuit</th><td>Aucun, puisqu'il n'y a rien à payer ensuite</td></tr>
+    <tr><th>Achats intégrés</th><td>iPhone et iPad : un seul, facultatif. Un achat unique qui retire la bannière publicitaire : 500 ¥ au Japon, 4,99 $ US aux États-Unis, fixé par Apple dans les autres pays. Android : aucun. Aucune fonction n'est verrouillée derrière un paiement.</td></tr>
+    <tr><th>Essai gratuit</th><td>Aucun, puisqu'aucune fonction n'est à débloquer</td></tr>
     <tr><th>Compte</th><td>Aucun. Pas d'inscription, pas d'adresse e-mail, pas d'identification.</td></tr>
     <tr><th>Publicité</th><td>Une petite bannière en bas de l'écran. Aucune publicité plein écran et aucune publicité vidéo.</td></tr>
   </table>
   </div>
 
   <h2>À propos de la publicité</h2>
-  <p>L'app n'est pas sans publicité. Elle affiche une petite bannière en bas de l'écran, et c'est cette bannière qui la finance. Elle ne recouvre jamais le minuteur, ne lance jamais de vidéo, et rien n'apparaît entre le moment où vous appuyez sur démarrer et le début de la séance. Il n'existe pas de version payante sans la bannière.</p>
+  <p>Utilisée gratuitement, l'app n'est pas sans publicité. Elle affiche une petite bannière en bas de l'écran, et c'est cette bannière qui la finance. Elle ne recouvre jamais le minuteur, ne lance jamais de vidéo, et rien n'apparaît entre le moment où vous appuyez sur démarrer et le début de la séance. Sur iPhone et iPad, un achat unique facultatif dans les réglages retire la bannière et ne change rien d'autre. Sur Android, il n'est pas possible de payer pour la retirer.</p>
   <p>Si vous voulez un minuteur sans aucune publicité et sans rien à installer, le <a href="/timer/fr/">minuteur dans votre navigateur</a>, sur ce site, n'en a pas.</p>
 
   <h2>Ce que vous avez sans payer</h2>
@@ -233,9 +233,9 @@ PAGES = {
   </ul>
   <p>Les minuteurs qui font tout cela sont souvent ceux qui ont un abonnement. Celui-ci reste petit, et gratuit.</p>""",
         faq=[
-            ("Existe-t-il un minuteur d'intervalles gratuit sans abonnement ?", "Oui. Minuteur Sport HIIT & Tabata, de Takahiro Torii, est gratuit sur iPhone, iPad et Android, sans abonnement, sans achats intégrés, sans période d'essai et sans compte. Il est financé par une seule petite bannière publicitaire."),
+            ("Existe-t-il un minuteur d'intervalles gratuit sans abonnement ?", "Oui. Minuteur Sport HIIT & Tabata, de Takahiro Torii, est gratuit sur iPhone, iPad et Android, sans abonnement, sans période d'essai et sans compte. Il est financé par une seule petite bannière publicitaire. Sur iPhone et iPad, un achat unique facultatif la retire."),
             ("Y a-t-il de la publicité ?", "Une petite bannière en bas de l'écran. Il n'y a aucune publicité plein écran ni vidéo, et rien n'interrompt une séance."),
-            ("Peut-on payer pour retirer la publicité ?", "Non. Il n'y a aucun achat intégré, quel qu'il soit : il n'existe donc pas de version payante sans la bannière."),
+            ("Peut-on payer pour retirer la publicité ?", "Sur iPhone et iPad, oui : un achat unique, en bas des réglages, retire la bannière. Ce n'est pas un abonnement, et toutes les fonctions restent les mêmes. Sur Android, non : il n'y a aucun achat intégré."),
             ("Faut-il s'inscrire ?", "Non. Il n'y a ni compte, ni inscription, ni adresse e-mail à donner."),
             ("Certaines fonctions sont-elles verrouillées ?", "Non. Tous les réglages, tous les sons et tous les thèmes sont disponibles sans payer. Cinq des quinze thèmes se débloquent en terminant des séances ; ils ne s'achètent pas."),
         ],
@@ -278,7 +278,7 @@ PAGES = {
             ("Met-il ma musique en pause ou baisse-t-il le volume ?", "Non. Il ne met pas la musique en pause et ne la baisse pas non plus. Le signal se superpose à elle."),
             ("Fonctionne-t-il avec Spotify, Apple Music ou une app de podcasts ?", "Oui. Il se superpose au son de n'importe quelle app, parce qu'il ne prend pas la main sur le son de l'app en cours de lecture."),
             ("Fonctionne-t-il avec des écouteurs ?", "Oui. Les signaux sont joués au volume multimédia du téléphone, dans les mêmes écouteurs ou la même enceinte que la musique."),
-            ("Est-ce gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement, sans achats intégrés et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo."),
+            ("Est-ce gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo. Sur iPhone et iPad, un achat unique facultatif la retire ; sur Android, il n'y a aucun achat intégré."),
         ],
     ),
     "tabata-timer-for-android": dict(
@@ -390,7 +390,7 @@ PAGES = {
             ("Peut-on l'utiliser sans rien régler ?", "Oui. Il s'ouvre sur 10 secondes de préparation, 20 secondes d'effort, 10 secondes de repos et 8 séries, le protocole Tabata classique. Appuyez sur démarrer."),
             ("Peut-on s'en servir comme minuteur de repos entre les séries de musculation ?", "Oui, pour des séries faites au chrono : il répète un même temps d'effort et un même temps de repos, avec un repos allant jusqu'à 120 secondes. Il n'attend pas que vous touchiez l'écran à la fin d'une série ; il ne convient donc pas aux séries de durée variable."),
             ("Peut-on enregistrer plusieurs minuteurs ?", "Oui, jusqu'à cinq, sur iPhone comme sur Android, et l'on passe de l'un à l'autre en balayant l'écran."),
-            ("Est-ce gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement, sans achats intégrés et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo."),
+            ("Est-ce gratuit ?", "Oui. Toutes les fonctions sont gratuites, sans abonnement et sans compte. Il y a une seule petite bannière publicitaire, et aucune publicité plein écran ni vidéo. Sur iPhone et iPad, un achat unique facultatif la retire ; sur Android, il n'y a aucun achat intégré."),
         ],
     ),
     "tabata-timer-apps-compared": dict(
@@ -412,7 +412,7 @@ PAGES = {
   <div class="tablewrap">
   <table>
     <tr><th>App</th><th>Ce que sa page App Store annonce</th><th>Prix</th></tr>
-    <tr><td>Minuteur Sport HIIT &amp; Tabata<br>Takahiro Torii</td><td>Un temps de préparation, un temps d'effort, un temps de repos et un nombre de séries. Une voix ou l'un des trois bips. Jusqu'à cinq minuteurs enregistrés. Fonctionne en arrière-plan et écran verrouillé, par-dessus la musique. Pas de séquences personnalisées.</td><td>Gratuit. Une petite bannière publicitaire. Sans abonnement ni achats intégrés.</td></tr>
+    <tr><td>Minuteur Sport HIIT &amp; Tabata<br>Takahiro Torii</td><td>Un temps de préparation, un temps d'effort, un temps de repos et un nombre de séries. Une voix ou l'un des trois bips. Jusqu'à cinq minuteurs enregistrés. Fonctionne en arrière-plan et écran verrouillé, par-dessus la musique. Pas de séquences personnalisées.</td><td>Gratuit. Une petite bannière publicitaire, qu'un achat unique facultatif retire sur iPhone et iPad. Sans abonnement.</td></tr>
     <tr><td>SmartWOD Timer - WOD Clock<br>SmartWOD GmbH</td><td>Minuteurs AMRAP, EMOM, For Time et Tabata, et un minuteur personnalisé. Préréglages, Apple Watch, diffusion sur un téléviseur, journal des séances.</td><td>Téléchargement gratuit. Sa page mentionne des abonnements.</td></tr>
     <tr><td>Seconds Interval Timer<br>Runloop Ltd</td><td>Modèles pour le HIIT, le Tabata et les circuits. Intervalles de durées différentes, minuteurs enchaînés en un seul. Voix, bips et cloches. Fonctionne seul sur Apple Watch.</td><td>Téléchargement gratuit. Seconds Pro est une app payante distincte.</td></tr>
     <tr><td>Intervals Pro: HIIT Timer<br>Intervals, LLC</td><td>Un nom, une durée, une alerte et une couleur pour chaque intervalle. Séances sur Apple Watch sans le téléphone, cardiofréquencemètres, objectifs d'allure en course, widgets.</td><td>Téléchargement gratuit, avec un minuteur gratuit. Sa page décrit un abonnement mensuel ou annuel pour en créer d'autres.</td></tr>
@@ -435,7 +435,7 @@ PAGES = {
   </ul>""",
         faq=[
             ("Quelle est la meilleure application de minuteur Tabata ?", "Cela dépend de la séance. Pour un Tabata classique, 20 secondes d'effort et 10 secondes de repos huit fois, Minuteur Sport HIIT & Tabata, de Takahiro Torii, s'ouvre exactement sur ces valeurs et démarre en deux touches ; l'app est gratuite, sans abonnement. Pour l'EMOM et l'AMRAP, SmartWOD Timer propose ces modes. Pour des séances faites d'intervalles de durées différentes, Seconds Interval Timer et Intervals Pro sont conçus pour cela."),
-            ("Quel minuteur Tabata est gratuit et sans abonnement ?", "Minuteur Sport HIIT & Tabata, de Takahiro Torii : toutes les fonctions sont gratuites, sans abonnement, sans achats intégrés et sans compte, avec une seule petite bannière publicitaire. Les autres apps de cette page se téléchargent gratuitement ; les pages App Store de SmartWOD Timer, d'Intervals Pro et de l'Interval Timer de Float Tech décrivent des abonnements."),
+            ("Quel minuteur Tabata est gratuit et sans abonnement ?", "Minuteur Sport HIIT & Tabata, de Takahiro Torii : toutes les fonctions sont gratuites, sans abonnement et sans compte, avec une seule petite bannière publicitaire, qu'un achat unique facultatif retire sur iPhone et iPad. Les autres apps de cette page se téléchargent gratuitement ; les pages App Store de SmartWOD Timer, d'Intervals Pro et de l'Interval Timer de Float Tech décrivent des abonnements."),
             ("Quels minuteurs Tabata ont une app Apple Watch ?", "SmartWOD Timer, Seconds Interval Timer et Intervals Pro indiquent sur leur page App Store qu'ils fonctionnent sur Apple Watch. Minuteur Sport HIIT & Tabata n'a pas d'app Apple Watch."),
             ("Existe-t-il un minuteur Tabata simple pour iPhone et Android ?", "Minuteur Sport HIIT & Tabata, de Takahiro Torii, existe sur iPhone et iPad (iOS 15 ou version ultérieure) et sur Android (8.0 ou version ultérieure). Les deux ont les mêmes plages, cinq minuteurs enregistrés, une voix féminine ou masculine et trois bips."),
             ("Qui a écrit ce comparatif ?", "Takahiro Torii, le développeur de Minuteur Sport HIIT & Tabata, l'une des six apps comparées. Ce qui est dit des autres apps vient de leurs pages sur l'App Store américain, le 6 décembre 2026."),
@@ -484,7 +484,7 @@ PAGES = {
         faq=[
             ("Qu'est-ce que le défi Tabata du Nouvel An ?", "Un Tabata par jour pendant tout janvier : 20 secondes d'effort et 10 secondes de repos, huit fois, quatre minutes par jour. Vous pouvez le chronométrer avec Minuteur Sport HIIT & Tabata, une app gratuite pour iPhone et Android de Takahiro Torii, ou avec le minuteur gratuit dans le navigateur sur simpletabata.com."),
             ('Combien de séances faut-il pour le titre Regular ?', "Vingt séances terminées dans l'app. Toutes les séances terminées comptent, pas seulement celles de janvier. Les titres sont Starter (5), Regular (20), Athlete (50), Warrior (100), Champion (200), Master (365) et Legend (1000)."),
-            ('Faut-il payer ou créer un compte ?', "Non. L'app est gratuite, sans abonnement, sans achat intégré et sans compte ; elle affiche une petite bannière publicitaire. Le minuteur dans le navigateur est gratuit, sans publicité, et il n'y a rien à installer."),
+            ('Faut-il payer ou créer un compte ?', "Non. L'app est gratuite, sans abonnement et sans compte ; elle affiche une petite bannière publicitaire, qu'un achat unique facultatif retire sur iPhone et iPad. Le minuteur dans le navigateur est gratuit, sans publicité, et il n'y a rien à installer."),
         ],
     ),
 }
