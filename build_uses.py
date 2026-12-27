@@ -1132,6 +1132,14 @@ for _lang in LANGS[2:]:
         PAGES[_slug][_lang] = _mod.PAGES[_slug]
 
 
+PLAY = "https://play.google.com/store/apps/details?id=com.tabatatimer"
+
+
+def campaign(p):
+    """The page's path as a UTM campaign, so Play Console can count installs per page."""
+    return p.strip("/").replace("/", "-") or "home"
+
+
 def path(lang, slug):
     return ("/" if lang == "en" else f"/{lang}/") + slug + "/"
 
@@ -1141,6 +1149,7 @@ def page(lang, slug):
     modified, updated = PAGE_DATES.get(slug, (MODIFIED[lang], UPDATED))
     updated = updated[lang]
     e = html.escape
+    play = e(PLAY + "&utm_source=simpletabata&utm_medium=website&utm_campaign=" + campaign(path(lang, slug)))
     ld = [
         {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": lang,
          "mainEntity": [{"@type": "Question", "name": q,
@@ -1200,7 +1209,7 @@ def page(lang, slug):
 
   <div class="get">
     <a href="{u['ios_url']}">{u['ios']}</a>
-    <a href="https://play.google.com/store/apps/details?id=com.tabatatimer">{u['play']}</a>
+    <a href="{play}">{u['play']}</a>
   </div>
 </div>
 {p['body']}
@@ -1217,7 +1226,7 @@ def page(lang, slug):
   <h2>{u['get']}</h2>
   <div class="get">
     <a href="{u['ios_url']}">{u['ios']}</a>
-    <a href="https://play.google.com/store/apps/details?id=com.tabatatimer">{u['play']}</a>
+    <a href="{play}">{u['play']}</a>
   </div>
 
   <footer>

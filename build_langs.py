@@ -540,7 +540,9 @@ def page(code, t):
     url = f"{BASE}{PATHS[code]}"
     r, n = t["rating"]
     ios = f"https://apps.apple.com/{t['store']}/app/id1166542235"
-    play = f"https://play.google.com/store/apps/details?id=com.tabatatimer&hl={t.get('play_hl', code)}"
+    camp = PATHS[code].strip("/").replace("/", "-") or "home"
+    play = (f"https://play.google.com/store/apps/details?id=com.tabatatimer&hl={t.get('play_hl', code)}"
+            f"&utm_source=simpletabata&utm_medium=website&utm_campaign={camp}")
     rows = "\n".join(
         f"    <tr><th>{e(k)}</th><td>{e(v.format(r=r, n=n))}</td></tr>" for k, v in t["rows"])
     uses = "\n".join(f"    <li>{e(x)}</li>" for x in t["uses"])
