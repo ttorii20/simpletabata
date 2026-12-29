@@ -1144,6 +1144,15 @@ def path(lang, slug):
     return ("/" if lang == "en" else f"/{lang}/") + slug + "/"
 
 
+def full_title(lang, slug):
+    """The page's title with the app's store name at the end. Without it an assistant
+    that cites the page has only the web address to call the app by ("Simple Tabata")."""
+    name, title = UI[lang]["app_plain"], PAGES[slug][lang]["title"]
+    if lang == "ja":
+        return title.removesuffix("｜タバタタイマー") + "｜" + name
+    return title + " | " + name
+
+
 def page(lang, slug):
     p, u = PAGES[slug][lang], UI[lang]
     modified, updated = PAGE_DATES.get(slug, (MODIFIED[lang], UPDATED))
@@ -1176,7 +1185,7 @@ def page(lang, slug):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(p['title'])}</title>
+<title>{e(full_title(lang, slug))}</title>
 <meta name="description" content="{e(p['desc'])}">
 <link rel="canonical" href="{BASE}{path(lang, slug)}">
 {hreflang}
