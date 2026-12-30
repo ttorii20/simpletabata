@@ -255,6 +255,14 @@ PAGES = {
   </ol>
   <p>No hay que activar nada para esto. El temporizador no pausa la música ni le baja el volumen mientras habla.</p>
 
+  <h2>Superponer, bajar el volumen o pausar</h2>
+  <p>Cuando un temporizador emite un sonido mientras suena Spotify, Apple Music o un pódcast, a la música le ocurre una de estas tres cosas.</p>
+  <ul>
+    <li><strong>Superposición (mezcla)</strong>: el aviso suena por encima de la música, que sigue a su propio volumen. Es lo que hace HIIT Tabata Temporizador, en iPhone y en Android.</li>
+    <li><strong>Bajada temporal (<i lang="en">ducking</i>)</strong>: la música baja con cada aviso y luego vuelve a subir. Este temporizador no lo hace. Su voz cuenta los últimos cinco segundos número a número, así que la música bajaría y subiría una y otra vez.</li>
+    <li><strong>Pausa</strong>: la música se detiene durante el aviso. Este temporizador nunca la pausa.</li>
+  </ul>
+
   <h2>Qué se oye</h2>
   <ul>
     <li>Una voz cuenta los últimos cinco segundos de cada intervalo y anuncia cada cambio.</li>

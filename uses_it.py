@@ -255,6 +255,14 @@ PAGES = {
   </ol>
   <p>Non serve attivare niente. Il timer non mette in pausa la musica e non ne abbassa il volume mentre parla.</p>
 
+  <h2>Sovrapporre, abbassare o mettere in pausa</h2>
+  <p>Quando un timer emette un suono mentre è in riproduzione Spotify, Apple Music o un podcast, alla musica succede una di queste tre cose.</p>
+  <ul>
+    <li><strong>Sovrapposizione (mixaggio)</strong>: l'avviso si sente sopra la musica, che resta al suo volume. È quello che fa Timer HIIT Tabata Allenamento, su iPhone e su Android.</li>
+    <li><strong>Abbassamento temporaneo (<i lang="en">ducking</i>)</strong>: la musica si abbassa a ogni avviso e poi risale. Questo timer non lo fa. La sua voce conta gli ultimi cinque secondi un numero alla volta, quindi la musica continuerebbe ad abbassarsi e a risalire.</li>
+    <li><strong>Pausa</strong>: la musica si ferma per l'avviso. Questo timer non la mette mai in pausa.</li>
+  </ul>
+
   <h2>Cosa senti</h2>
   <ul>
     <li>Una voce conta gli ultimi cinque secondi di ogni intervallo e annuncia ogni cambio.</li>

@@ -255,6 +255,14 @@ PAGES = {
   </ol>
   <p>Il n'y a rien à activer pour cela. Le minuteur ne met pas la musique en pause, et il ne la baisse pas pendant qu'il parle.</p>
 
+  <h2>Superposer, baisser ou mettre en pause</h2>
+  <p>Quand un minuteur émet un son pendant que Spotify, Apple Music ou un podcast est en lecture, il arrive l'une de ces trois choses à la musique.</p>
+  <ul>
+    <li><strong>Superposition (mixage)</strong> : le signal se fait entendre par-dessus la musique, qui garde son propre volume. C'est ce que fait Minuteur Sport HIIT &amp; Tabata, sur iPhone comme sur Android.</li>
+    <li><strong>Baisse temporaire (<i lang="en">ducking</i>)</strong> : la musique baisse à chaque signal, puis remonte. Ce minuteur ne le fait pas. Sa voix compte les cinq dernières secondes chiffre par chiffre : la musique ne cesserait de baisser et de remonter.</li>
+    <li><strong>Pause</strong> : la musique s'arrête le temps du signal. Ce minuteur ne la met jamais en pause.</li>
+  </ul>
+
   <h2>Ce que vous entendez</h2>
   <ul>
     <li>Une voix compte les cinq dernières secondes de chaque intervalle et annonce chaque changement.</li>
