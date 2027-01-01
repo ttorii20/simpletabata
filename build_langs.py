@@ -682,7 +682,7 @@ for rel in ("index.html", "ja/index.html"):
     f.write_text(s, encoding="utf-8")
 
 USE_SLUGS = ("boxing-round-timer", "team-practice-timer", "offline-interval-timer", "interval-timer-with-beeps", "free-interval-timer-no-subscription", "interval-timer-with-music", "tabata-timer-for-android", "simple-interval-timer", "tabata-timer-apps-compared")
-urls = [(p, "2027-01-01" if p in ("/", "/ja/") else "2026-11-28") for _, _, p in ALL] + [("/timer/", "2026-12-28"), ("/timer/ja/", "2026-12-28")] + [(f"/timer/{c}/", "2026-12-28") for c in ("fr", "de", "it", "es")] + [(pre + slug + "/", "2026-12-31" if slug == "interval-timer-with-music" else "2026-12-30") for slug in USE_SLUGS for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [(pre + "new-year-tabata-challenge/", "2026-12-30") for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [("/privacy.html", "2026-11-23")]
+urls = [(p, "2027-01-02" if p in ("/", "/ja/") else "2026-11-28") for _, _, p in ALL] + [("/timer/", "2026-12-28"), ("/timer/ja/", "2026-12-28")] + [(f"/timer/{c}/", "2026-12-28") for c in ("fr", "de", "it", "es")] + [(pre + slug + "/", "2026-12-31" if slug == "interval-timer-with-music" else "2026-12-30") for slug in USE_SLUGS for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [(pre + "new-year-tabata-challenge/", "2026-12-30") for pre in ("/", "/ja/", "/fr/", "/de/", "/it/", "/es/")] + [("/privacy.html", "2026-11-23")]
 (SITE / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
