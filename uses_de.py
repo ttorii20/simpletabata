@@ -252,6 +252,14 @@ PAGES = {
   </ol>
   <p>Dafür muss nichts eingeschaltet werden. Der Timer hält die Musik nicht an, und er stellt sie auch nicht leiser, während er spricht.</p>
 
+  <h2>Überlagern, leiser stellen oder anhalten</h2>
+  <p>Wenn ein Intervall-Timer einen Ton abspielt, während Spotify, Apple Music oder ein Podcast läuft, passiert mit der Musik eines von drei Dingen.</p>
+  <ul>
+    <li><strong>Überlagern (Mischen)</strong>: Das Signal erklingt über der Musik, und die Musik behält ihre eigene Lautstärke. So macht es Intervall-Timer HIIT &amp; Tabata, auf dem iPhone und auf Android.</li>
+    <li><strong>Leiser stellen (Audio-Ducking)</strong>: Die Musik wird bei jedem Signal leiser und danach wieder lauter. Dieser Timer tut das nicht. Seine Stimme zählt die letzten fünf Sekunden Zahl für Zahl, die Musik würde also ständig leiser und wieder lauter.</li>
+    <li><strong>Anhalten</strong>: Die Musik stoppt für das Signal. Dieser Timer hält sie nie an.</li>
+  </ul>
+
   <h2>Was zu hören ist</h2>
   <ul>
     <li>Eine Stimme zählt die letzten fünf Sekunden jedes Intervalls herunter und sagt jeden Wechsel an.</li>

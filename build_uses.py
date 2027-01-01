@@ -23,6 +23,7 @@ MODIFIED = {l: "2026-11-28" for l in ("en", "ja", "fr", "de", "it", "es")}
 LANGS = ("en", "ja", "fr", "de", "it", "es")
 # Pages written later than the rest carry their own dates: slug -> (dateModified, footer date by language).
 PAGE_DATES = {
+    "interval-timer-with-music": ("2026-12-31", {"en": "31 December 2026", "ja": "2026年12月31日", "fr": "31 décembre 2026", "de": "31. Dezember 2026", "it": "31 dicembre 2026", "es": "31 de diciembre de 2026"}),
     "tabata-timer-apps-compared": ("2026-12-06", {"en": "6 December 2026", "ja": "2026年12月6日", "fr": "6 décembre 2026", "de": "6. Dezember 2026", "it": "6 dicembre 2026", "es": "6 de diciembre de 2026"}),
     "new-year-tabata-challenge": ("2026-12-05", {"en": "5 December 2026", "ja": "2026年12月5日", "fr": "5 décembre 2026", "de": "5. Dezember 2026", "it": "5 dicembre 2026", "es": "5 de diciembre de 2026"}),
 }
@@ -628,6 +629,14 @@ PAGES = {
   </ol>
   <p>Nothing needs to be switched on for this. The timer does not pause the music, and it does not turn it down while it speaks.</p>
 
+  <h2>Mixing, audio ducking or pausing</h2>
+  <p>When an interval timer makes a sound while Spotify, Apple Music or a podcast is playing, one of three things happens to the music.</p>
+  <ul>
+    <li><strong>Mixing</strong>: the cue plays over the music, and the music stays at its own volume. Tabata &amp; HIIT Interval Timer does this, on iPhone and on Android.</li>
+    <li><strong>Audio ducking</strong>: the music dips for each cue and comes back up. This timer does not duck. Its voice counts the last five seconds one number at a time, so the music would keep dipping and returning.</li>
+    <li><strong>Pausing</strong>: the music stops for the cue. This timer never pauses it.</li>
+  </ul>
+
   <h2>What you hear</h2>
   <ul>
     <li>A voice counts the last five seconds of each interval and calls each change.</li>
@@ -668,6 +677,14 @@ PAGES = {
     <li>音楽アプリに戻るか、画面をロックします。タイマーはそのまま動き、音も鳴ります。</li>
   </ol>
   <p>このための設定はありません。タイマーが音楽を止めることはなく、声が出るあいだに音量を下げることもありません。</p>
+
+  <h2>音楽に重ねる・一時的に下げる・止める</h2>
+  <p>Spotify や Apple Music、ポッドキャストの再生中にタイマーが鳴るとき、音楽の扱いは3通りあります。</p>
+  <ul>
+    <li><strong>重ねる（ミックス）</strong>：音楽はそのままの音量で流れ、その上に合図が鳴ります。HIIT &amp; Tabata Timer - タバタタイマー は、iPhone でも Android でもこの方式です。</li>
+    <li><strong>一時的に下げる（ダッキング）</strong>：合図のたびに音楽が小さくなり、また戻ります。このタイマーは音量を下げません。最後の5秒を1つずつ声で数えるので、下げる方式だと音楽が何度も小さくなったり戻ったりします。</li>
+    <li><strong>止める</strong>：合図のあいだ音楽が止まります。このタイマーが音楽を止めることはありません。</li>
+  </ul>
 
   <h2>聞こえる音</h2>
   <ul>
@@ -1144,6 +1161,15 @@ def path(lang, slug):
     return ("/" if lang == "en" else f"/{lang}/") + slug + "/"
 
 
+def full_title(lang, slug):
+    """The page's title with the app's store name at the end. Without it an assistant
+    that cites the page has only the web address to call the app by ("Simple Tabata")."""
+    name, title = UI[lang]["app_plain"], PAGES[slug][lang]["title"]
+    if lang == "ja":
+        return title.removesuffix("｜タバタタイマー") + "｜" + name
+    return title + " | " + name
+
+
 def page(lang, slug):
     p, u = PAGES[slug][lang], UI[lang]
     modified, updated = PAGE_DATES.get(slug, (MODIFIED[lang], UPDATED))
@@ -1176,7 +1202,7 @@ def page(lang, slug):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(p['title'])}</title>
+<title>{e(full_title(lang, slug))}</title>
 <meta name="description" content="{e(p['desc'])}">
 <link rel="canonical" href="{BASE}{path(lang, slug)}">
 {hreflang}
